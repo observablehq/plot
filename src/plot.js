@@ -176,10 +176,13 @@ export function plot(options = {}) {
     return {...state, channels: {...state.channels, ...facetState?.channels}};
   };
 
-  // Allows e.g. the pointer transform to support viewof.
+  // Allows e.g. the pointer transform to support viewof. Don’t dispatch an
+  // event during the initial render, since there can’t be any listeners yet.
+  let rendered = false;
   context.dispatchValue = (value) => {
     if (figure.value === value) return;
     figure.value = value;
+    if (!rendered) return;
     figure.dispatchEvent(new context.document.defaultView.Event("input", {bubbles: true}));
   };
 
@@ -357,6 +360,7 @@ export function plot(options = {}) {
       .text(`${w.toLocaleString("en-US")} warning${w === 1 ? "" : "s"}. Please check the console.`);
   }
 
+  rendered = true;
   return figure;
 }
 
