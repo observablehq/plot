@@ -85,14 +85,15 @@ function pointerK(kx, ky, {x, y, px, py, maxRadius = 40, channels, render, ...op
       const pool = this.pool ? (state.pool ??= {map: new Map()}) : facetPool;
       function update(ii, ri) {
         if (!pool) return void render(ii);
-        if (ii == null) render(ii);
-        pool.map.set(renderIndex, {ii, ri, render});
+        if (ii == null) pool.map.delete(renderIndex), render(ii);
+        else pool.map.set(renderIndex, {ii, ri, render});
         if (pool.frame !== undefined) cancelAnimationFrame(pool.frame);
         pool.frame = requestAnimationFrame(() => {
           pool.frame = undefined;
           let best = null;
           for (const c of pool.map.values()) if (!best || c.ri < best.ri) best = c;
-          for (const c of pool.map.values()) c.render(c === best ? c.ii : null);
+          for (const c of pool.map.values()) if (c !== best) c.render(null);
+          best?.render(best.ii);
         });
       }
 

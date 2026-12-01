@@ -50,6 +50,16 @@ function visibleTips(svg) {
   return [...svg.querySelectorAll("[aria-label=tip]")].filter((g) => g.querySelector("text")).length;
 }
 
+// The pointer position of the point (x, y) in the facet f.
+function facetPoint(svg, f, x, y) {
+  const fx = svg.scale("fx");
+  const fy = svg.scale("fy");
+  return [
+    svg.scale("x").apply(x) + (fx ? fx.apply(f) - svg.scale("x").range[0] : 0),
+    svg.scale("y").apply(y) + (fy ? fy.apply(f) - svg.scale("y").range[1] : 0)
+  ];
+}
+
 describe("pointer pool", () => {
   let pointer, flushAnimationFrame;
 
@@ -145,6 +155,67 @@ describe("pointer pool", () => {
     flushAnimationFrame();
     assert.strictEqual(svg.querySelectorAll("[aria-label=dot] circle").length, 1);
     assert.strictEqual(visibleTips(svg), 1);
+  });
+
+  it("a pointer that picks nothing does not outrank a pick", () => {
+    const svg = Plot.plot({
+      x: {domain: [0, 10]},
+      y: {domain: [0, 10]},
+      marks: [
+        Plot.dot([{id: "near", x: 2, y: 2}], {x: "x", y: "y", title: "id", tip: true}),
+        Plot.dot([{id: "far", x: 9, y: 9}], {x: "x", y: "y", title: "id", tip: {maxRadius: 1}})
+      ]
+    });
+    const x = svg.scale("x").apply(2) + 10;
+    const y = svg.scale("y").apply(2);
+    pointer(svg, "pointerenter", x, y);
+    pointer(svg, "pointermove", x, y);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+  });
+
+  it.each([
+    {fx: "f", tip: "x"},
+    {fx: "f", tip: {pointer: "x", pool: false}},
+    {fy: "f", tip: "y"},
+    {fy: "f", tip: {pointer: "y", pool: false}}
+  ])("a facet that picks nothing does not outrank a pick (%o)", (options) => {
+    const data = [{f: "a", x: 1, y: 1}, {f: "b", x: 1, y: 1}]; // prettier-ignore
+    const svg = Plot.plot({
+      x: {domain: [0, 2]},
+      y: {domain: [0, 2]},
+      marks: [Plot.dot(data, {x: "x", y: "y", ...options})]
+    });
+    let [x, y] = facetPoint(svg, "a", 1, 1);
+    if (options.fx) y -= 60; // facet b picks nothing
+    else x += 60;
+    pointer(svg, "pointerenter", x, y);
+    pointer(svg, "pointermove", x, y);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+    assert.strictEqual(svg.value, data[0]);
+    pointer(svg, "pointerleave", 0, 0);
+    flushAnimationFrame();
+    assert.strictEqual(svg.value, null);
+  });
+
+  it("a faceted tip dispatches the value of the closest pick", () => {
+    const data = [{f: "a", x: 2, y: 5}, {f: "b", x: 0, y: 5}]; // prettier-ignore
+    const svg = Plot.plot({
+      x: {domain: [0, 2]},
+      y: {domain: [0, 10]},
+      marks: [Plot.dot(data, {x: "x", y: "y", fx: "f", tip: "x"})]
+    });
+    const [xa, y] = facetPoint(svg, "a", 2, 5); // both facets pick between xa and xb
+    const [xb] = facetPoint(svg, "b", 0, 5);
+    pointer(svg, "pointerenter", xb - 1, y);
+    pointer(svg, "pointermove", xb - 1, y);
+    flushAnimationFrame();
+    assert.strictEqual(svg.value, data[1]);
+    pointer(svg, "pointermove", xa + 1, y);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+    assert.strictEqual(svg.value, data[0]);
   });
 
   it("pointerleave hides all tips", () => {
