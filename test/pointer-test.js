@@ -126,6 +126,27 @@ describe("pointer pool", () => {
     assert.strictEqual(visibleTips(svg), 1);
   });
 
+  it.each([false, true])("pool: false keeps the highlight independent (rendered first: %s)", (highlightFirst) => {
+    const near = Plot.tip([{x: 1, y: 1, title: "near"}], Plot.pointer({x: "x", y: "y", title: "title"}));
+    const far = Plot.tip([{x: 1.01, y: 1.01, title: "far"}], Plot.pointer({x: "x", y: "y", title: "title"}));
+    const highlight = Plot.dot(
+      [{x: 1.02, y: 1.02}],
+      Plot.pointer({x: "x", y: "y", pool: false, r: 8, stroke: "red", fill: "none"})
+    );
+    const svg = Plot.plot({
+      x: {domain: [1, 2]},
+      y: {domain: [1, 2]},
+      marks: highlightFirst ? [highlight, near, far] : [near, far, highlight]
+    });
+    const x = svg.scale("x").apply(1);
+    const y = svg.scale("y").apply(1);
+    pointer(svg, "pointerenter", x, y);
+    pointer(svg, "pointermove", x, y);
+    flushAnimationFrame();
+    assert.strictEqual(svg.querySelectorAll("[aria-label=dot] circle").length, 1);
+    assert.strictEqual(visibleTips(svg), 1);
+  });
+
   it("pointerleave hides all tips", () => {
     const svg = Plot.plot({
       marks: [
