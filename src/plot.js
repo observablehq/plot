@@ -182,8 +182,7 @@ export function plot(options = {}) {
   context.dispatchValue = (value) => {
     if (figure.value === value) return;
     figure.value = value;
-    if (!rendered) return;
-    figure.dispatchEvent(new context.document.defaultView.Event("input", {bubbles: true}));
+    if (rendered) figure.dispatchEvent(new context.document.defaultView.Event("input", {bubbles: true}));
   };
 
   // Reinitialize; for deriving channels dependent on other channels.
