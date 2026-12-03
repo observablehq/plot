@@ -394,17 +394,21 @@ export function maybeInterval(interval, type) {
   return interval;
 }
 
+export const numberIntervalPeriod = Symbol("numberIntervalPeriod");
+
 export function numberInterval(interval) {
   interval = +interval;
   if (0 < interval && interval < 1 && Number.isInteger(1 / interval)) interval = -1 / interval;
   const n = Math.abs(interval);
   return interval < 0
     ? {
+        [numberIntervalPeriod]: interval,
         floor: (d) => Math.floor(d * n) / n,
         offset: (d, s = 1) => (d * n + Math.floor(s)) / n,
         range: (lo, hi) => rangei(Math.ceil(lo * n), hi * n).map((x) => x / n)
       }
     : {
+        [numberIntervalPeriod]: interval,
         floor: (d) => Math.floor(d / n) * n,
         offset: (d, s = 1) => d + n * Math.floor(s),
         range: (lo, hi) => rangei(Math.ceil(lo / n), hi / n).map((x) => x * n)
