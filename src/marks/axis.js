@@ -1,10 +1,10 @@
-import {InternSet, extent, format, utcFormat} from "d3";
+import {InternSet, extent, format, formatSpecifier, max, utcFormat} from "d3";
 import {formatDefault} from "../format.js";
 import {marks} from "../mark.js";
 import {radians} from "../math.js";
 import {arrayify, constant, identity, keyword, number, range, valueof} from "../options.js";
 import {isIterable, isNoneish, isYearIntegers, isTemporal, isInterval} from "../options.js";
-import {maybeColorChannel, maybeNumberChannel, maybeRangeInterval} from "../options.js";
+import {maybeColorChannel, maybeNumberChannel, maybeRangeInterval, numberIntervalPeriod} from "../options.js";
 import {inferScaleOrder} from "../scales.js";
 import {offset} from "../style.js";
 import {generalizeTimeInterval, inferTimeFormat, intervalDuration} from "../time.js";
@@ -604,6 +604,18 @@ function axisMark(mark, k, data, properties, options, initialize) {
           const n = Math.round(data.length / ticks);
           if (n > 1) data = data.filter((d, i) => i % n === 0);
         }
+        const period = interval[numberIntervalPeriod];
+        if (
+          initialize &&
+          tickFormat === undefined &&
+          period !== undefined &&
+          scale.ticks &&
+          scale.type !== "log" &&
+          !isTemporal(domain) &&
+          data.length
+        ) {
+          tickFormat = inferIntervalTickFormat(scale, data, ticks, period);
+        }
       } else if (scale.ticks) {
         data = scale.ticks(ticks);
       } else {
@@ -653,6 +665,49 @@ function axisMark(mark, k, data, properties, options, initialize) {
 function inferTickCount(scale, tickSpacing) {
   const [min, max] = extent(scale.range());
   return (max - min) / tickSpacing;
+}
+
+function inferIntervalTickFormat(scale, data, ticks, period) {
+  const intervalPrecision = decimalIntervalPrecision(period);
+  if (!intervalPrecision || intervalPrecision > 20) return;
+  const specifier = formatSpecifier(scale.tickFormat(ticks).toString());
+  const defaultPrecision = specifier.precision ?? 6;
+  // Keep computed steps such as 2 / 3 from adding long decimal tails. Allow
+  // at most six extra places, matching d3-format’s default fixed precision.
+  if (intervalPrecision <= defaultPrecision || intervalPrecision > defaultPrecision + 6) return;
+  // Round to the interval’s own precision to ignore floating-point noise, then
+  // keep only the digits required by the ticks that survived subsampling.
+  const precision = max(data, (value) =>
+    Number.isInteger(value) ? 0 : value.toFixed(intervalPrecision).split(".")[1]?.replace(/0+$/, "").length
+  );
+  if (precision === undefined || precision <= defaultPrecision) return;
+  specifier.precision = precision;
+  return format(specifier);
+}
+
+function decimalIntervalPrecision(period) {
+  if (!Number.isFinite(period) || period === 0) return;
+  // An explicit step may itself be the result of floating-point arithmetic.
+  const magnitude = period > 0 ? +period.toPrecision(15) : -period;
+  const [mantissa, exponent = 0] = magnitude.toString().split("e");
+  const [integer, fraction = ""] = mantissa.split(".");
+  const places = fraction.length - +exponent;
+  if (period > 0) return Math.max(0, places);
+
+  // A negative period represents a reciprocal. Only denominators made of
+  // factors of 2 and 5 have terminating decimal expansions.
+  let denominator = +(integer + fraction);
+  if (!Number.isSafeInteger(denominator)) return;
+  let precision = 0;
+  for (const factor of [2, 5]) {
+    let digits = -places;
+    while (denominator % factor === 0) {
+      denominator /= factor;
+      ++digits;
+    }
+    precision = Math.max(precision, digits);
+  }
+  if (denominator === 1) return precision;
 }
 
 function inferTextChannel(scale, data, ticks, tickFormat, anchor) {
