@@ -2,6 +2,18 @@ import {assert, it} from "vitest";
 import * as Plot from "@observablehq/plot";
 import * as d3 from "d3";
 
+it("Plot.groupX can select the first row in each group as its output data", () => {
+  const data = [
+    {type: "b", name: "birch"},
+    {type: "a", name: "ash"},
+    {type: "b", name: "beech"}
+  ];
+  const group = Plot.groupX({data: "first", y: "count"}, {x: "type"});
+  const result = group.transform(data, [[0, 1, 2]]);
+  assert.deepStrictEqual(Plot.valueof(result.data, "name"), ["birch", "ash"]);
+  assert.deepStrictEqual(Plot.valueof(result.data, group.y), [2, 1]);
+});
+
 it("Plot.group does not return unspecified options", () => {
   const A = Plot.group({});
   assert.strictEqual("z" in A, false);

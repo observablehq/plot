@@ -1,6 +1,20 @@
 import {assert, it} from "vitest";
 import * as Plot from "@observablehq/plot";
 
+it("Plot.binX calls the data reducer on the rows in each facet’s bins", () => {
+  const data = [
+    {x: 2, id: "a"},
+    {x: 8, id: "b"},
+    {x: 3, id: "c"},
+    {x: 4, id: "d"}
+  ];
+  const bin = Plot.binX({data: (rows) => rows.map((d) => d.id).join(""), y: "count"}, {x: "x", thresholds: [0, 5, 10]});
+  const result = bin.transform(data, [[0, 1, 2], [3]]);
+  assert.deepStrictEqual(result.data, ["ac", "b", "d"]);
+  assert.deepStrictEqual(result.facets, [[0, 1], [2]]);
+  assert.deepStrictEqual(Plot.valueof(result.data, bin.y), [2, 1, 1]);
+});
+
 it("Plot.bin does not return unspecified options", () => {
   const A = Plot.bin({});
   assert.strictEqual("z" in A, false);
