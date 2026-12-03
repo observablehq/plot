@@ -142,3 +142,43 @@ describe("pointer pool", () => {
     assert.strictEqual(visibleTips(svg), 0);
   });
 });
+
+describe("pointer value", () => {
+  let pointer, flushAnimationFrame;
+
+  beforeEach(() => ({pointer, flushAnimationFrame} = setup()));
+  afterEach(teardown);
+
+  function countInputEvents() {
+    const counter = {count: 0};
+    global.window.Event = class extends global.window.Event {
+      constructor(type, options) {
+        super(type, options);
+        if (type === "input") ++counter.count;
+      }
+    };
+    return counter;
+  }
+
+  it("the initial render does not dispatch an input event", () => {
+    const inputs = countInputEvents();
+    const data = [{x: 1, y: 1}, {x: 2, y: 2}]; // prettier-ignore
+    const svg = Plot.dot(data, {x: "x", y: "y", tip: true}).plot();
+    assert.strictEqual(inputs.count, 0);
+    assert.strictEqual(svg.value, null);
+    const figure = Plot.dot(data, {x: "x", y: "y", tip: true}).plot({title: "title"});
+    assert.strictEqual(inputs.count, 0);
+    assert.strictEqual(figure.value, null);
+  });
+
+  it("pointing dispatches an input event", () => {
+    const inputs = countInputEvents();
+    const data = [{x: 1, y: 1}, {x: 2, y: 2}]; // prettier-ignore
+    const svg = Plot.dot(data, {x: "x", y: "y", tip: true}).plot();
+    pointer(svg, "pointerenter", 40, 370);
+    pointer(svg, "pointermove", 40, 370);
+    flushAnimationFrame();
+    assert.strictEqual(inputs.count, 1);
+    assert.strictEqual(svg.value, data[0]);
+  });
+});
