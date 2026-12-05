@@ -1,9 +1,9 @@
 import {quantize, interpolateNumber, piecewise, format, scaleBand, scaleLinear, axisBottom} from "d3";
 import {inferFontVariant} from "../axes.js";
-import {Context, create} from "../context.js";
-import {map} from "../options.js";
+import {createContext, create} from "../context.js";
+import {map, maybeNumberChannel} from "../options.js";
 import {interpolatePiecewise} from "../scales/quantitative.js";
-import {applyInlineStyles, impliedString, maybeClassName} from "../style.js";
+import {applyInlineStyles, impliedString, maybeClassName, offset} from "../style.js";
 
 export function legendRamp(color, options) {
   let {
@@ -20,33 +20,35 @@ export function legendRamp(color, options) {
     tickFormat,
     fontVariant = inferFontVariant(color),
     round = true,
+    opacity,
     className
   } = options;
-  const context = Context(options);
+  const context = createContext(options);
   className = maybeClassName(className);
+  opacity = maybeNumberChannel(opacity)[1];
   if (tickFormat === null) tickFormat = () => null;
 
   const svg = create("svg", context)
-    .attr("class", className)
+    .attr("class", `${className}-ramp`)
     .attr("font-family", "system-ui, sans-serif")
     .attr("font-size", 10)
     .attr("width", width)
     .attr("height", height)
     .attr("viewBox", `0 0 ${width} ${height}`)
     .call((svg) =>
-      svg.append("style").text(`
-        .${className} {
-          display: block;
-          background: white;
-          height: auto;
-          height: intrinsic;
-          max-width: 100%;
-          overflow: visible;
-        }
-        .${className} text {
-          white-space: pre;
-        }
-      `)
+      // Warning: if you edit this, change defaultClassName.
+      svg.append("style").text(
+        `:where(.${className}-ramp) {
+  display: block;
+  height: auto;
+  height: intrinsic;
+  max-width: 100%;
+  overflow: visible;
+}
+:where(.${className}-ramp text) {
+  white-space: pre;
+}`
+      )
     )
     .call(applyInlineStyles, style);
 
@@ -88,14 +90,16 @@ export function legendRamp(color, options) {
     const canvas = context.document.createElement("canvas");
     canvas.width = n;
     canvas.height = 1;
-    const context2 = canvas.getContext("2d");
+    const context2 = canvas.getContext("2d", {colorSpace: "display-p3"}); // allow wide gamut
+    const fillStyle = color.key === "opacity" ? "globalAlpha" : "fillStyle";
     for (let i = 0, j = n - 1; i < n; ++i) {
-      context2.fillStyle = interpolator(i / j);
+      context2[fillStyle] = interpolator(i / j);
       context2.fillRect(i, 0, 1, 1);
     }
 
     svg
       .append("image")
+      .attr("opacity", opacity)
       .attr("x", marginLeft)
       .attr("y", marginTop)
       .attr("width", width - marginLeft - marginRight)
@@ -117,6 +121,8 @@ export function legendRamp(color, options) {
 
     svg
       .append("g")
+      .attr("fill", color.key === "opacity" ? color.color : null)
+      .attr("fill-opacity", opacity)
       .selectAll()
       .data(range)
       .enter()
@@ -125,7 +131,7 @@ export function legendRamp(color, options) {
       .attr("y", marginTop)
       .attr("width", (d, i) => x(i) - x(i - 1))
       .attr("height", height - marginTop - marginBottom)
-      .attr("fill", (d) => d);
+      .attr(color.key === "opacity" ? "fill-opacity" : "fill", (d) => d);
 
     ticks = map(thresholds, (_, i) => i);
     tickFormat = (i) => thresholdFormat(thresholds[i], i);
@@ -137,6 +143,8 @@ export function legendRamp(color, options) {
 
     svg
       .append("g")
+      .attr("fill", color.key === "opacity" ? color.color : null)
+      .attr("fill-opacity", opacity)
       .selectAll()
       .data(domain)
       .enter()
@@ -145,7 +153,7 @@ export function legendRamp(color, options) {
       .attr("y", marginTop)
       .attr("width", Math.max(0, x.bandwidth() - 1))
       .attr("height", height - marginTop - marginBottom)
-      .attr("fill", scale);
+      .attr(color.key === "opacity" ? "fill-opacity" : "fill", scale);
 
     tickAdjust = () => {};
   }
@@ -159,6 +167,7 @@ export function legendRamp(color, options) {
         .tickFormat(typeof tickFormat === "function" ? tickFormat : undefined)
         .tickSize(tickSize)
         .tickValues(Array.isArray(ticks) ? ticks : null)
+        .offset(offset)
     )
     .attr("font-size", null)
     .attr("font-family", null)

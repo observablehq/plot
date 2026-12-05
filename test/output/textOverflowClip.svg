@@ -1,0 +1,457 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="500" height="730" viewBox="0 0 500 730" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,0)">
+    <path transform="translate(95,700)" d="M0,0L0,6"></path>
+    <path transform="translate(165.2,700)" d="M0,0L0,6"></path>
+    <path transform="translate(235.4,700)" d="M0,0L0,6"></path>
+    <path transform="translate(305.6,700)" d="M0,0L0,6"></path>
+    <path transform="translate(375.8,700)" d="M0,0L0,6"></path>
+    <path transform="translate(446,700)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,9.5)">
+    <text y="0.71em" transform="translate(95,700)">0</text>
+    <text y="0.71em" transform="translate(165.2,700)">20</text>
+    <text y="0.71em" transform="translate(235.4,700)">40</text>
+    <text y="0.71em" transform="translate(305.6,700)">60</text>
+    <text y="0.71em" transform="translate(375.8,700)">80</text>
+    <text y="0.71em" transform="translate(446,700)">100</text>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(51.5,27.5)">
+    <text transform="translate(446,700)">opinion (%) →</text>
+  </g>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,7.5)">
+    <path transform="translate(95,23)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,38)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,53)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,68)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,83)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,98)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,113)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,128)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,143)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,158)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,173)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,188)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,203)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,218)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,233)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,248)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,263)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,278)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,293)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,308)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,323)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,338)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,353)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,368)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,383)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,398)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,413)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,428)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,443)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,458)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,473)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,488)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,503)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,518)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,533)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,548)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,563)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,578)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,593)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,608)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,623)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,638)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,653)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,668)" d="M0,0L-6,0"></path>
+    <path transform="translate(95,683)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" transform="translate(-8.5,7.5)">
+    <text y="0.32em" transform="translate(95,23)">George Was<title>George Washington</title></text>
+    <text y="0.32em" transform="translate(95,38)">John Adams</text>
+    <text y="0.32em" transform="translate(95,53)">Thomas Jeff<title>Thomas Jefferson</title></text>
+    <text y="0.32em" transform="translate(95,68)">James Madi<title>James Madison</title></text>
+    <text y="0.32em" transform="translate(95,83)">James Monr<title>James Monroe</title></text>
+    <text y="0.32em" transform="translate(95,98)">John Quincy<title>John Quincy Adams</title></text>
+    <text y="0.32em" transform="translate(95,113)">Andrew Jac<title>Andrew Jackson</title></text>
+    <text y="0.32em" transform="translate(95,128)">Martin Van<title>Martin Van Buren</title></text>
+    <text y="0.32em" transform="translate(95,143)">William Hen<title>William Henry Harrison</title></text>
+    <text y="0.32em" transform="translate(95,158)">John Tyler</text>
+    <text y="0.32em" transform="translate(95,173)">James K. Po<title>James K. Polk</title></text>
+    <text y="0.32em" transform="translate(95,188)">Zachary Tay<title>Zachary Taylor</title></text>
+    <text y="0.32em" transform="translate(95,203)">Millard Fillm<title>Millard Fillmore</title></text>
+    <text y="0.32em" transform="translate(95,218)">Franklin Pier<title>Franklin Pierce</title></text>
+    <text y="0.32em" transform="translate(95,233)">James Buch<title>James Buchanan</title></text>
+    <text y="0.32em" transform="translate(95,248)">Abraham Li<title>Abraham Lincoln</title></text>
+    <text y="0.32em" transform="translate(95,263)">Andrew Joh<title>Andrew Johnson</title></text>
+    <text y="0.32em" transform="translate(95,278)">Ulysses S.<title>Ulysses S. Grant</title></text>
+    <text y="0.32em" transform="translate(95,293)">Rutherford<title>Rutherford B. Hayes</title></text>
+    <text y="0.32em" transform="translate(95,308)">James A. G<title>James A. Garfield</title></text>
+    <text y="0.32em" transform="translate(95,323)">Chester A.<title>Chester A. Arthur</title></text>
+    <text y="0.32em" transform="translate(95,338)">Grover Clev<title>Grover Cleveland</title></text>
+    <text y="0.32em" transform="translate(95,353)">Benjamin H<title>Benjamin Harrison</title></text>
+    <text y="0.32em" transform="translate(95,368)">William McK<title>William McKinley</title></text>
+    <text y="0.32em" transform="translate(95,383)">Theodore R<title>Theodore Roosevelt</title></text>
+    <text y="0.32em" transform="translate(95,398)">William How<title>William Howard Taft</title></text>
+    <text y="0.32em" transform="translate(95,413)">Woodrow W<title>Woodrow Wilson</title></text>
+    <text y="0.32em" transform="translate(95,428)">Warren G. H<title>Warren G. Harding</title></text>
+    <text y="0.32em" transform="translate(95,443)">Calvin Cooli<title>Calvin Coolidge</title></text>
+    <text y="0.32em" transform="translate(95,458)">Herbert Hoo<title>Herbert Hoover</title></text>
+    <text y="0.32em" transform="translate(95,473)">Franklin D.<title>Franklin D. Roosevelt</title></text>
+    <text y="0.32em" transform="translate(95,488)">Harry S. Tru<title>Harry S. Truman</title></text>
+    <text y="0.32em" transform="translate(95,503)">Dwight D. Ei<title>Dwight D. Eisenhower</title></text>
+    <text y="0.32em" transform="translate(95,518)">John F. Ken<title>John F. Kennedy</title></text>
+    <text y="0.32em" transform="translate(95,533)">Lyndon B. J<title>Lyndon B. Johnson</title></text>
+    <text y="0.32em" transform="translate(95,548)">Richard Nix<title>Richard Nixon</title></text>
+    <text y="0.32em" transform="translate(95,563)">Gerald Ford</text>
+    <text y="0.32em" transform="translate(95,578)">Jimmy Cart<title>Jimmy Carter</title></text>
+    <text y="0.32em" transform="translate(95,593)">Ronald Rea<title>Ronald Reagan</title></text>
+    <text y="0.32em" transform="translate(95,608)">George H.<title>George H. W. Bush</title></text>
+    <text y="0.32em" transform="translate(95,623)">Bill Clinton</text>
+    <text y="0.32em" transform="translate(95,638)">George W.<title>George W. Bush</title></text>
+    <text y="0.32em" transform="translate(95,653)">Barack Oba<title>Barack Obama</title></text>
+    <text y="0.32em" transform="translate(95,668)">Donald Tru<title>Donald Trump</title></text>
+    <text y="0.32em" transform="translate(95,683)">Joe Biden</text>
+  </g>
+  <g aria-label="y-axis label" transform="translate(-91.5,0.5)">
+    <text y="0.71em" transform="translate(95,360) rotate(-90)">President</text>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="start" transform="translate(9.5,7.5)">
+    <text y="0.32em" transform="translate(446,23)">1789</text>
+    <text y="0.32em" transform="translate(446,38)">1797</text>
+    <text y="0.32em" transform="translate(446,53)">1801</text>
+    <text y="0.32em" transform="translate(446,68)">1809</text>
+    <text y="0.32em" transform="translate(446,83)">1817</text>
+    <text y="0.32em" transform="translate(446,98)">1825</text>
+    <text y="0.32em" transform="translate(446,113)">1829</text>
+    <text y="0.32em" transform="translate(446,128)">1837</text>
+    <text y="0.32em" transform="translate(446,143)">1841</text>
+    <text y="0.32em" transform="translate(446,158)">1841</text>
+    <text y="0.32em" transform="translate(446,173)">1845</text>
+    <text y="0.32em" transform="translate(446,188)">1849</text>
+    <text y="0.32em" transform="translate(446,203)">1850</text>
+    <text y="0.32em" transform="translate(446,218)">1853</text>
+    <text y="0.32em" transform="translate(446,233)">1857</text>
+    <text y="0.32em" transform="translate(446,248)">1861</text>
+    <text y="0.32em" transform="translate(446,263)">1865</text>
+    <text y="0.32em" transform="translate(446,278)">1869</text>
+    <text y="0.32em" transform="translate(446,293)">1877</text>
+    <text y="0.32em" transform="translate(446,308)">1881</text>
+    <text y="0.32em" transform="translate(446,323)">1881</text>
+    <text y="0.32em" transform="translate(446,338)">1885</text>
+    <text y="0.32em" transform="translate(446,353)">1889</text>
+    <text y="0.32em" transform="translate(446,368)">1897</text>
+    <text y="0.32em" transform="translate(446,383)">1901</text>
+    <text y="0.32em" transform="translate(446,398)">1909</text>
+    <text y="0.32em" transform="translate(446,413)">1913</text>
+    <text y="0.32em" transform="translate(446,428)">1921</text>
+    <text y="0.32em" transform="translate(446,443)">1923</text>
+    <text y="0.32em" transform="translate(446,458)">1929</text>
+    <text y="0.32em" transform="translate(446,473)">1933</text>
+    <text y="0.32em" transform="translate(446,488)">1945</text>
+    <text y="0.32em" transform="translate(446,503)">1953</text>
+    <text y="0.32em" transform="translate(446,518)">1961</text>
+    <text y="0.32em" transform="translate(446,533)">1963</text>
+    <text y="0.32em" transform="translate(446,548)">1969</text>
+    <text y="0.32em" transform="translate(446,563)">1974</text>
+    <text y="0.32em" transform="translate(446,578)">1977</text>
+    <text y="0.32em" transform="translate(446,593)">1981</text>
+    <text y="0.32em" transform="translate(446,608)">1989</text>
+    <text y="0.32em" transform="translate(446,623)">1993</text>
+    <text y="0.32em" transform="translate(446,638)">2001</text>
+    <text y="0.32em" transform="translate(446,653)">2009</text>
+    <text y="0.32em" transform="translate(446,668)">2017</text>
+    <text y="0.32em" transform="translate(446,683)">2021</text>
+  </g>
+  <g aria-label="y-axis label" transform="translate(51.5,0.5)">
+    <text transform="translate(446,360) rotate(-90)">First inauguration date</text>
+  </g>
+  <g aria-label="bar">
+    <rect x="95" width="13.901" y="23" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="108.901" width="20.851" y="23" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 6%</title></rect>
+    <rect x="129.752" width="62.554" y="23" height="14" fill="#fee090"><title>Don’t know 18%</title></rect>
+    <rect x="192.307" width="10.426" y="23" height="14" fill="#e0f3f8"><title>Have not heard of them 3%</title></rect>
+    <rect x="202.733" width="90.356" y="23" height="14" fill="#91bfdb"><title>Somewhat Favorable 26%</title></rect>
+    <rect x="293.089" width="152.911" y="23" height="14" fill="#4575b4"><title>Very Favorable 44%</title></rect>
+    <rect x="95" width="14.182" y="38" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.182" width="24.818" y="38" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 7%</title></rect>
+    <rect x="134" width="131.182" y="38" height="14" fill="#fee090"><title>Don’t know 37%</title></rect>
+    <rect x="265.182" width="17.727" y="38" height="14" fill="#e0f3f8"><title>Have not heard of them 5%</title></rect>
+    <rect x="282.909" width="106.364" y="38" height="14" fill="#91bfdb"><title>Somewhat Favorable 30%</title></rect>
+    <rect x="389.273" width="56.727" y="38" height="14" fill="#4575b4"><title>Very Favorable 16%</title></rect>
+    <rect x="95" width="17.376" y="53" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.376" width="34.752" y="53" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="147.129" width="79.931" y="53" height="14" fill="#fee090"><title>Don’t know 23%</title></rect>
+    <rect x="227.059" width="3.475" y="53" height="14" fill="#e0f3f8"><title>Have not heard of them 1%</title></rect>
+    <rect x="230.535" width="118.158" y="53" height="14" fill="#91bfdb"><title>Somewhat Favorable 34%</title></rect>
+    <rect x="348.693" width="97.307" y="53" height="14" fill="#4575b4"><title>Very Favorable 28%</title></rect>
+    <rect x="95" width="14.04" y="68" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="17.55" y="68" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 5%</title></rect>
+    <rect x="126.59" width="150.93" y="68" height="14" fill="#fee090"><title>Don’t know 43%</title></rect>
+    <rect x="277.52" width="31.59" y="68" height="14" fill="#e0f3f8"><title>Have not heard of them 9%</title></rect>
+    <rect x="309.11" width="94.77" y="68" height="14" fill="#91bfdb"><title>Somewhat Favorable 27%</title></rect>
+    <rect x="403.88" width="42.12" y="68" height="14" fill="#4575b4"><title>Very Favorable 12%</title></rect>
+    <rect x="95" width="14.04" y="83" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="28.08" y="83" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 8%</title></rect>
+    <rect x="137.12" width="171.99" y="83" height="14" fill="#fee090"><title>Don’t know 49%</title></rect>
+    <rect x="309.11" width="35.1" y="83" height="14" fill="#e0f3f8"><title>Have not heard of them 10%</title></rect>
+    <rect x="344.21" width="73.71" y="83" height="14" fill="#91bfdb"><title>Somewhat Favorable 21%</title></rect>
+    <rect x="417.92" width="28.08" y="83" height="14" fill="#4575b4"><title>Very Favorable 8%</title></rect>
+    <rect x="95" width="14.04" y="98" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="17.55" y="98" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 5%</title></rect>
+    <rect x="126.59" width="143.91" y="98" height="14" fill="#fee090"><title>Don’t know 41%</title></rect>
+    <rect x="270.5" width="21.06" y="98" height="14" fill="#e0f3f8"><title>Have not heard of them 6%</title></rect>
+    <rect x="291.56" width="108.81" y="98" height="14" fill="#91bfdb"><title>Somewhat Favorable 31%</title></rect>
+    <rect x="400.37" width="45.63" y="98" height="14" fill="#4575b4"><title>Very Favorable 13%</title></rect>
+    <rect x="95" width="59.67" y="113" height="14" fill="#d73027"><title>Very Unfavorable 17%</title></rect>
+    <rect x="154.67" width="42.12" y="113" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 12%</title></rect>
+    <rect x="196.79" width="112.32" y="113" height="14" fill="#fee090"><title>Don’t know 32%</title></rect>
+    <rect x="309.11" width="17.55" y="113" height="14" fill="#e0f3f8"><title>Have not heard of them 5%</title></rect>
+    <rect x="326.66" width="80.73" y="113" height="14" fill="#91bfdb"><title>Somewhat Favorable 23%</title></rect>
+    <rect x="407.39" width="38.61" y="113" height="14" fill="#4575b4"><title>Very Favorable 11%</title></rect>
+    <rect x="95" width="13.901" y="128" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="108.901" width="34.752" y="128" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="143.653" width="187.663" y="128" height="14" fill="#fee090"><title>Don’t know 54%</title></rect>
+    <rect x="331.317" width="62.554" y="128" height="14" fill="#e0f3f8"><title>Have not heard of them 18%</title></rect>
+    <rect x="393.871" width="41.703" y="128" height="14" fill="#91bfdb"><title>Somewhat Favorable 12%</title></rect>
+    <rect x="435.574" width="10.426" y="128" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="17.376" y="143" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.376" width="31.277" y="143" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="143.653" width="191.139" y="143" height="14" fill="#fee090"><title>Don’t know 55%</title></rect>
+    <rect x="334.792" width="48.653" y="143" height="14" fill="#e0f3f8"><title>Have not heard of them 14%</title></rect>
+    <rect x="383.446" width="52.129" y="143" height="14" fill="#91bfdb"><title>Somewhat Favorable 15%</title></rect>
+    <rect x="435.574" width="10.426" y="143" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="14.04" y="158" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="35.1" y="158" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="144.14" width="179.01" y="158" height="14" fill="#fee090"><title>Don’t know 51%</title></rect>
+    <rect x="323.15" width="73.71" y="158" height="14" fill="#e0f3f8"><title>Have not heard of them 21%</title></rect>
+    <rect x="396.86" width="38.61" y="158" height="14" fill="#91bfdb"><title>Somewhat Favorable 11%</title></rect>
+    <rect x="435.47" width="10.53" y="158" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="27.802" y="173" height="14" fill="#d73027"><title>Very Unfavorable 8%</title></rect>
+    <rect x="122.802" width="31.277" y="173" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="154.079" width="191.139" y="173" height="14" fill="#fee090"><title>Don’t know 55%</title></rect>
+    <rect x="345.218" width="45.178" y="173" height="14" fill="#e0f3f8"><title>Have not heard of them 13%</title></rect>
+    <rect x="390.396" width="41.703" y="173" height="14" fill="#91bfdb"><title>Somewhat Favorable 12%</title></rect>
+    <rect x="432.099" width="13.901" y="173" height="14" fill="#4575b4"><title>Very Favorable 4%</title></rect>
+    <rect x="95" width="10.53" y="188" height="14" fill="#d73027"><title>Very Unfavorable 3%</title></rect>
+    <rect x="105.53" width="35.1" y="188" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="140.63" width="186.03" y="188" height="14" fill="#fee090"><title>Don’t know 53%</title></rect>
+    <rect x="326.66" width="63.18" y="188" height="14" fill="#e0f3f8"><title>Have not heard of them 18%</title></rect>
+    <rect x="389.84" width="49.14" y="188" height="14" fill="#91bfdb"><title>Somewhat Favorable 14%</title></rect>
+    <rect x="438.98" width="7.02" y="188" height="14" fill="#4575b4"><title>Very Favorable 2%</title></rect>
+    <rect x="95" width="17.727" y="203" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.727" width="31.909" y="203" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="144.636" width="187.909" y="203" height="14" fill="#fee090"><title>Don’t know 53%</title></rect>
+    <rect x="332.545" width="74.455" y="203" height="14" fill="#e0f3f8"><title>Have not heard of them 21%</title></rect>
+    <rect x="407" width="35.455" y="203" height="14" fill="#91bfdb"><title>Somewhat Favorable 10%</title></rect>
+    <rect x="442.455" width="3.545" y="203" height="14" fill="#4575b4"><title>Very Favorable 1%</title></rect>
+    <rect x="95" width="17.376" y="218" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.376" width="34.752" y="218" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="147.129" width="184.188" y="218" height="14" fill="#fee090"><title>Don’t know 53%</title></rect>
+    <rect x="331.317" width="62.554" y="218" height="14" fill="#e0f3f8"><title>Have not heard of them 18%</title></rect>
+    <rect x="393.871" width="41.703" y="218" height="14" fill="#91bfdb"><title>Somewhat Favorable 12%</title></rect>
+    <rect x="435.574" width="10.426" y="218" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="30.971" y="233" height="14" fill="#d73027"><title>Very Unfavorable 9%</title></rect>
+    <rect x="125.971" width="41.294" y="233" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 12%</title></rect>
+    <rect x="167.265" width="178.941" y="233" height="14" fill="#fee090"><title>Don’t know 52%</title></rect>
+    <rect x="346.206" width="48.176" y="233" height="14" fill="#e0f3f8"><title>Have not heard of them 14%</title></rect>
+    <rect x="394.382" width="41.294" y="233" height="14" fill="#91bfdb"><title>Somewhat Favorable 12%</title></rect>
+    <rect x="435.676" width="10.324" y="233" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="10.426" y="248" height="14" fill="#d73027"><title>Very Unfavorable 3%</title></rect>
+    <rect x="105.426" width="20.851" y="248" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 6%</title></rect>
+    <rect x="126.277" width="38.228" y="248" height="14" fill="#fee090"><title>Don’t know 11%</title></rect>
+    <rect x="164.505" width="3.475" y="248" height="14" fill="#e0f3f8"><title>Have not heard of them 1%</title></rect>
+    <rect x="167.98" width="83.406" y="248" height="14" fill="#91bfdb"><title>Somewhat Favorable 24%</title></rect>
+    <rect x="251.386" width="194.614" y="248" height="14" fill="#4575b4"><title>Very Favorable 56%</title></rect>
+    <rect x="95" width="42.545" y="263" height="14" fill="#d73027"><title>Very Unfavorable 12%</title></rect>
+    <rect x="137.545" width="46.091" y="263" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 13%</title></rect>
+    <rect x="183.636" width="152.455" y="263" height="14" fill="#fee090"><title>Don’t know 43%</title></rect>
+    <rect x="336.091" width="28.364" y="263" height="14" fill="#e0f3f8"><title>Have not heard of them 8%</title></rect>
+    <rect x="364.455" width="60.273" y="263" height="14" fill="#91bfdb"><title>Somewhat Favorable 17%</title></rect>
+    <rect x="424.727" width="21.273" y="263" height="14" fill="#4575b4"><title>Very Favorable 6%</title></rect>
+    <rect x="95" width="21.06" y="278" height="14" fill="#d73027"><title>Very Unfavorable 6%</title></rect>
+    <rect x="116.06" width="31.59" y="278" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="147.65" width="119.34" y="278" height="14" fill="#fee090"><title>Don’t know 34%</title></rect>
+    <rect x="266.99" width="24.57" y="278" height="14" fill="#e0f3f8"><title>Have not heard of them 7%</title></rect>
+    <rect x="291.56" width="105.3" y="278" height="14" fill="#91bfdb"><title>Somewhat Favorable 30%</title></rect>
+    <rect x="396.86" width="49.14" y="278" height="14" fill="#4575b4"><title>Very Favorable 14%</title></rect>
+    <rect x="95" width="21.06" y="293" height="14" fill="#d73027"><title>Very Unfavorable 6%</title></rect>
+    <rect x="116.06" width="31.59" y="293" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="147.65" width="189.54" y="293" height="14" fill="#fee090"><title>Don’t know 54%</title></rect>
+    <rect x="337.19" width="45.63" y="293" height="14" fill="#e0f3f8"><title>Have not heard of them 13%</title></rect>
+    <rect x="382.82" width="49.14" y="293" height="14" fill="#91bfdb"><title>Somewhat Favorable 14%</title></rect>
+    <rect x="431.96" width="14.04" y="293" height="14" fill="#4575b4"><title>Very Favorable 4%</title></rect>
+    <rect x="95" width="17.55" y="308" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.55" width="31.59" y="308" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="144.14" width="189.54" y="308" height="14" fill="#fee090"><title>Don’t know 54%</title></rect>
+    <rect x="333.68" width="42.12" y="308" height="14" fill="#e0f3f8"><title>Have not heard of them 12%</title></rect>
+    <rect x="375.8" width="56.16" y="308" height="14" fill="#91bfdb"><title>Somewhat Favorable 16%</title></rect>
+    <rect x="431.96" width="14.04" y="308" height="14" fill="#4575b4"><title>Very Favorable 4%</title></rect>
+    <rect x="95" width="17.376" y="323" height="14" fill="#d73027"><title>Very Unfavorable 5%</title></rect>
+    <rect x="112.376" width="27.802" y="323" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 8%</title></rect>
+    <rect x="140.178" width="166.812" y="323" height="14" fill="#fee090"><title>Don’t know 48%</title></rect>
+    <rect x="306.99" width="93.832" y="323" height="14" fill="#e0f3f8"><title>Have not heard of them 27%</title></rect>
+    <rect x="400.822" width="34.752" y="323" height="14" fill="#91bfdb"><title>Somewhat Favorable 10%</title></rect>
+    <rect x="435.574" width="10.426" y="323" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="21.06" y="338" height="14" fill="#d73027"><title>Very Unfavorable 6%</title></rect>
+    <rect x="116.06" width="42.12" y="338" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 12%</title></rect>
+    <rect x="158.18" width="164.97" y="338" height="14" fill="#fee090"><title>Don’t know 47%</title></rect>
+    <rect x="323.15" width="49.14" y="338" height="14" fill="#e0f3f8"><title>Have not heard of them 14%</title></rect>
+    <rect x="372.29" width="59.67" y="338" height="14" fill="#91bfdb"><title>Somewhat Favorable 17%</title></rect>
+    <rect x="431.96" width="14.04" y="338" height="14" fill="#4575b4"><title>Very Favorable 4%</title></rect>
+    <rect x="95" width="14.182" y="353" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.182" width="35.455" y="353" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="144.636" width="191.455" y="353" height="14" fill="#fee090"><title>Don’t know 54%</title></rect>
+    <rect x="336.091" width="53.182" y="353" height="14" fill="#e0f3f8"><title>Have not heard of them 15%</title></rect>
+    <rect x="389.273" width="46.091" y="353" height="14" fill="#91bfdb"><title>Somewhat Favorable 13%</title></rect>
+    <rect x="435.364" width="10.636" y="353" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="14.04" y="368" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="38.61" y="368" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 11%</title></rect>
+    <rect x="147.65" width="186.03" y="368" height="14" fill="#fee090"><title>Don’t know 53%</title></rect>
+    <rect x="333.68" width="49.14" y="368" height="14" fill="#e0f3f8"><title>Have not heard of them 14%</title></rect>
+    <rect x="382.82" width="56.16" y="368" height="14" fill="#91bfdb"><title>Somewhat Favorable 16%</title></rect>
+    <rect x="438.98" width="7.02" y="368" height="14" fill="#4575b4"><title>Very Favorable 2%</title></rect>
+    <rect x="95" width="14.04" y="383" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.04" width="28.08" y="383" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 8%</title></rect>
+    <rect x="137.12" width="80.73" y="383" height="14" fill="#fee090"><title>Don’t know 23%</title></rect>
+    <rect x="217.85" width="10.53" y="383" height="14" fill="#e0f3f8"><title>Have not heard of them 3%</title></rect>
+    <rect x="228.38" width="129.87" y="383" height="14" fill="#91bfdb"><title>Somewhat Favorable 37%</title></rect>
+    <rect x="358.25" width="87.75" y="383" height="14" fill="#4575b4"><title>Very Favorable 25%</title></rect>
+    <rect x="95" width="21.06" y="398" height="14" fill="#d73027"><title>Very Unfavorable 6%</title></rect>
+    <rect x="116.06" width="45.63" y="398" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 13%</title></rect>
+    <rect x="161.69" width="182.52" y="398" height="14" fill="#fee090"><title>Don’t know 52%</title></rect>
+    <rect x="344.21" width="28.08" y="398" height="14" fill="#e0f3f8"><title>Have not heard of them 8%</title></rect>
+    <rect x="372.29" width="63.18" y="398" height="14" fill="#91bfdb"><title>Somewhat Favorable 18%</title></rect>
+    <rect x="435.47" width="10.53" y="398" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="38.61" y="413" height="14" fill="#d73027"><title>Very Unfavorable 11%</title></rect>
+    <rect x="133.61" width="49.14" y="413" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 14%</title></rect>
+    <rect x="182.75" width="136.89" y="413" height="14" fill="#fee090"><title>Don’t know 39%</title></rect>
+    <rect x="319.64" width="14.04" y="413" height="14" fill="#e0f3f8"><title>Have not heard of them 4%</title></rect>
+    <rect x="333.68" width="87.75" y="413" height="14" fill="#91bfdb"><title>Somewhat Favorable 25%</title></rect>
+    <rect x="421.43" width="24.57" y="413" height="14" fill="#4575b4"><title>Very Favorable 7%</title></rect>
+    <rect x="95" width="38.61" y="428" height="14" fill="#d73027"><title>Very Unfavorable 11%</title></rect>
+    <rect x="133.61" width="42.12" y="428" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 12%</title></rect>
+    <rect x="175.73" width="161.46" y="428" height="14" fill="#fee090"><title>Don’t know 46%</title></rect>
+    <rect x="337.19" width="56.16" y="428" height="14" fill="#e0f3f8"><title>Have not heard of them 16%</title></rect>
+    <rect x="393.35" width="42.12" y="428" height="14" fill="#91bfdb"><title>Somewhat Favorable 12%</title></rect>
+    <rect x="435.47" width="10.53" y="428" height="14" fill="#4575b4"><title>Very Favorable 3%</title></rect>
+    <rect x="95" width="28.08" y="443" height="14" fill="#d73027"><title>Very Unfavorable 8%</title></rect>
+    <rect x="123.08" width="38.61" y="443" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 11%</title></rect>
+    <rect x="161.69" width="164.97" y="443" height="14" fill="#fee090"><title>Don’t know 47%</title></rect>
+    <rect x="326.66" width="35.1" y="443" height="14" fill="#e0f3f8"><title>Have not heard of them 10%</title></rect>
+    <rect x="361.76" width="63.18" y="443" height="14" fill="#91bfdb"><title>Somewhat Favorable 18%</title></rect>
+    <rect x="424.94" width="21.06" y="443" height="14" fill="#4575b4"><title>Very Favorable 6%</title></rect>
+    <rect x="95" width="49.14" y="458" height="14" fill="#d73027"><title>Very Unfavorable 14%</title></rect>
+    <rect x="144.14" width="56.16" y="458" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 16%</title></rect>
+    <rect x="200.3" width="129.87" y="458" height="14" fill="#fee090"><title>Don’t know 37%</title></rect>
+    <rect x="330.17" width="28.08" y="458" height="14" fill="#e0f3f8"><title>Have not heard of them 8%</title></rect>
+    <rect x="358.25" width="70.2" y="458" height="14" fill="#91bfdb"><title>Somewhat Favorable 20%</title></rect>
+    <rect x="428.45" width="17.55" y="458" height="14" fill="#4575b4"><title>Very Favorable 5%</title></rect>
+    <rect x="95" width="28.08" y="473" height="14" fill="#d73027"><title>Very Unfavorable 8%</title></rect>
+    <rect x="123.08" width="31.59" y="473" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="154.67" width="77.22" y="473" height="14" fill="#fee090"><title>Don’t know 22%</title></rect>
+    <rect x="231.89" width="10.53" y="473" height="14" fill="#e0f3f8"><title>Have not heard of them 3%</title></rect>
+    <rect x="242.42" width="112.32" y="473" height="14" fill="#91bfdb"><title>Somewhat Favorable 32%</title></rect>
+    <rect x="354.74" width="91.26" y="473" height="14" fill="#4575b4"><title>Very Favorable 26%</title></rect>
+    <rect x="95" width="14.327" y="488" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="109.327" width="35.816" y="488" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="145.143" width="100.286" y="488" height="14" fill="#fee090"><title>Don’t know 28%</title></rect>
+    <rect x="245.429" width="17.908" y="488" height="14" fill="#e0f3f8"><title>Have not heard of them 5%</title></rect>
+    <rect x="263.337" width="121.776" y="488" height="14" fill="#91bfdb"><title>Somewhat Favorable 34%</title></rect>
+    <rect x="385.112" width="60.888" y="488" height="14" fill="#4575b4"><title>Very Favorable 17%</title></rect>
+    <rect x="95" width="13.901" y="503" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="108.901" width="24.327" y="503" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 7%</title></rect>
+    <rect x="133.228" width="86.881" y="503" height="14" fill="#fee090"><title>Don’t know 25%</title></rect>
+    <rect x="220.109" width="24.327" y="503" height="14" fill="#e0f3f8"><title>Have not heard of them 7%</title></rect>
+    <rect x="244.436" width="125.109" y="503" height="14" fill="#91bfdb"><title>Somewhat Favorable 36%</title></rect>
+    <rect x="369.545" width="76.455" y="503" height="14" fill="#4575b4"><title>Very Favorable 22%</title></rect>
+    <rect x="95" width="13.901" y="518" height="14" fill="#d73027"><title>Very Unfavorable 4%</title></rect>
+    <rect x="108.901" width="34.752" y="518" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="143.653" width="41.703" y="518" height="14" fill="#fee090"><title>Don’t know 12%</title></rect>
+    <rect x="185.356" width="6.95" y="518" height="14" fill="#e0f3f8"><title>Have not heard of them 2%</title></rect>
+    <rect x="192.307" width="132.059" y="518" height="14" fill="#91bfdb"><title>Somewhat Favorable 38%</title></rect>
+    <rect x="324.366" width="121.634" y="518" height="14" fill="#4575b4"><title>Very Favorable 35%</title></rect>
+    <rect x="95" width="59.67" y="533" height="14" fill="#d73027"><title>Very Unfavorable 17%</title></rect>
+    <rect x="154.67" width="63.18" y="533" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 18%</title></rect>
+    <rect x="217.85" width="73.71" y="533" height="14" fill="#fee090"><title>Don’t know 21%</title></rect>
+    <rect x="291.56" width="24.57" y="533" height="14" fill="#e0f3f8"><title>Have not heard of them 7%</title></rect>
+    <rect x="316.13" width="98.28" y="533" height="14" fill="#91bfdb"><title>Somewhat Favorable 28%</title></rect>
+    <rect x="414.41" width="31.59" y="533" height="14" fill="#4575b4"><title>Very Favorable 9%</title></rect>
+    <rect x="95" width="118.158" y="548" height="14" fill="#d73027"><title>Very Unfavorable 34%</title></rect>
+    <rect x="213.158" width="79.931" y="548" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 23%</title></rect>
+    <rect x="293.089" width="48.653" y="548" height="14" fill="#fee090"><title>Don’t know 14%</title></rect>
+    <rect x="341.743" width="10.426" y="548" height="14" fill="#e0f3f8"><title>Have not heard of them 3%</title></rect>
+    <rect x="352.168" width="66.03" y="548" height="14" fill="#91bfdb"><title>Somewhat Favorable 19%</title></rect>
+    <rect x="418.198" width="27.802" y="548" height="14" fill="#4575b4"><title>Very Favorable 8%</title></rect>
+    <rect x="95" width="28.08" y="563" height="14" fill="#d73027"><title>Very Unfavorable 8%</title></rect>
+    <rect x="123.08" width="77.22" y="563" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 22%</title></rect>
+    <rect x="200.3" width="87.75" y="563" height="14" fill="#fee090"><title>Don’t know 25%</title></rect>
+    <rect x="288.05" width="14.04" y="563" height="14" fill="#e0f3f8"><title>Have not heard of them 4%</title></rect>
+    <rect x="302.09" width="119.34" y="563" height="14" fill="#91bfdb"><title>Somewhat Favorable 34%</title></rect>
+    <rect x="421.43" width="24.57" y="563" height="14" fill="#4575b4"><title>Very Favorable 7%</title></rect>
+    <rect x="95" width="70.2" y="578" height="14" fill="#d73027"><title>Very Unfavorable 20%</title></rect>
+    <rect x="165.2" width="42.12" y="578" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 12%</title></rect>
+    <rect x="207.32" width="63.18" y="578" height="14" fill="#fee090"><title>Don’t know 18%</title></rect>
+    <rect x="270.5" width="17.55" y="578" height="14" fill="#e0f3f8"><title>Have not heard of them 5%</title></rect>
+    <rect x="288.05" width="77.22" y="578" height="14" fill="#91bfdb"><title>Somewhat Favorable 22%</title></rect>
+    <rect x="365.27" width="80.73" y="578" height="14" fill="#4575b4"><title>Very Favorable 23%</title></rect>
+    <rect x="95" width="59.67" y="593" height="14" fill="#d73027"><title>Very Unfavorable 17%</title></rect>
+    <rect x="154.67" width="49.14" y="593" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 14%</title></rect>
+    <rect x="203.81" width="42.12" y="593" height="14" fill="#fee090"><title>Don’t know 12%</title></rect>
+    <rect x="245.93" width="10.53" y="593" height="14" fill="#e0f3f8"><title>Have not heard of them 3%</title></rect>
+    <rect x="256.46" width="80.73" y="593" height="14" fill="#91bfdb"><title>Somewhat Favorable 23%</title></rect>
+    <rect x="337.19" width="108.81" y="593" height="14" fill="#4575b4"><title>Very Favorable 31%</title></rect>
+    <rect x="95" width="59.67" y="608" height="14" fill="#d73027"><title>Very Unfavorable 17%</title></rect>
+    <rect x="154.67" width="94.77" y="608" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 27%</title></rect>
+    <rect x="249.44" width="38.61" y="608" height="14" fill="#fee090"><title>Don’t know 11%</title></rect>
+    <rect x="288.05" width="3.51" y="608" height="14" fill="#e0f3f8"><title>Have not heard of them 1%</title></rect>
+    <rect x="291.56" width="115.83" y="608" height="14" fill="#91bfdb"><title>Somewhat Favorable 33%</title></rect>
+    <rect x="407.39" width="38.61" y="608" height="14" fill="#4575b4"><title>Very Favorable 11%</title></rect>
+    <rect x="95" width="78" y="623" height="14" fill="#d73027"><title>Very Unfavorable 22%</title></rect>
+    <rect x="173" width="70.909" y="623" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 20%</title></rect>
+    <rect x="243.909" width="35.455" y="623" height="14" fill="#fee090"><title>Don’t know 10%</title></rect>
+    <rect x="279.364" width="7.091" y="623" height="14" fill="#e0f3f8"><title>Have not heard of them 2%</title></rect>
+    <rect x="286.455" width="106.364" y="623" height="14" fill="#91bfdb"><title>Somewhat Favorable 30%</title></rect>
+    <rect x="392.818" width="53.182" y="623" height="14" fill="#4575b4"><title>Very Favorable 15%</title></rect>
+    <rect x="95" width="66.69" y="638" height="14" fill="#d73027"><title>Very Unfavorable 19%</title></rect>
+    <rect x="161.69" width="84.24" y="638" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 24%</title></rect>
+    <rect x="245.93" width="38.61" y="638" height="14" fill="#fee090"><title>Don’t know 11%</title></rect>
+    <rect x="284.54" width="14.04" y="638" height="14" fill="#e0f3f8"><title>Have not heard of them 4%</title></rect>
+    <rect x="298.58" width="112.32" y="638" height="14" fill="#91bfdb"><title>Somewhat Favorable 32%</title></rect>
+    <rect x="410.9" width="35.1" y="638" height="14" fill="#4575b4"><title>Very Favorable 10%</title></rect>
+    <rect x="95" width="108.81" y="653" height="14" fill="#d73027"><title>Very Unfavorable 31%</title></rect>
+    <rect x="203.81" width="35.1" y="653" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 10%</title></rect>
+    <rect x="238.91" width="14.04" y="653" height="14" fill="#fee090"><title>Don’t know 4%</title></rect>
+    <rect x="252.95" width="3.51" y="653" height="14" fill="#e0f3f8"><title>Have not heard of them 1%</title></rect>
+    <rect x="256.46" width="63.18" y="653" height="14" fill="#91bfdb"><title>Somewhat Favorable 18%</title></rect>
+    <rect x="319.64" width="126.36" y="653" height="14" fill="#4575b4"><title>Very Favorable 36%</title></rect>
+    <rect x="95" width="166.636" y="668" height="14" fill="#d73027"><title>Very Unfavorable 47%</title></rect>
+    <rect x="261.636" width="24.818" y="668" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 7%</title></rect>
+    <rect x="286.455" width="17.727" y="668" height="14" fill="#fee090"><title>Don’t know 5%</title></rect>
+    <rect x="304.182" width="3.545" y="668" height="14" fill="#e0f3f8"><title>Have not heard of them 1%</title></rect>
+    <rect x="307.727" width="56.727" y="668" height="14" fill="#91bfdb"><title>Somewhat Favorable 16%</title></rect>
+    <rect x="364.455" width="81.545" y="668" height="14" fill="#4575b4"><title>Very Favorable 23%</title></rect>
+    <rect x="95" width="124.091" y="683" height="14" fill="#d73027"><title>Very Unfavorable 35%</title></rect>
+    <rect x="219.091" width="31.909" y="683" height="14" fill="#fc8d59"><title>Somewhat Unfavorable 9%</title></rect>
+    <rect x="251" width="21.273" y="683" height="14" fill="#fee090"><title>Don’t know 6%</title></rect>
+    <rect x="272.273" width="7.091" y="683" height="14" fill="#e0f3f8"><title>Have not heard of them 2%</title></rect>
+    <rect x="279.364" width="74.455" y="683" height="14" fill="#91bfdb"><title>Somewhat Favorable 21%</title></rect>
+    <rect x="353.818" width="92.182" y="683" height="14" fill="#4575b4"><title>Very Favorable 26%</title></rect>
+  </g>
+  <g aria-label="tick" stroke="white" transform="translate(0.5,0)">
+    <line x1="270.5" x2="270.5" y1="20" y2="700"></line>
+  </g>
+</svg>

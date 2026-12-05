@@ -1,0 +1,66 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="120" viewBox="0 0 640 120" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,10.5)">
+    <path transform="translate(40,23)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,45)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,67)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" transform="translate(-8.5,10.5)">
+    <text y="0.32em" transform="translate(40,23)">Adelie</text>
+    <text y="0.32em" transform="translate(40,45)">Chinstrap</text>
+    <text y="0.32em" transform="translate(40,67)">Gentoo</text>
+  </g>
+  <g aria-label="y-axis label" transform="translate(-36.5,0.5)">
+    <text y="0.71em" transform="translate(40,55) rotate(-90)">species</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,0)">
+    <path transform="translate(40,90)" d="M0,0L0,6"></path>
+    <path transform="translate(116.316,90)" d="M0,0L0,6"></path>
+    <path transform="translate(192.632,90)" d="M0,0L0,6"></path>
+    <path transform="translate(268.947,90)" d="M0,0L0,6"></path>
+    <path transform="translate(345.263,90)" d="M0,0L0,6"></path>
+    <path transform="translate(421.579,90)" d="M0,0L0,6"></path>
+    <path transform="translate(497.895,90)" d="M0,0L0,6"></path>
+    <path transform="translate(574.211,90)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,9.5)">
+    <text y="0.71em" transform="translate(40,90)">0</text>
+    <text y="0.71em" transform="translate(116.316,90)">20</text>
+    <text y="0.71em" transform="translate(192.632,90)">40</text>
+    <text y="0.71em" transform="translate(268.947,90)">60</text>
+    <text y="0.71em" transform="translate(345.263,90)">80</text>
+    <text y="0.71em" transform="translate(421.579,90)">100</text>
+    <text y="0.71em" transform="translate(497.895,90)">120</text>
+    <text y="0.71em" transform="translate(574.211,90)">140</text>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(17.5,27.5)">
+    <text transform="translate(620,90)">Frequency →</text>
+  </g>
+  <g aria-label="bar">
+    <rect x="40" width="278.553" y="23" height="20" fill="#efb118"></rect>
+    <rect x="40" width="129.737" y="45" height="20" fill="#efb118"></rect>
+    <rect x="40" width="232.763" y="67" height="20" fill="#efb118"></rect>
+    <rect x="318.553" width="278.553" y="23" height="20" fill="#4269d0"></rect>
+    <rect x="169.737" width="129.737" y="45" height="20" fill="#4269d0"></rect>
+    <rect x="272.763" width="221.316" y="67" height="20" fill="#4269d0"></rect>
+    <rect x="597.105" width="22.895" y="23" height="20" fill="#ff725c"></rect>
+    <rect x="494.079" width="19.079" y="67" height="20" fill="#ff725c"></rect>
+  </g>
+  <g aria-label="rule" stroke="currentColor" transform="translate(0.5,0)">
+    <line x1="40" x2="40" y1="20" y2="90"></line>
+  </g>
+  <g aria-label="tip" fill="var(--plot-background)" stroke="currentColor" pointer-events="none" text-anchor="start" transform="translate(0.5,10.5)"></g>
+</svg>

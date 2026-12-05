@@ -1,0 +1,32 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install
+      - run: pnpm run test
+      - run: pnpm run lint
+      - run: pnpm run tsc
+      - run: pnpm run prettier
+      - run: pnpm run prepublishOnly
+      - run: pnpm run docs:build
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: test-output-changes
+          path: test/output/*-changed.*

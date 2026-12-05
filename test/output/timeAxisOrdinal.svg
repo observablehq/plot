@@ -1,0 +1,130 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,370)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,332.195)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,294.39)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,256.585)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,218.779)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,180.974)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,143.169)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,105.364)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,67.559)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,29.754)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,370)">0</text>
+    <text y="0.32em" transform="translate(40,332.195)">20</text>
+    <text y="0.32em" transform="translate(40,294.39)">40</text>
+    <text y="0.32em" transform="translate(40,256.585)">60</text>
+    <text y="0.32em" transform="translate(40,218.779)">80</text>
+    <text y="0.32em" transform="translate(40,180.974)">100</text>
+    <text y="0.32em" transform="translate(40,143.169)">120</text>
+    <text y="0.32em" transform="translate(40,105.364)">140</text>
+    <text y="0.32em" transform="translate(40,67.559)">160</text>
+    <text y="0.32em" transform="translate(40,29.754)">180</text>
+  </g>
+  <g aria-label="y-axis label" text-anchor="start" transform="translate(-36.5,-16.5)">
+    <text y="0.71em" transform="translate(40,20)">↑ Close</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(4.772,0)">
+    <path transform="translate(59.935,370)" d="M0,0L0,6"></path>
+    <path transform="translate(116.89,370)" d="M0,0L0,6"></path>
+    <path transform="translate(173.846,370)" d="M0,0L0,6"></path>
+    <path transform="translate(230.802,370)" d="M0,0L0,6"></path>
+    <path transform="translate(287.758,370)" d="M0,0L0,6"></path>
+    <path transform="translate(344.714,370)" d="M0,0L0,6"></path>
+    <path transform="translate(401.669,370)" d="M0,0L0,6"></path>
+    <path transform="translate(458.625,370)" d="M0,0L0,6"></path>
+    <path transform="translate(515.581,370)" d="M0,0L0,6"></path>
+    <path transform="translate(572.537,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(4.772,9.5)">
+    <text transform="translate(59.935,370)"><tspan x="0" y="0.71em">Jul</tspan><tspan x="0" dy="1em">2013</tspan></text>
+    <text transform="translate(116.89,370)"><tspan x="0" y="0.71em">Jan</tspan><tspan x="0" dy="1em">2014</tspan></text>
+    <text y="0.71em" transform="translate(173.846,370)">Jul</text>
+    <text transform="translate(230.802,370)"><tspan x="0" y="0.71em">Jan</tspan><tspan x="0" dy="1em">2015</tspan></text>
+    <text y="0.71em" transform="translate(287.758,370)">Jul</text>
+    <text transform="translate(344.714,370)"><tspan x="0" y="0.71em">Jan</tspan><tspan x="0" dy="1em">2016</tspan></text>
+    <text y="0.71em" transform="translate(401.669,370)">Jul</text>
+    <text transform="translate(458.625,370)"><tspan x="0" y="0.71em">Jan</tspan><tspan x="0" dy="1em">2017</tspan></text>
+    <text y="0.71em" transform="translate(515.581,370)">Jul</text>
+    <text transform="translate(572.537,370)"><tspan x="0" y="0.71em">Jan</tspan><tspan x="0" dy="1em">2018</tspan></text>
+  </g>
+  <g aria-label="bar">
+    <rect x="40.949" width="8.543" y="250.499" height="119.501"><title>2013-05-13</title></rect>
+    <rect x="50.442" width="8.543" y="253.375" height="116.625"><title>2013-06-03</title></rect>
+    <rect x="59.935" width="8.543" y="254.721" height="115.279"><title>2013-07-01</title></rect>
+    <rect x="69.427" width="8.543" y="237.619" height="132.381"><title>2013-08-01</title></rect>
+    <rect x="78.92" width="8.543" y="239.804" height="130.196"><title>2013-09-03</title></rect>
+    <rect x="88.412" width="8.543" y="234.682" height="135.318"><title>2013-10-01</title></rect>
+    <rect x="97.905" width="8.543" y="229.372" height="140.628"><title>2013-11-01</title></rect>
+    <rect x="107.398" width="8.543" y="218.634" height="151.366"><title>2013-12-02</title></rect>
+    <rect x="116.89" width="8.543" y="223.246" height="146.754"><title>2014-01-02</title></rect>
+    <rect x="126.383" width="8.543" y="227.542" height="142.458"><title>2014-02-03</title></rect>
+    <rect x="135.876" width="8.543" y="226.502" height="143.498"><title>2014-03-03</title></rect>
+    <rect x="145.368" width="8.543" y="226.565" height="143.435"><title>2014-04-01</title></rect>
+    <rect x="154.861" width="8.543" y="208.65" height="161.35"><title>2014-05-01</title></rect>
+    <rect x="164.354" width="8.543" y="195.945" height="174.055"><title>2014-06-02</title></rect>
+    <rect x="173.846" width="8.543" y="189.792" height="180.208"><title>2014-07-01</title></rect>
+    <rect x="183.339" width="8.543" y="184.793" height="185.207"><title>2014-08-01</title></rect>
+    <rect x="192.831" width="8.543" y="179.16" height="190.84"><title>2014-09-02</title></rect>
+    <rect x="202.324" width="8.543" y="179.594" height="190.406"><title>2014-10-01</title></rect>
+    <rect x="211.817" width="8.543" y="154.53" height="215.47"><title>2014-11-03</title></rect>
+    <rect x="221.309" width="8.543" y="157.289" height="212.711"><title>2014-12-01</title></rect>
+    <rect x="230.802" width="8.543" y="162.686" height="207.314"><title>2015-01-02</title></rect>
+    <rect x="240.295" width="8.543" y="129.786" height="240.214"><title>2015-02-02</title></rect>
+    <rect x="249.787" width="8.543" y="131.09" height="238.91"><title>2015-03-02</title></rect>
+    <rect x="259.28" width="8.543" y="130.221" height="239.779"><title>2015-04-01</title></rect>
+    <rect x="268.773" width="8.543" y="126.251" height="243.749"><title>2015-05-01</title></rect>
+    <rect x="278.265" width="8.543" y="128.794" height="241.206"><title>2015-06-01</title></rect>
+    <rect x="287.758" width="8.543" y="132.933" height="237.067"><title>2015-07-01</title></rect>
+    <rect x="297.25" width="8.543" y="152.602" height="217.398"><title>2015-08-03</title></rect>
+    <rect x="306.743" width="8.543" y="155.645" height="214.355"><title>2015-09-01</title></rect>
+    <rect x="316.236" width="8.543" y="158.622" height="211.378"><title>2015-10-01</title></rect>
+    <rect x="325.728" width="8.543" y="146.638" height="223.362"><title>2015-11-02</title></rect>
+    <rect x="335.221" width="8.543" y="160.342" height="209.658"><title>2015-12-01</title></rect>
+    <rect x="344.714" width="8.543" y="185.908" height="184.092"><title>2016-01-04</title></rect>
+    <rect x="354.206" width="8.543" y="188.195" height="181.805"><title>2016-02-01</title></rect>
+    <rect x="363.699" width="8.543" y="171.74" height="198.26"><title>2016-03-01</title></rect>
+    <rect x="373.191" width="8.543" y="164.831" height="205.169"><title>2016-04-01</title></rect>
+    <rect x="382.684" width="8.543" y="191.957" height="178.043"><title>2016-05-02</title></rect>
+    <rect x="392.177" width="8.543" y="186.191" height="183.809"><title>2016-06-01</title></rect>
+    <rect x="401.669" width="8.543" y="184.679" height="185.321"><title>2016-07-01</title></rect>
+    <rect x="411.162" width="8.543" y="165.852" height="204.148"><title>2016-08-01</title></rect>
+    <rect x="420.655" width="8.543" y="156.949" height="213.051"><title>2016-09-01</title></rect>
+    <rect x="430.147" width="8.543" y="150.163" height="219.837"><title>2016-10-03</title></rect>
+    <rect x="439.64" width="8.543" y="161.089" height="208.911"><title>2016-11-01</title></rect>
+    <rect x="449.133" width="8.543" y="151.07" height="218.93"><title>2016-12-01</title></rect>
+    <rect x="458.625" width="8.543" y="143.405" height="226.595"><title>2017-01-03</title></rect>
+    <rect x="468.118" width="8.543" y="114.777" height="255.223"><title>2017-02-01</title></rect>
+    <rect x="477.61" width="8.543" y="105.383" height="264.617"><title>2017-03-01</title></rect>
+    <rect x="487.103" width="8.543" y="99.051" height="270.949"><title>2017-04-03</title></rect>
+    <rect x="496.596" width="8.543" y="80.224" height="289.776"><title>2017-05-01</title></rect>
+    <rect x="506.088" width="8.543" y="94.306" height="275.694"><title>2017-06-01</title></rect>
+    <rect x="515.581" width="8.543" y="87.841" height="282.159"><title>2017-07-03</title></rect>
+    <rect x="525.074" width="8.543" y="67.975" height="302.025"><title>2017-08-01</title></rect>
+    <rect x="534.566" width="8.543" y="70.111" height="299.889"><title>2017-09-01</title></rect>
+    <rect x="544.059" width="8.543" y="74.496" height="295.504"><title>2017-10-02</title></rect>
+    <rect x="553.552" width="8.543" y="42.853" height="327.147"><title>2017-11-01</title></rect>
+    <rect x="563.044" width="8.543" y="46.029" height="323.971"><title>2017-12-01</title></rect>
+    <rect x="572.537" width="8.543" y="40.471" height="329.529"><title>2018-01-02</title></rect>
+    <rect x="582.029" width="8.543" y="52.853" height="317.147"><title>2018-02-01</title></rect>
+    <rect x="591.522" width="8.543" y="38.638" height="331.362"><title>2018-03-01</title></rect>
+    <rect x="601.015" width="8.543" y="48.562" height="321.438"><title>2018-04-02</title></rect>
+    <rect x="610.507" width="8.543" y="20" height="350"><title>2018-05-01</title></rect>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="293.667" viewBox="0 0 640 293.667" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="rect" fill="none" stroke="currentColor">
+    <rect x="3" y="3" width="30.583" height="30.583"></rect>
+    <rect x="405.417" y="3" width="30.583" height="30.583"></rect>
+    <rect x="332.25" y="39.583" width="30.583" height="30.583"></rect>
+    <rect x="368.833" y="39.583" width="30.583" height="30.583"></rect>
+    <rect x="405.417" y="39.583" width="30.583" height="30.583"></rect>
+    <rect x="39.583" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="76.167" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="112.75" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="149.333" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="185.917" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="222.5" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="332.25" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="368.833" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="405.417" y="76.167" width="30.583" height="30.583"></rect>
+    <rect x="39.583" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="76.167" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="112.75" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="149.333" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="185.917" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="222.5" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="295.667" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="332.25" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="368.833" y="112.75" width="30.583" height="30.583"></rect>
+    <rect x="3" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="39.583" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="76.167" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="112.75" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="149.333" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="185.917" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="222.5" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="295.667" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="332.25" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="368.833" y="149.333" width="30.583" height="30.583"></rect>
+    <rect x="76.167" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="112.75" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="149.333" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="185.917" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="222.5" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="295.667" y="185.917" width="30.583" height="30.583"></rect>
+    <rect x="112.75" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="149.333" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="185.917" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="222.5" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="295.667" y="222.5" width="30.583" height="30.583"></rect>
+    <rect x="3" y="259.083" width="30.583" height="30.583"></rect>
+    <rect x="259.083" y="259.083" width="30.583" height="30.583"></rect>
+  </g>
+  <g aria-label="text" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke" text-anchor="end" transform="translate(-9.5,0.5)">
+    <text y="0.32em" transform="translate(639,18.292)">AK,ME</text>
+    <text y="0.32em" transform="translate(639,164.625)">CA,NV,UT,CO,KS,MO,KY,WV,DC,MD,DE</text>
+    <text y="0.32em" transform="translate(639,274.375)">HI,FL</text>
+    <text y="0.32em" transform="translate(639,91.458)">WA,MT,ND,SD,MN,WI,MI,NY,CT,RI</text>
+    <text y="0.32em" transform="translate(639,128.042)">OR,ID,WY,NE,IA,IL,IN,OH,PA,NJ</text>
+    <text y="0.32em" transform="translate(639,201.208)">AZ,NM,OK,AR,TN,VA,NC</text>
+    <text y="0.32em" transform="translate(639,237.792)">TX,LA,MS,AL,GA,SC</text>
+    <text y="0.32em" transform="translate(639,54.875)">VT,NH,MA</text>
+  </g>
+</svg>

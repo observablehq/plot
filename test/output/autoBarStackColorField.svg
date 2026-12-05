@@ -1,0 +1,177 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,370)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,328.034)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,286.067)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,244.101)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,202.134)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,160.168)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,118.201)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,76.235)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,34.269)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,370)">0</text>
+    <text y="0.32em" transform="translate(40,328.034)">100</text>
+    <text y="0.32em" transform="translate(40,286.067)">200</text>
+    <text y="0.32em" transform="translate(40,244.101)">300</text>
+    <text y="0.32em" transform="translate(40,202.134)">400</text>
+    <text y="0.32em" transform="translate(40,160.168)">500</text>
+    <text y="0.32em" transform="translate(40,118.201)">600</text>
+    <text y="0.32em" transform="translate(40,76.235)">700</text>
+    <text y="0.32em" transform="translate(40,34.269)">800</text>
+  </g>
+  <g aria-label="y-axis label" text-anchor="start" transform="translate(-36.5,-16.5)">
+    <text y="0.71em" transform="translate(40,20)">↑ Frequency</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,0)">
+    <path transform="translate(40,370)" d="M0,0L0,6"></path>
+    <path transform="translate(96.863,370)" d="M0,0L0,6"></path>
+    <path transform="translate(153.725,370)" d="M0,0L0,6"></path>
+    <path transform="translate(210.588,370)" d="M0,0L0,6"></path>
+    <path transform="translate(267.451,370)" d="M0,0L0,6"></path>
+    <path transform="translate(324.314,370)" d="M0,0L0,6"></path>
+    <path transform="translate(381.176,370)" d="M0,0L0,6"></path>
+    <path transform="translate(438.039,370)" d="M0,0L0,6"></path>
+    <path transform="translate(494.902,370)" d="M0,0L0,6"></path>
+    <path transform="translate(551.765,370)" d="M0,0L0,6"></path>
+    <path transform="translate(608.627,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,9.5)">
+    <text y="0.71em" transform="translate(40,370)">1.2</text>
+    <text y="0.71em" transform="translate(96.863,370)">1.3</text>
+    <text y="0.71em" transform="translate(153.725,370)">1.4</text>
+    <text y="0.71em" transform="translate(210.588,370)">1.5</text>
+    <text y="0.71em" transform="translate(267.451,370)">1.6</text>
+    <text y="0.71em" transform="translate(324.314,370)">1.7</text>
+    <text y="0.71em" transform="translate(381.176,370)">1.8</text>
+    <text y="0.71em" transform="translate(438.039,370)">1.9</text>
+    <text y="0.71em" transform="translate(494.902,370)">2.0</text>
+    <text y="0.71em" transform="translate(551.765,370)">2.1</text>
+    <text y="0.71em" transform="translate(608.627,370)">2.2</text>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(17.5,27.5)">
+    <text transform="translate(620,370)">height →</text>
+  </g>
+  <g aria-label="rect">
+    <rect x="41" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="109.235" y="369.161" width="10.373" height="0.839" fill="rgb(35, 23, 27)"></rect>
+    <rect x="120.608" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="131.98" y="369.161" width="10.373" height="0.839" fill="rgb(35, 23, 27)"></rect>
+    <rect x="143.353" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="154.725" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="166.098" y="368.321" width="10.373" height="1.679" fill="rgb(35, 23, 27)"></rect>
+    <rect x="177.471" y="365.803" width="10.373" height="4.197" fill="rgb(35, 23, 27)"></rect>
+    <rect x="188.843" y="367.062" width="10.373" height="2.938" fill="rgb(35, 23, 27)"></rect>
+    <rect x="200.216" y="364.544" width="10.373" height="5.456" fill="rgb(35, 23, 27)"></rect>
+    <rect x="211.588" y="354.892" width="10.373" height="15.108" fill="rgb(35, 23, 27)"></rect>
+    <rect x="222.961" y="338.525" width="10.373" height="31.475" fill="rgb(35, 23, 27)"></rect>
+    <rect x="234.333" y="333.07" width="10.373" height="36.93" fill="rgb(35, 23, 27)"></rect>
+    <rect x="245.706" y="322.158" width="10.373" height="47.842" fill="rgb(35, 23, 27)"></rect>
+    <rect x="257.078" y="293.201" width="10.373" height="76.799" fill="rgb(35, 23, 27)"></rect>
+    <rect x="268.451" y="227.734" width="10.373" height="142.266" fill="rgb(35, 23, 27)"></rect>
+    <rect x="279.824" y="212.626" width="10.373" height="157.374" fill="rgb(35, 23, 27)"></rect>
+    <rect x="291.196" y="137.506" width="10.373" height="232.494" fill="rgb(35, 23, 27)"></rect>
+    <rect x="302.569" y="174.856" width="10.373" height="195.144" fill="rgb(35, 23, 27)"></rect>
+    <rect x="313.941" y="114.844" width="10.373" height="255.156" fill="rgb(35, 23, 27)"></rect>
+    <rect x="325.314" y="33.849" width="10.373" height="336.151" fill="rgb(35, 23, 27)"></rect>
+    <rect x="336.686" y="48.957" width="10.373" height="321.043" fill="rgb(35, 23, 27)"></rect>
+    <rect x="348.059" y="65.743" width="10.373" height="304.257" fill="rgb(35, 23, 27)"></rect>
+    <rect x="359.431" y="121.978" width="10.373" height="248.022" fill="rgb(35, 23, 27)"></rect>
+    <rect x="370.804" y="109.388" width="10.373" height="260.612" fill="rgb(35, 23, 27)"></rect>
+    <rect x="382.176" y="36.787" width="10.373" height="333.213" fill="rgb(35, 23, 27)"></rect>
+    <rect x="393.549" y="105.612" width="10.373" height="264.388" fill="rgb(35, 23, 27)"></rect>
+    <rect x="404.922" y="138.345" width="10.373" height="231.655" fill="rgb(35, 23, 27)"></rect>
+    <rect x="416.294" y="173.597" width="10.373" height="196.403" fill="rgb(35, 23, 27)"></rect>
+    <rect x="427.667" y="216.823" width="10.373" height="153.177" fill="rgb(35, 23, 27)"></rect>
+    <rect x="439.039" y="201.295" width="10.373" height="168.705" fill="rgb(35, 23, 27)"></rect>
+    <rect x="450.412" y="262.566" width="10.373" height="107.434" fill="rgb(35, 23, 27)"></rect>
+    <rect x="461.784" y="279.353" width="10.373" height="90.647" fill="rgb(35, 23, 27)"></rect>
+    <rect x="473.157" y="303.273" width="10.373" height="66.727" fill="rgb(35, 23, 27)"></rect>
+    <rect x="484.529" y="321.319" width="10.373" height="48.681" fill="rgb(35, 23, 27)"></rect>
+    <rect x="495.902" y="337.686" width="10.373" height="32.314" fill="rgb(35, 23, 27)"></rect>
+    <rect x="507.275" y="344.4" width="10.373" height="25.6" fill="rgb(35, 23, 27)"></rect>
+    <rect x="518.647" y="352.794" width="10.373" height="17.206" fill="rgb(35, 23, 27)"></rect>
+    <rect x="530.02" y="359.508" width="10.373" height="10.492" fill="rgb(35, 23, 27)"></rect>
+    <rect x="541.392" y="362.026" width="10.373" height="7.974" fill="rgb(35, 23, 27)"></rect>
+    <rect x="552.765" y="361.187" width="10.373" height="8.813" fill="rgb(35, 23, 27)"></rect>
+    <rect x="564.137" y="368.741" width="10.373" height="1.259" fill="rgb(35, 23, 27)"></rect>
+    <rect x="575.51" y="368.741" width="10.373" height="1.259" fill="rgb(35, 23, 27)"></rect>
+    <rect x="586.882" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="598.255" y="369.58" width="10.373" height="0.42" fill="rgb(35, 23, 27)"></rect>
+    <rect x="211.588" y="353.633" width="10.373" height="1.259" fill="rgb(47, 157, 245)"></rect>
+    <rect x="222.961" y="337.266" width="10.373" height="1.259" fill="rgb(47, 157, 245)"></rect>
+    <rect x="234.333" y="330.971" width="10.373" height="2.098" fill="rgb(47, 157, 245)"></rect>
+    <rect x="245.706" y="320.06" width="10.373" height="2.098" fill="rgb(47, 157, 245)"></rect>
+    <rect x="257.078" y="289.844" width="10.373" height="3.357" fill="rgb(47, 157, 245)"></rect>
+    <rect x="268.451" y="221.439" width="10.373" height="6.295" fill="rgb(47, 157, 245)"></rect>
+    <rect x="279.824" y="205.492" width="10.373" height="7.134" fill="rgb(47, 157, 245)"></rect>
+    <rect x="291.196" y="129.952" width="10.373" height="7.554" fill="rgb(47, 157, 245)"></rect>
+    <rect x="302.569" y="168.141" width="10.373" height="6.715" fill="rgb(47, 157, 245)"></rect>
+    <rect x="313.941" y="98.477" width="10.373" height="16.367" fill="rgb(47, 157, 245)"></rect>
+    <rect x="325.314" y="20.839" width="10.373" height="13.01" fill="rgb(47, 157, 245)"></rect>
+    <rect x="336.686" y="31.331" width="10.373" height="17.626" fill="rgb(47, 157, 245)"></rect>
+    <rect x="348.059" y="51.475" width="10.373" height="14.269" fill="rgb(47, 157, 245)"></rect>
+    <rect x="359.431" y="108.549" width="10.373" height="13.429" fill="rgb(47, 157, 245)"></rect>
+    <rect x="370.804" y="98.897" width="10.373" height="10.492" fill="rgb(47, 157, 245)"></rect>
+    <rect x="382.176" y="20.839" width="10.373" height="15.947" fill="rgb(47, 157, 245)"></rect>
+    <rect x="393.549" y="88.825" width="10.373" height="16.787" fill="rgb(47, 157, 245)"></rect>
+    <rect x="404.922" y="127.434" width="10.373" height="10.911" fill="rgb(47, 157, 245)"></rect>
+    <rect x="416.294" y="161.427" width="10.373" height="12.17" fill="rgb(47, 157, 245)"></rect>
+    <rect x="427.667" y="204.233" width="10.373" height="12.59" fill="rgb(47, 157, 245)"></rect>
+    <rect x="439.039" y="192.902" width="10.373" height="8.393" fill="rgb(47, 157, 245)"></rect>
+    <rect x="450.412" y="253.753" width="10.373" height="8.813" fill="rgb(47, 157, 245)"></rect>
+    <rect x="461.784" y="271.799" width="10.373" height="7.554" fill="rgb(47, 157, 245)"></rect>
+    <rect x="473.157" y="294.041" width="10.373" height="9.233" fill="rgb(47, 157, 245)"></rect>
+    <rect x="484.529" y="316.703" width="10.373" height="4.616" fill="rgb(47, 157, 245)"></rect>
+    <rect x="495.902" y="331.811" width="10.373" height="5.875" fill="rgb(47, 157, 245)"></rect>
+    <rect x="507.275" y="341.043" width="10.373" height="3.357" fill="rgb(47, 157, 245)"></rect>
+    <rect x="518.647" y="351.954" width="10.373" height="0.839" fill="rgb(47, 157, 245)"></rect>
+    <rect x="530.02" y="357.83" width="10.373" height="1.679" fill="rgb(47, 157, 245)"></rect>
+    <rect x="541.392" y="361.187" width="10.373" height="0.839" fill="rgb(47, 157, 245)"></rect>
+    <rect x="552.765" y="360.348" width="10.373" height="0.839" fill="rgb(47, 157, 245)"></rect>
+    <rect x="609.627" y="369.58" width="10.373" height="0.42" fill="rgb(47, 157, 245)"></rect>
+    <rect x="257.078" y="289.005" width="10.373" height="0.839" fill="rgb(77, 248, 132)"></rect>
+    <rect x="279.824" y="205.072" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="291.196" y="129.532" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="302.569" y="167.302" width="10.373" height="0.839" fill="rgb(77, 248, 132)"></rect>
+    <rect x="313.941" y="97.218" width="10.373" height="1.259" fill="rgb(77, 248, 132)"></rect>
+    <rect x="325.314" y="20" width="10.373" height="0.839" fill="rgb(77, 248, 132)"></rect>
+    <rect x="336.686" y="30.911" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="348.059" y="50.216" width="10.373" height="1.259" fill="rgb(77, 248, 132)"></rect>
+    <rect x="359.431" y="106.871" width="10.373" height="1.679" fill="rgb(77, 248, 132)"></rect>
+    <rect x="370.804" y="98.477" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="382.176" y="20.42" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="393.549" y="88.405" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="416.294" y="161.007" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="439.039" y="192.062" width="10.373" height="0.839" fill="rgb(77, 248, 132)"></rect>
+    <rect x="450.412" y="253.333" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="484.529" y="316.283" width="10.373" height="0.42" fill="rgb(77, 248, 132)"></rect>
+    <rect x="313.941" y="96.799" width="10.373" height="0.42" fill="rgb(222, 221, 50)"></rect>
+    <rect x="348.059" y="49.796" width="10.373" height="0.42" fill="rgb(222, 221, 50)"></rect>
+    <rect x="370.804" y="98.058" width="10.373" height="0.42" fill="rgb(222, 221, 50)"></rect>
+    <rect x="439.039" y="191.643" width="10.373" height="0.42" fill="rgb(222, 221, 50)"></rect>
+    <rect x="473.157" y="293.621" width="10.373" height="0.42" fill="rgb(222, 221, 50)"></rect>
+    <rect x="177.471" y="365.384" width="10.373" height="0.42" fill="rgb(246, 95, 24)"></rect>
+    <rect x="393.549" y="87.986" width="10.373" height="0.42" fill="rgb(246, 95, 24)"></rect>
+    <rect x="461.784" y="271.379" width="10.373" height="0.42" fill="rgb(144, 12, 0)"></rect>
+  </g>
+  <g aria-label="rule" stroke="currentColor" transform="translate(0,0.5)">
+    <line x1="40" x2="620" y1="370" y2="370"></line>
+  </g>
+  <g aria-label="tip" fill="var(--plot-background)" stroke="currentColor" pointer-events="none" text-anchor="start" transform="translate(0.5,0.5)"></g>
+</svg>

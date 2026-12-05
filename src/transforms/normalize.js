@@ -1,6 +1,6 @@
 import {extent, deviation, max, mean, median, min, sum} from "d3";
 import {defined} from "../defined.js";
-import {percentile, take} from "../options.js";
+import {percentile, taker} from "../options.js";
 import {mapX, mapY} from "./map.js";
 
 export function normalizeX(basis, options) {
@@ -15,7 +15,7 @@ export function normalizeY(basis, options) {
 
 export function normalize(basis) {
   if (basis === undefined) return normalizeFirst;
-  if (typeof basis === "function") return normalizeBasis((I, S) => basis(take(S, I)));
+  if (typeof basis === "function") return normalizeBasis(taker(basis));
   if (/^p\d{2}$/i.test(basis)) return normalizeAccessor(percentile(basis));
   switch (`${basis}`.toLowerCase()) {
     case "deviation":
@@ -42,7 +42,7 @@ export function normalize(basis) {
 
 function normalizeBasis(basis) {
   return {
-    map(I, S, T) {
+    mapIndex(I, S, T) {
       const b = +basis(I, S);
       for (const i of I) {
         T[i] = S[i] === null ? NaN : S[i] / b;
@@ -56,9 +56,9 @@ function normalizeAccessor(f) {
 }
 
 const normalizeExtent = {
-  map(I, S, T) {
-    const [s1, s2] = extent(I, (i) => S[i]),
-      d = s2 - s1;
+  mapIndex(I, S, T) {
+    const [s1, s2] = extent(I, (i) => S[i]);
+    const d = s2 - s1;
     for (const i of I) {
       T[i] = S[i] === null ? NaN : (S[i] - s1) / d;
     }
@@ -80,7 +80,7 @@ const normalizeLast = normalizeBasis((I, S) => {
 });
 
 const normalizeDeviation = {
-  map(I, S, T) {
+  mapIndex(I, S, T) {
     const m = mean(I, (i) => S[i]);
     const d = deviation(I, (i) => S[i]);
     for (const i of I) {

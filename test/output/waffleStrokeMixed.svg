@@ -1,0 +1,109 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,342.071)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,302.31)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,262.548)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,222.786)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,183.024)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,143.262)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,103.5)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,63.738)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,23.976)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,342.071)">−6</text>
+    <text y="0.32em" transform="translate(40,302.31)">−4</text>
+    <text y="0.32em" transform="translate(40,262.548)">−2</text>
+    <text y="0.32em" transform="translate(40,222.786)">0</text>
+    <text y="0.32em" transform="translate(40,183.024)">2</text>
+    <text y="0.32em" transform="translate(40,143.262)">4</text>
+    <text y="0.32em" transform="translate(40,103.5)">6</text>
+    <text y="0.32em" transform="translate(40,63.738)">8</text>
+    <text y="0.32em" transform="translate(40,23.976)">10</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(43.5,0)">
+    <path transform="translate(50,370)" d="M0,0L0,6"></path>
+    <path transform="translate(145,370)" d="M0,0L0,6"></path>
+    <path transform="translate(240,370)" d="M0,0L0,6"></path>
+    <path transform="translate(335,370)" d="M0,0L0,6"></path>
+    <path transform="translate(430,370)" d="M0,0L0,6"></path>
+    <path transform="translate(525,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" transform="translate(43.5,9.5)">
+    <text y="0.71em" transform="translate(50,370)">A</text>
+    <text y="0.71em" transform="translate(145,370)">B</text>
+    <text y="0.71em" transform="translate(240,370)">C</text>
+    <text y="0.71em" transform="translate(335,370)">D</text>
+    <text y="0.71em" transform="translate(430,370)">E</text>
+    <text y="0.71em" transform="translate(525,370)">F</text>
+  </g>
+  <g aria-label="waffle" stroke="red">
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-1">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-2">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-3">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-4">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-5">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-6">
+      <rect x="0.5" y="0.5" width="14.905" height="14.905"></rect>
+    </pattern>
+    <path transform="translate(61.19,222.786)" d="M0,15.905L31.81,15.905L31.81,23.857L47.714,23.857L47.714,31.81L63.619,31.81L63.619,-31.81L63.619,-31.81L63.619,-39.762L47.714,-39.762L47.714,-47.714L0,-47.714Z" fill="url(#plot-pattern-1)" stroke="none"></path>
+    <path transform="translate(156.19,222.786)" d="M0,31.81L15.905,31.81L15.905,47.714L15.905,47.714L15.905,47.714L63.619,47.714L63.619,-79.524L47.714,-79.524L47.714,-87.476L31.81,-87.476L31.81,-95.429L0,-95.429Z" fill="url(#plot-pattern-2)" stroke="none"></path>
+    <path transform="translate(251.19,222.786)" d="M0,63.619L47.714,63.619L47.714,71.571L63.619,71.571L63.619,-127.238L31.81,-127.238L31.81,-135.19L15.905,-135.19L15.905,-143.143L0,-143.143Z" fill="url(#plot-pattern-3)" stroke="none"></path>
+    <path transform="translate(346.19,222.786)" d="M0,79.524L31.81,79.524L31.81,95.429L31.81,95.429L31.81,95.429L63.619,95.429L63.619,-143.143L47.714,-143.143L47.714,-143.143L47.714,-143.143L47.714,-159.048L0,-159.048Z" fill="url(#plot-pattern-4)" stroke="none"></path>
+    <path transform="translate(441.19,222.786)" d="M0,95.429L0,95.429L0,103.381L15.905,103.381L15.905,111.333L63.619,111.333L63.619,-174.952L31.81,-174.952L31.81,-182.905L15.905,-182.905L15.905,-190.857L0,-190.857Z" fill="url(#plot-pattern-5)" stroke="none"></path>
+    <path transform="translate(536.19,222.786)" d="M0,127.238L47.714,127.238L47.714,143.143L63.619,143.143L63.619,-190.857L47.714,-190.857L47.714,-190.857L47.714,-190.857L47.714,-206.762L0,-206.762Z" fill="url(#plot-pattern-6)" stroke="none"></path>
+  </g>
+  <g aria-label="waffle" fill="red">
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-7">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-8">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-9">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-10">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-11">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <pattern width="15.905" height="15.905" patternUnits="userSpaceOnUse" id="plot-pattern-12">
+      <rect x="5" y="5" width="5.905" height="5.905"></rect>
+    </pattern>
+    <path transform="translate(61.19,222.786)" d="M0,15.905L31.81,15.905L31.81,23.857L47.714,23.857L47.714,31.81L63.619,31.81L63.619,-31.81L63.619,-31.81L63.619,-39.762L47.714,-39.762L47.714,-47.714L0,-47.714Z" fill="url(#plot-pattern-7)"></path>
+    <path transform="translate(156.19,222.786)" d="M0,31.81L15.905,31.81L15.905,47.714L15.905,47.714L15.905,47.714L63.619,47.714L63.619,-79.524L47.714,-79.524L47.714,-87.476L31.81,-87.476L31.81,-95.429L0,-95.429Z" fill="url(#plot-pattern-8)"></path>
+    <path transform="translate(251.19,222.786)" d="M0,63.619L47.714,63.619L47.714,71.571L63.619,71.571L63.619,-127.238L31.81,-127.238L31.81,-135.19L15.905,-135.19L15.905,-143.143L0,-143.143Z" fill="url(#plot-pattern-9)"></path>
+    <path transform="translate(346.19,222.786)" d="M0,79.524L31.81,79.524L31.81,95.429L31.81,95.429L31.81,95.429L63.619,95.429L63.619,-143.143L47.714,-143.143L47.714,-143.143L47.714,-143.143L47.714,-159.048L0,-159.048Z" fill="url(#plot-pattern-10)"></path>
+    <path transform="translate(441.19,222.786)" d="M0,95.429L0,95.429L0,103.381L15.905,103.381L15.905,111.333L63.619,111.333L63.619,-174.952L31.81,-174.952L31.81,-182.905L15.905,-182.905L15.905,-190.857L0,-190.857Z" fill="url(#plot-pattern-11)"></path>
+    <path transform="translate(536.19,222.786)" d="M0,127.238L47.714,127.238L47.714,143.143L63.619,143.143L63.619,-190.857L47.714,-190.857L47.714,-190.857L47.714,-190.857L47.714,-206.762L0,-206.762Z" fill="url(#plot-pattern-12)"></path>
+  </g>
+  <g aria-label="rule" stroke="currentColor" transform="translate(0,0.5)">
+    <line x1="40" x2="620" y1="222.786" y2="222.786"></line>
+  </g>
+</svg>

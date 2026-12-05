@@ -1,5 +1,5 @@
+import {assert, it} from "vitest";
 import * as Plot from "@observablehq/plot";
-import assert from "assert";
 
 it("rect(data, options) has the expected defaults", () => {
   const rect = Plot.rect(undefined, {x1: "0", y1: "1", x2: "2", y2: "3"});
@@ -54,7 +54,7 @@ it("rect(data, {fill}) allows fill to be a variable color", () => {
   assert.strictEqual(rect.fill, undefined);
   const {fill} = rect.channels;
   assert.strictEqual(fill.value, "4");
-  assert.strictEqual(fill.scale, "color");
+  assert.strictEqual(fill.scale, "auto");
 });
 
 it("rect(data, {stroke}) allows stroke to be a constant color", () => {
@@ -72,5 +72,5 @@ it("rect(data, {stroke}) allows stroke to be a variable color", () => {
   assert.strictEqual(rect.stroke, undefined);
   const {stroke} = rect.channels;
   assert.strictEqual(stroke.value, "4");
-  assert.strictEqual(stroke.scale, "color");
+  assert.strictEqual(stroke.scale, "auto");
 });

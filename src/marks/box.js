@@ -1,5 +1,6 @@
-import {min, max, quantile} from "d3";
-import {marks} from "../plot.js";
+import {max, min, quantile} from "d3";
+import {marks} from "../mark.js";
+import {identity} from "../options.js";
 import {groupX, groupY, groupZ} from "../transforms/group.js";
 import {map} from "../transforms/map.js";
 import {barX, barY} from "./bar.js";
@@ -12,9 +13,10 @@ import {tickX, tickY} from "./tick.js";
 export function boxX(
   data,
   {
-    x = {transform: (x) => x},
+    x = identity,
     y = null,
-    fill = "#ccc",
+    r,
+    fill = "light-dark(#ccc, #555)",
     fillOpacity,
     stroke = "currentColor",
     strokeOpacity,
@@ -28,7 +30,7 @@ export function boxX(
     ruleY(data, group({x1: loqr1, x2: hiqr2}, {x, y, stroke, strokeOpacity, ...options})),
     barX(data, group({x1: "p25", x2: "p75"}, {x, y, fill, fillOpacity, ...options})),
     tickX(data, group({x: "p50"}, {x, y, stroke, strokeOpacity, strokeWidth, sort, ...options})),
-    dot(data, map({x: oqr}, {x, y, z: y, stroke, strokeOpacity, ...options}))
+    dot(data, map({x: oqr}, {x, y, z: y, r, stroke, strokeOpacity, ...options}))
   );
 }
 
@@ -37,9 +39,10 @@ export function boxX(
 export function boxY(
   data,
   {
-    y = {transform: (y) => y},
+    y = identity,
     x = null,
-    fill = "#ccc",
+    r,
+    fill = "light-dark(#ccc, #555)",
     fillOpacity,
     stroke = "currentColor",
     strokeOpacity,
@@ -53,7 +56,7 @@ export function boxY(
     ruleX(data, group({y1: loqr1, y2: hiqr2}, {x, y, stroke, strokeOpacity, ...options})),
     barY(data, group({y1: "p25", y2: "p75"}, {x, y, fill, fillOpacity, ...options})),
     tickY(data, group({y: "p50"}, {x, y, stroke, strokeOpacity, strokeWidth, sort, ...options})),
-    dot(data, map({y: oqr}, {x, y, z: x, stroke, strokeOpacity, ...options}))
+    dot(data, map({y: oqr}, {x, y, z: x, r, stroke, strokeOpacity, ...options}))
   );
 }
 
@@ -64,20 +67,20 @@ function oqr(values) {
   return values.map((v) => (v < r1 || v > r2 ? v : NaN));
 }
 
-function loqr1(values, value) {
-  const lo = quartile1(values, value) * 2.5 - quartile3(values, value) * 1.5;
+function loqr1(values) {
+  const lo = quartile1(values) * 2.5 - quartile3(values) * 1.5;
   return min(values, (d) => (d >= lo ? d : NaN));
 }
 
-function hiqr2(values, value) {
-  const hi = quartile3(values, value) * 2.5 - quartile1(values, value) * 1.5;
+function hiqr2(values) {
+  const hi = quartile3(values) * 2.5 - quartile1(values) * 1.5;
   return max(values, (d) => (d <= hi ? d : NaN));
 }
 
-function quartile1(values, value) {
-  return quantile(values, 0.25, value);
+function quartile1(values) {
+  return quantile(values, 0.25);
 }
 
-function quartile3(values, value) {
-  return quantile(values, 0.75, value);
+function quartile3(values) {
+  return quantile(values, 0.75);
 }

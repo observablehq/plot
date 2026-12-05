@@ -1,6 +1,6 @@
+import {assert, it} from "vitest";
 import * as Plot from "@observablehq/plot";
 import {curveLinear, curveStep} from "d3";
-import assert from "assert";
 
 it("area(data, options) has the expected defaults", () => {
   const area = Plot.area(undefined, {x1: "0", y1: "1"});
@@ -73,7 +73,7 @@ it("area(data, {fill}) allows fill to be a variable color", () => {
   assert.strictEqual(area.fill, undefined);
   const {fill} = area.channels;
   assert.strictEqual(fill.value, "x");
-  assert.strictEqual(fill.scale, "color");
+  assert.strictEqual(fill.scale, "auto");
 });
 
 it("area(data, {fill}) implies a default z channel if fill is variable", () => {
@@ -98,7 +98,7 @@ it("area(data, {stroke}) allows stroke to be a variable color", () => {
   assert.strictEqual(area.stroke, undefined);
   const {stroke} = area.channels;
   assert.strictEqual(stroke.value, "x");
-  assert.strictEqual(stroke.scale, "color");
+  assert.strictEqual(stroke.scale, "auto");
 });
 
 it("area(data, {stroke}) implies a default z channel if stroke is variable", () => {

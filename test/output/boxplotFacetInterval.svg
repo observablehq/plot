@@ -1,0 +1,599 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="280" viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="fy-grid" aria-hidden="true" transform="translate(0,0.5)">
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,1)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,43)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,85)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,127)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,169)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" stroke-opacity="0.1" transform="translate(0,211)">
+      <line x1="40" x2="620" y1="29.5" y2="29.5"></line>
+    </g>
+  </g>
+  <g aria-label="fy-axis tick label" transform="translate(-8.5,0.5)">
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,1)">
+      <text y="0.32em" transform="translate(40,29.5)">2.2</text>
+    </g>
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,43)">
+      <text y="0.32em" transform="translate(40,29.5)">2</text>
+    </g>
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,85)">
+      <text y="0.32em" transform="translate(40,29.5)">1.8</text>
+    </g>
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,127)">
+      <text y="0.32em" transform="translate(40,29.5)">1.6</text>
+    </g>
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,169)">
+      <text y="0.32em" transform="translate(40,29.5)">1.4</text>
+    </g>
+    <g text-anchor="end" font-variant="tabular-nums" transform="translate(0,211)">
+      <text y="0.32em" transform="translate(40,29.5)">1.2</text>
+    </g>
+  </g>
+  <g aria-label="fy-axis label" transform="translate(-36.5,0.5)">
+    <text y="0.71em" transform="translate(40,135.5) rotate(-90)">height →</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" transform="translate(0.5,0)">
+    <g fill="none" stroke="currentColor" transform="translate(0,211)">
+      <path transform="translate(77.554,39)" d="M0,0L0,6"></path>
+      <path transform="translate(161.007,39)" d="M0,0L0,6"></path>
+      <path transform="translate(244.46,39)" d="M0,0L0,6"></path>
+      <path transform="translate(327.914,39)" d="M0,0L0,6"></path>
+      <path transform="translate(411.367,39)" d="M0,0L0,6"></path>
+      <path transform="translate(494.82,39)" d="M0,0L0,6"></path>
+      <path transform="translate(578.273,39)" d="M0,0L0,6"></path>
+    </g>
+  </g>
+  <g aria-label="x-axis tick label" transform="translate(0.5,9.5)">
+    <g font-variant="tabular-nums" transform="translate(0,211)">
+      <text y="0.71em" transform="translate(77.554,39)">40</text>
+      <text y="0.71em" transform="translate(161.007,39)">60</text>
+      <text y="0.71em" transform="translate(244.46,39)">80</text>
+      <text y="0.71em" transform="translate(327.914,39)">100</text>
+      <text y="0.71em" transform="translate(411.367,39)">120</text>
+      <text y="0.71em" transform="translate(494.82,39)">140</text>
+      <text y="0.71em" transform="translate(578.273,39)">160</text>
+    </g>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(17.5,27.5)">
+    <text transform="translate(620,250)">weight →</text>
+  </g>
+  <g aria-label="rule" transform="translate(0,0.5)">
+    <g stroke="currentColor" transform="translate(0,1)">
+      <line x1="277.842" x2="277.842" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,22)">
+      <line x1="277.842" x2="453.094" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,43)">
+      <line x1="231.942" x2="444.748" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,64)">
+      <line x1="173.525" x2="403.022" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,85)">
+      <line x1="140.144" x2="340.432" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,106)">
+      <line x1="102.59" x2="282.014" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,127)">
+      <line x1="85.899" x2="227.77" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,148)">
+      <line x1="56.691" x2="202.734" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,169)">
+      <line x1="48.345" x2="156.835" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,190)">
+      <line x1="40" x2="198.561" y1="29.5" y2="29.5"></line>
+    </g>
+    <g stroke="currentColor" transform="translate(0,211)">
+      <line x1="106.763" x2="106.763" y1="29.5" y2="29.5"></line>
+    </g>
+  </g>
+  <g aria-label="bar">
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,1)">
+      <rect x="277.842" width="0" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,22)">
+      <rect x="334.173" width="56.331" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,43)">
+      <rect x="302.878" width="58.417" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,64)">
+      <rect x="256.978" width="58.417" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,85)">
+      <rect x="215.252" width="50.072" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,106)">
+      <rect x="169.353" width="45.899" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,127)">
+      <rect x="135.971" width="37.554" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,148)">
+      <rect x="110.935" width="37.554" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,169)">
+      <rect x="75.468" width="35.468" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,190)">
+      <rect x="71.295" width="66.763" y="20" height="19"></rect>
+    </g>
+    <g fill="light-dark(#ccc, #555)" transform="translate(0,211)">
+      <rect x="106.763" width="0" y="20" height="19"></rect>
+    </g>
+  </g>
+  <g aria-label="tick" transform="translate(0.5,0)">
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,1)">
+      <line x1="277.842" x2="277.842" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,22)">
+      <line x1="377.986" x2="377.986" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,43)">
+      <line x1="327.914" x2="327.914" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,64)">
+      <line x1="286.187" x2="286.187" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,85)">
+      <line x1="236.115" x2="236.115" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,106)">
+      <line x1="190.216" x2="190.216" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,127)">
+      <line x1="152.662" x2="152.662" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,148)">
+      <line x1="127.626" x2="127.626" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,169)">
+      <line x1="98.417" x2="98.417" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,190)">
+      <line x1="110.935" x2="110.935" y1="20" y2="39"></line>
+    </g>
+    <g stroke="currentColor" stroke-width="2" transform="translate(0,211)">
+      <line x1="106.763" x2="106.763" y1="20" y2="39"></line>
+    </g>
+  </g>
+  <g aria-label="dot" transform="translate(0.5,0.5)">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,43)">
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="490.647" cy="29.5" r="3"></circle>
+      <circle cx="620" cy="29.5" r="3"></circle>
+      <circle cx="557.41" cy="29.5" r="3"></circle>
+      <circle cx="482.302" cy="29.5" r="3"></circle>
+      <circle cx="599.137" cy="29.5" r="3"></circle>
+      <circle cx="511.511" cy="29.5" r="3"></circle>
+      <circle cx="165.18" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="211.079" cy="29.5" r="3"></circle>
+      <circle cx="565.755" cy="29.5" r="3"></circle>
+      <circle cx="578.273" cy="29.5" r="3"></circle>
+      <circle cx="490.647" cy="29.5" r="3"></circle>
+      <circle cx="494.82" cy="29.5" r="3"></circle>
+      <circle cx="503.165" cy="29.5" r="3"></circle>
+      <circle cx="473.957" cy="29.5" r="3"></circle>
+      <circle cx="461.439" cy="29.5" r="3"></circle>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,64)">
+      <circle cx="461.439" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="486.475" cy="29.5" r="3"></circle>
+      <circle cx="478.129" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="473.957" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="620" cy="29.5" r="3"></circle>
+      <circle cx="494.82" cy="29.5" r="3"></circle>
+      <circle cx="515.683" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="494.82" cy="29.5" r="3"></circle>
+      <circle cx="444.748" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="486.475" cy="29.5" r="3"></circle>
+      <circle cx="528.201" cy="29.5" r="3"></circle>
+      <circle cx="565.755" cy="29.5" r="3"></circle>
+      <circle cx="478.129" cy="29.5" r="3"></circle>
+      <circle cx="507.338" cy="29.5" r="3"></circle>
+      <circle cx="407.194" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="473.957" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="407.194" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="574.101" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="544.892" cy="29.5" r="3"></circle>
+      <circle cx="428.058" cy="29.5" r="3"></circle>
+      <circle cx="469.784" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="428.058" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="553.237" cy="29.5" r="3"></circle>
+      <circle cx="473.957" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="444.748" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,85)">
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="511.511" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="532.374" cy="29.5" r="3"></circle>
+      <circle cx="357.122" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="73.381" cy="29.5" r="3"></circle>
+      <circle cx="494.82" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="578.273" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="590.791" cy="29.5" r="3"></circle>
+      <circle cx="557.41" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="486.475" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="511.511" cy="29.5" r="3"></circle>
+      <circle cx="119.281" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="473.957" cy="29.5" r="3"></circle>
+      <circle cx="515.683" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="478.129" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="135.971" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="398.849" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="465.612" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="394.676" cy="29.5" r="3"></circle>
+      <circle cx="357.122" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="352.95" cy="29.5" r="3"></circle>
+      <circle cx="377.986" cy="29.5" r="3"></circle>
+      <circle cx="532.374" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="377.986" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="436.403" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="419.712" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="352.95" cy="29.5" r="3"></circle>
+      <circle cx="373.813" cy="29.5" r="3"></circle>
+      <circle cx="419.712" cy="29.5" r="3"></circle>
+      <circle cx="544.892" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="519.856" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="461.439" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="444.748" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="428.058" cy="29.5" r="3"></circle>
+      <circle cx="419.712" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="98.417" cy="29.5" r="3"></circle>
+      <circle cx="423.885" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="373.813" cy="29.5" r="3"></circle>
+      <circle cx="494.82" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,106)">
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="332.086" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="403.022" cy="29.5" r="3"></circle>
+      <circle cx="377.986" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="336.259" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="323.741" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="311.223" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="311.223" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="407.194" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="440.576" cy="29.5" r="3"></circle>
+      <circle cx="290.36" cy="29.5" r="3"></circle>
+      <circle cx="85.899" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="311.223" cy="29.5" r="3"></circle>
+      <circle cx="390.504" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="352.95" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="352.95" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="394.676" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="386.331" cy="29.5" r="3"></circle>
+      <circle cx="478.129" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="294.532" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="407.194" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="307.05" cy="29.5" r="3"></circle>
+      <circle cx="98.417" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="507.338" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="344.604" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="386.331" cy="29.5" r="3"></circle>
+      <circle cx="411.367" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="536.547" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,127)">
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="252.806" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="273.669" cy="29.5" r="3"></circle>
+      <circle cx="244.46" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="290.36" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="319.568" cy="29.5" r="3"></circle>
+      <circle cx="240.288" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="256.978" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="302.878" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="298.705" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="348.777" cy="29.5" r="3"></circle>
+      <circle cx="256.978" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="252.806" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="244.46" cy="29.5" r="3"></circle>
+      <circle cx="453.094" cy="29.5" r="3"></circle>
+      <circle cx="419.712" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="269.496" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="327.914" cy="29.5" r="3"></circle>
+      <circle cx="244.46" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="261.151" cy="29.5" r="3"></circle>
+      <circle cx="256.978" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="361.295" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="231.942" cy="29.5" r="3"></circle>
+      <circle cx="261.151" cy="29.5" r="3"></circle>
+      <circle cx="369.64" cy="29.5" r="3"></circle>
+      <circle cx="428.058" cy="29.5" r="3"></circle>
+      <circle cx="240.288" cy="29.5" r="3"></circle>
+      <circle cx="315.396" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="240.288" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="261.151" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="357.122" cy="29.5" r="3"></circle>
+      <circle cx="265.324" cy="29.5" r="3"></circle>
+      <circle cx="261.151" cy="29.5" r="3"></circle>
+      <circle cx="277.842" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="286.187" cy="29.5" r="3"></circle>
+      <circle cx="282.014" cy="29.5" r="3"></circle>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,148)">
+      <circle cx="215.252" cy="29.5" r="3"></circle>
+      <circle cx="269.496" cy="29.5" r="3"></circle>
+      <circle cx="432.23" cy="29.5" r="3"></circle>
+      <circle cx="223.597" cy="29.5" r="3"></circle>
+      <circle cx="223.597" cy="29.5" r="3"></circle>
+      <circle cx="211.079" cy="29.5" r="3"></circle>
+      <circle cx="215.252" cy="29.5" r="3"></circle>
+      <circle cx="211.079" cy="29.5" r="3"></circle>
+      <circle cx="236.115" cy="29.5" r="3"></circle>
+      <circle cx="215.252" cy="29.5" r="3"></circle>
+    </g>
+  </g>
+</svg>

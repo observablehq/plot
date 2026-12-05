@@ -1,0 +1,97 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,370)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,329.302)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,288.605)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,247.907)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,207.209)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,166.512)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,125.814)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,85.116)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,44.419)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,370)">0</text>
+    <text y="0.32em" transform="translate(40,329.302)">20</text>
+    <text y="0.32em" transform="translate(40,288.605)">40</text>
+    <text y="0.32em" transform="translate(40,247.907)">60</text>
+    <text y="0.32em" transform="translate(40,207.209)">80</text>
+    <text y="0.32em" transform="translate(40,166.512)">100</text>
+    <text y="0.32em" transform="translate(40,125.814)">120</text>
+    <text y="0.32em" transform="translate(40,85.116)">140</text>
+    <text y="0.32em" transform="translate(40,44.419)">160</text>
+  </g>
+  <g aria-label="y-axis label" text-anchor="start" transform="translate(-36.5,-16.5)">
+    <text y="0.71em" transform="translate(40,20)">↑ big1</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(51.5,0)">
+    <path transform="translate(53,370)" d="M0,0L0,6"></path>
+    <path transform="translate(166,370)" d="M0,0L0,6"></path>
+    <path transform="translate(279,370)" d="M0,0L0,6"></path>
+    <path transform="translate(392,370)" d="M0,0L0,6"></path>
+    <path transform="translate(505,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" transform="translate(51.5,9.5)">
+    <text y="0.71em" transform="translate(53,370)">0</text>
+    <text y="0.71em" transform="translate(166,370)">1</text>
+    <text y="0.71em" transform="translate(279,370)">2</text>
+    <text y="0.71em" transform="translate(392,370)">3</text>
+    <text y="0.71em" transform="translate(505,370)">4</text>
+  </g>
+  <g aria-label="bar">
+    <rect x="53" width="102" y="370" height="0"></rect>
+    <rect x="166" width="102" y="367.965" height="2.035"></rect>
+    <rect x="279" width="102" y="365.93" height="4.07"></rect>
+    <rect x="392" width="102" y="363.895" height="6.105"></rect>
+    <rect x="505" width="102" y="361.86" height="8.14"></rect>
+    <rect x="53" width="102" y="359.826" height="10.174"></rect>
+    <rect x="166" width="102" y="355.756" height="12.209"></rect>
+    <rect x="279" width="102" y="351.686" height="14.244"></rect>
+    <rect x="392" width="102" y="347.616" height="16.279"></rect>
+    <rect x="505" width="102" y="343.547" height="18.314"></rect>
+    <rect x="53" width="102" y="339.477" height="20.349"></rect>
+    <rect x="166" width="102" y="333.372" height="22.384"></rect>
+    <rect x="279" width="102" y="327.267" height="24.419"></rect>
+    <rect x="392" width="102" y="321.163" height="26.453"></rect>
+    <rect x="505" width="102" y="315.058" height="28.488"></rect>
+    <rect x="53" width="102" y="308.953" height="30.523"></rect>
+    <rect x="166" width="102" y="300.814" height="32.558"></rect>
+    <rect x="279" width="102" y="292.674" height="34.593"></rect>
+    <rect x="392" width="102" y="284.535" height="36.628"></rect>
+    <rect x="505" width="102" y="276.395" height="38.663"></rect>
+    <rect x="53" width="102" y="268.256" height="40.698"></rect>
+    <rect x="166" width="102" y="258.081" height="42.733"></rect>
+    <rect x="279" width="102" y="247.907" height="44.767"></rect>
+    <rect x="392" width="102" y="237.733" height="46.802"></rect>
+    <rect x="505" width="102" y="227.558" height="48.837"></rect>
+    <rect x="53" width="102" y="217.384" height="50.872"></rect>
+    <rect x="166" width="102" y="205.174" height="52.907"></rect>
+    <rect x="279" width="102" y="192.965" height="54.942"></rect>
+    <rect x="392" width="102" y="180.756" height="56.977"></rect>
+    <rect x="505" width="102" y="168.547" height="59.012"></rect>
+    <rect x="53" width="102" y="156.337" height="61.047"></rect>
+    <rect x="166" width="102" y="142.093" height="63.081"></rect>
+    <rect x="279" width="102" y="127.849" height="65.116"></rect>
+    <rect x="392" width="102" y="113.605" height="67.151"></rect>
+    <rect x="505" width="102" y="99.36" height="69.186"></rect>
+    <rect x="53" width="102" y="85.116" height="71.221"></rect>
+    <rect x="166" width="102" y="68.837" height="73.256"></rect>
+    <rect x="279" width="102" y="52.558" height="75.291"></rect>
+    <rect x="392" width="102" y="36.279" height="77.326"></rect>
+    <rect x="505" width="102" y="20" height="79.36"></rect>
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="800" viewBox="0 0 640 800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="x-grid" aria-hidden="true" stroke="currentColor" stroke-opacity="0.1" transform="translate(0.5,0)">
+    <line x1="115.946" x2="115.946" y1="30" y2="780"></line>
+    <line x1="204.64" x2="204.64" y1="30" y2="780"></line>
+    <line x1="293.333" x2="293.333" y1="30" y2="780"></line>
+    <line x1="382.027" x2="382.027" y1="30" y2="780"></line>
+    <line x1="470.72" x2="470.72" y1="30" y2="780"></line>
+    <line x1="559.414" x2="559.414" y1="30" y2="780"></line>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,1)">
+    <path transform="translate(115.946,30)" d="M0,0L0,-6"></path>
+    <path transform="translate(204.64,30)" d="M0,0L0,-6"></path>
+    <path transform="translate(293.333,30)" d="M0,0L0,-6"></path>
+    <path transform="translate(382.027,30)" d="M0,0L0,-6"></path>
+    <path transform="translate(470.72,30)" d="M0,0L0,-6"></path>
+    <path transform="translate(559.414,30)" d="M0,0L0,-6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,-8.5)">
+    <text transform="translate(115.946,30)">−10</text>
+    <text transform="translate(204.64,30)">−5</text>
+    <text transform="translate(293.333,30)">+0</text>
+    <text transform="translate(382.027,30)">+5</text>
+    <text transform="translate(470.72,30)">+10</text>
+    <text transform="translate(559.414,30)">+15</text>
+  </g>
+  <g aria-label="x-axis label" transform="translate(0.5,-26.5)">
+    <text y="0.71em" transform="translate(320,30)">← decrease · Change in population, 2010–2019 (%) · increase →</text>
+  </g>
+  <g aria-label="bar">
+    <rect x="293.333" width="107.5" y="462" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="271.617" y="728" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="252.516" y="700" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="6.908" y="126" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="13.91" y="154" height="13" fill="#a1d76a"></rect>
+    <rect x="271.377" width="21.956" y="70" height="13" fill="#e9a3c9"></rect>
+    <rect x="293.333" width="23.463" y="210" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="170.247" y="574" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="177.211" y="588" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="18.525" y="182" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="18.218" y="168" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="118.5" y="504" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="234.866" y="630" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="246.071" y="658" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="108.875" y="476" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="136.146" y="518" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="67.963" y="392" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="43.985" y="266" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="83.609" y="420" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="42.249" y="252" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="257.319" y="714" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="112.275" y="490" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="200.709" y="616" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="45.815" y="294" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="45.164" y="280" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="52.45" y="322" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="179.033" y="602" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="97.23" y="434" height="13" fill="#a1d76a"></rect>
+    <rect x="288.961" width="4.373" y="98" height="13" fill="#e9a3c9"></rect>
+    <rect x="293.333" width="283.724" y="742" height="13" fill="#a1d76a"></rect>
+    <rect x="40" width="253.333" y="42" height="13" fill="#e9a3c9"></rect>
+    <rect x="293.333" width="63.304" y="378" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="249.345" y="686" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="61.994" y="364" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="5.292" y="112" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="37.426" y="238" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="32.433" y="224" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="104.962" y="448" height="13" fill="#a1d76a"></rect>
+    <rect x="235.006" width="58.327" y="56" height="13" fill="#e9a3c9"></rect>
+    <rect x="293.333" width="248.459" y="672" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="72.466" y="406" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="58.265" y="350" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="21.167" y="196" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="142.286" y="532" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="11.45" y="140" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="149.802" y="546" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="153.554" y="560" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="235.968" y="644" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="53.234" y="336" height="13" fill="#a1d76a"></rect>
+    <rect x="293.333" width="306.667" y="756" height="13" fill="#a1d76a"></rect>
+    <rect x="288.367" width="4.967" y="84" height="13" fill="#e9a3c9"></rect>
+    <rect x="293.333" width="47.627" y="308" height="13" fill="#a1d76a"></rect>
+  </g>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,7)">
+    <path transform="translate(293.333,112)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,126)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,140)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,154)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,168)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,182)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,196)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,210)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,224)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,238)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,252)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,266)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,280)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,294)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,308)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,322)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,336)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,350)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,364)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,378)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,392)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,406)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,420)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,434)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,448)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,462)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,476)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,490)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,504)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,518)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,532)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,546)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,560)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,574)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,588)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,602)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,616)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,630)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,644)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,658)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,672)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,686)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,700)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,714)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,728)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,742)" d="M0,0L-6,0"></path>
+    <path transform="translate(293.333,756)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" transform="translate(-8.5,7)">
+    <text y="0.32em" transform="translate(293.333,112)">Mississippi</text>
+    <text y="0.32em" transform="translate(293.333,126)">New York</text>
+    <text y="0.32em" transform="translate(293.333,140)">Rhode Island</text>
+    <text y="0.32em" transform="translate(293.333,154)">Pennsylvania</text>
+    <text y="0.32em" transform="translate(293.333,168)">New Jersey</text>
+    <text y="0.32em" transform="translate(293.333,182)">Michigan</text>
+    <text y="0.32em" transform="translate(293.333,196)">Maine</text>
+    <text y="0.32em" transform="translate(293.333,210)">Ohio</text>
+    <text y="0.32em" transform="translate(293.333,224)">New Mexico</text>
+    <text y="0.32em" transform="translate(293.333,238)">Kansas</text>
+    <text y="0.32em" transform="translate(293.333,252)">Wisconsin</text>
+    <text y="0.32em" transform="translate(293.333,266)">Missouri</text>
+    <text y="0.32em" transform="translate(293.333,280)">Louisiana</text>
+    <text y="0.32em" transform="translate(293.333,294)">Alabama</text>
+    <text y="0.32em" transform="translate(293.333,308)">Wyoming</text>
+    <text y="0.32em" transform="translate(293.333,322)">Kentucky</text>
+    <text y="0.32em" transform="translate(293.333,336)">Alaska</text>
+    <text y="0.32em" transform="translate(293.333,350)">New Hampshire</text>
+    <text y="0.32em" transform="translate(293.333,364)">Arkansas</text>
+    <text y="0.32em" transform="translate(293.333,378)">Iowa</text>
+    <text y="0.32em" transform="translate(293.333,392)">Indiana</text>
+    <text y="0.32em" transform="translate(293.333,406)">Hawaii</text>
+    <text y="0.32em" transform="translate(293.333,420)">Maryland</text>
+    <text y="0.32em" transform="translate(293.333,434)">Oklahoma</text>
+    <text y="0.32em" transform="translate(293.333,448)">Nebraska</text>
+    <text y="0.32em" transform="translate(293.333,462)">California</text>
+    <text y="0.32em" transform="translate(293.333,476)">Massachusetts</text>
+    <text y="0.32em" transform="translate(293.333,490)">Minnesota</text>
+    <text y="0.32em" transform="translate(293.333,504)">Virginia</text>
+    <text y="0.32em" transform="translate(293.333,518)">Tennessee</text>
+    <text y="0.32em" transform="translate(293.333,532)">Montana</text>
+    <text y="0.32em" transform="translate(293.333,546)">Delaware</text>
+    <text y="0.32em" transform="translate(293.333,560)">South Dakota</text>
+    <text y="0.32em" transform="translate(293.333,574)">Georgia</text>
+    <text y="0.32em" transform="translate(293.333,588)">North Carolina</text>
+    <text y="0.32em" transform="translate(293.333,602)">Oregon</text>
+    <text y="0.32em" transform="translate(293.333,616)">South Carolina</text>
+    <text y="0.32em" transform="translate(293.333,630)">Washington</text>
+    <text y="0.32em" transform="translate(293.333,644)">North Dakota</text>
+    <text y="0.32em" transform="translate(293.333,658)">Arizona</text>
+    <text y="0.32em" transform="translate(293.333,672)">Idaho</text>
+    <text y="0.32em" transform="translate(293.333,686)">Nevada</text>
+    <text y="0.32em" transform="translate(293.333,700)">Florida</text>
+    <text y="0.32em" transform="translate(293.333,714)">Colorado</text>
+    <text y="0.32em" transform="translate(293.333,728)">Texas</text>
+    <text y="0.32em" transform="translate(293.333,742)">Utah</text>
+    <text y="0.32em" transform="translate(293.333,756)">District of Columbia</text>
+  </g>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(1,7)">
+    <path transform="translate(293.333,42)" d="M0,0L6,0"></path>
+    <path transform="translate(293.333,56)" d="M0,0L6,0"></path>
+    <path transform="translate(293.333,70)" d="M0,0L6,0"></path>
+    <path transform="translate(293.333,84)" d="M0,0L6,0"></path>
+    <path transform="translate(293.333,98)" d="M0,0L6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="start" transform="translate(9.5,7)">
+    <text y="0.32em" transform="translate(293.333,42)">Puerto Rico</text>
+    <text y="0.32em" transform="translate(293.333,56)">West Virginia</text>
+    <text y="0.32em" transform="translate(293.333,70)">Illinois</text>
+    <text y="0.32em" transform="translate(293.333,84)">Vermont</text>
+    <text y="0.32em" transform="translate(293.333,98)">Connecticut</text>
+  </g>
+  <g aria-label="x-grid" aria-hidden="true" stroke="white" stroke-opacity="0.5" transform="translate(0.5,0)">
+    <line x1="115.946" x2="115.946" y1="30" y2="780"></line>
+    <line x1="204.64" x2="204.64" y1="30" y2="780"></line>
+    <line x1="293.333" x2="293.333" y1="30" y2="780"></line>
+    <line x1="382.027" x2="382.027" y1="30" y2="780"></line>
+    <line x1="470.72" x2="470.72" y1="30" y2="780"></line>
+    <line x1="559.414" x2="559.414" y1="30" y2="780"></line>
+  </g>
+  <g aria-label="rule" stroke="currentColor" transform="translate(0.5,0)">
+    <line x1="293.333" x2="293.333" y1="30" y2="780"></line>
+  </g>
+</svg>
