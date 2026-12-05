@@ -17,6 +17,7 @@ import {
   isTextual,
   isIterable,
   labelof,
+  map,
   valueof
 } from "../options.js";
 import {
@@ -256,25 +257,29 @@ function maybeFontSizeChannel(fontSize) {
     : [fontSize, undefined];
 }
 
-// The text-anchor can be a constant "middle" | "start" | "end"
-// Any other value is a channel definition.
+// The text-anchor is a constant if it is start, middle, or end
+// (case-insensitive); any other string is interpreted as a field name, and any
+// other value (typically a function) as a channel.
 function maybeTextAnchorChannel(textAnchor) {
-  if (textAnchor == null || ["middle", "start", "end"].includes(textAnchor))
-    return [undefined, impliedString(textAnchor, "middle")];
-  return [textAnchor, undefined];
+  return textAnchor == null || (typeof textAnchor === "string" && /^(start|middle|end)$/i.test(textAnchor))
+    ? [undefined, impliedString(textAnchor?.toLowerCase(), "middle")]
+    : [textAnchor, undefined];
 }
 
-// Other font properties can only be set as channels if they are defined as functions
-// and a constant strings otherwise.
+// The other font properties are constants if specified as a string or a
+// number, and channels otherwise (typically functions). Strings are not
+// interpreted as field names, since any string can be a valid font family.
 function maybeFontChannel(font) {
   return ["string", "number"].includes(typeof font) ? [undefined, string(font)] : [font, undefined];
 }
 
+// Lowercases channel values, and replaces those that are not one of the given
+// keywords with null (so that the element inherits its parent’s attribute).
 function keywordChannel(value, words) {
   return value == null
     ? null
     : {
-        transform: (data) => valueof(data, value).map((d) => (words.includes((d = `${d}`)) ? d : null)),
+        transform: (data) => map(valueof(data, value), (d) => (words.includes((d = `${d}`.toLowerCase())) ? d : null)),
         label: labelof(value)
       };
 }

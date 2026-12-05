@@ -498,14 +498,17 @@ export function applyFrameAnchor({frameAnchor}, {width, height, marginTop, margi
   ];
 }
 
-// A constant stroke-dasharray can be specified as a number, an array of numbers
-// or as a string joining numbers with white space or comma; any other non-null
-// value is considered as a channel.
+// A constant stroke-dasharray can be specified as a number, an array of dash
+// lengths (joined with commas), none, or a string of dash lengths (numbers with
+// optional units) separated by white space or commas, such as "4 2" or "5px,
+// 1px". Any other string is interpreted as a field name, and any other value
+// (typically a function) as a channel.
 function maybeDasharrayChannel(value) {
   if (value == null) return [undefined, "none"];
-  return (typeof value === "string" && value.match(/^([\d.]+(\s+|,)){1,}[\d.]+$/)) ||
-    typeof value === "number" ||
-    (Array.isArray(value) && typeof value[0] === "number")
+  return typeof value === "number" ||
+    Array.isArray(value) ||
+    (typeof value === "string" &&
+      /^\s*(none|\d*\.?\d+(e[+-]?\d+)?([a-z]*|%)([\s,]+\d*\.?\d+(e[+-]?\d+)?([a-z]*|%))*)\s*$/i.test(value))
     ? [undefined, `${value}`]
     : [value, undefined];
 }

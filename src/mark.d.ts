@@ -312,16 +312,22 @@ export interface MarkOptions {
   clip?: "frame" | "sphere" | GeoPermissibleObjects | boolean | null;
 
   /**
-   * The horizontal offset in pixels; a constant option. On low-density screens,
-   * an additional 0.5px offset may be applied for crisp edges.
+   * The horizontal offset in pixels; a constant number or a channel. On
+   * low-density screens, an additional 0.5px offset may be applied for crisp
+   * edges. When a number, it is interpreted as a constant; otherwise it is
+   * interpreted as a channel, which currently applies only if the mark has an
+   * **x**, **x1**, or **x2** channel.
    */
-  dx?: number;
+  dx?: ChannelValueSpec;
 
   /**
-   * The vertical offset in pixels; a constant option. On low-density screens,
-   * an additional 0.5px offset may be applied for crisp edges.
+   * The vertical offset in pixels; a constant number or a channel. On
+   * low-density screens, an additional 0.5px offset may be applied for crisp
+   * edges. When a number, it is interpreted as a constant; otherwise it is
+   * interpreted as a channel, which currently applies only if the mark has a
+   * **y**, **y1**, or **y2** channel.
    */
-  dy?: number;
+  dy?: ChannelValueSpec;
 
   /**
    * The [fill][1]; a constant CSS color string, or a channel typically bound to
@@ -354,22 +360,26 @@ export interface MarkOptions {
   stroke?: ChannelValueSpec;
 
   /**
-   * The [stroke-dasharray][1]; a constant number indicating the length in
-   * pixels of alternating dashes and gaps, or a constant string of numbers
-   * separated by spaces or commas (_e.g._, *10 2* for dashes of 10 pixels
-   * separated by gaps of 2 pixels), or *none* (the default) for no dashing
+   * The [stroke-dasharray][1]; a constant or a channel. A constant is a number
+   * indicating the length in pixels of alternating dashes and gaps, an array of
+   * dash lengths (_e.g._, [10, 2]), a string of dash lengths separated by
+   * spaces or commas (_e.g._, *10 2* for dashes of 10 pixels separated by gaps
+   * of 2 pixels), or *none* (the default) for no dashing. Any other string is
+   * interpreted as a field name, and a function as a channel.
    *
    * [1]: https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray
    */
-  strokeDasharray?: string | number;
+  strokeDasharray?: ChannelValueSpec;
 
   /**
-   * The [stroke-dashoffset][1]; a constant indicating the offset in pixels of
-   * the first dash along the stroke; defaults to zero.
+   * The [stroke-dashoffset][1] indicating the offset in pixels of the first
+   * dash along the stroke; a constant number or a channel; defaults to zero.
+   * When a number, it is interpreted as a constant; otherwise it is
+   * interpreted as a channel.
    *
    * [1]: https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dashoffset
    */
-  strokeDashoffset?: string | number;
+  strokeDashoffset?: ChannelValueSpec;
 
   /**
    * The [stroke-linecap][1]; a constant specifying how to cap stroked paths,
