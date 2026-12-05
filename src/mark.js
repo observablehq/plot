@@ -2,7 +2,7 @@ import {channelDomain, createChannels, valueObject} from "./channel.js";
 import {defined} from "./defined.js";
 import {maybeFacetAnchor} from "./facet.js";
 import {maybeClip, maybeNamed, maybeValue} from "./options.js";
-import {dataify, isDomainSort, isObject, isOptions, keyword, range, singleton, string} from "./options.js";
+import {dataify, isDomainSort, isObject, isOptions, keyword, map, range, singleton, string} from "./options.js";
 import {plot} from "./plot.js";
 import {project} from "./projection.js";
 import {styles} from "./style.js";
@@ -16,8 +16,6 @@ export class Mark {
       fx,
       fy,
       sort,
-      dx = 0,
-      dy = 0,
       margin = 0,
       marginTop = margin,
       marginRight = margin,
@@ -66,8 +64,6 @@ export class Mark {
           throw new Error(`missing channel value: ${name}`);
         })
     );
-    this.dx = +dx;
-    this.dy = +dy;
     this.marginTop = +marginTop;
     this.marginRight = +marginRight;
     this.marginBottom = +marginBottom;
@@ -131,6 +127,7 @@ export class Mark {
   scale(channels, scales, context) {
     const values = valueObject(channels, scales);
     if (context.projection) this.project(channels, values, context);
+    applyOffsetChannels(values);
     return values;
   }
   plot({marks = [], ...options} = {}) {
@@ -153,6 +150,17 @@ export function composeRender(r1, r2) {
       return r2.call(this, i, s, v, d, c, next); // preserve this
     });
   };
+}
+
+// Apply the dx and dy channels, if any, to the (scaled or projected) x and y
+// values, respectively. Note: mutates values!
+function applyOffsetChannels(values) {
+  const {dx: DX, dy: DY} = values;
+  if (!DX && !DY) return;
+  for (const name in values) {
+    const D = /^x[12]?$/.test(name) ? DX : /^y[12]?$/.test(name) ? DY : null;
+    if (D) values[name] = map(values[name], (d, i) => d + (+D[i] || 0));
+  }
 }
 
 function maybeChannels(channels) {

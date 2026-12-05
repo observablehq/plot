@@ -1,0 +1,105 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="640" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="frame" transform="translate(0.5,0.5)">
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(1,1)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(1,131)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(1,261)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(1,391)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(1,521)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(131,1)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(131,131)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(131,261)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(131,391)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(131,521)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(261,1)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(261,131)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(261,261)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(261,391)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(261,521)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(391,1)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(391,131)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(391,261)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(391,391)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(391,521)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(521,1)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(521,131)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(521,261)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(521,391)"></rect>
+    <rect fill="none" stroke="currentColor" x="0" y="0" width="117" height="117" transform="translate(521,521)"></rect>
+  </g>
+  <g aria-label="arrow" transform="translate(0.5,0.5)">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(1,1)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="0"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(1,131)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="2"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(1,261)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="20"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(1,391)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="60"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(131,1)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="0"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(131,131)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="2"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(131,261)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="20"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(131,391)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="60"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(261,1)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="0"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(261,131)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="2"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(261,261)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="20"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(261,391)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="60"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(391,1)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="0"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(391,131)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="2"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(391,261)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="20"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(391,391)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="60"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(521,1)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="0"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(521,131)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="2"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(521,261)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="20"></path>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="1" stroke-dasharray="1,2,3" transform="translate(521,391)">
+      <path d="M10,107A179.233,179.233 0,0,1 107,10" stroke-dashoffset="60"></path>
+    </g>
+  </g>
+</svg>

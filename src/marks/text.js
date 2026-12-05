@@ -15,7 +15,10 @@ import {
   keyword,
   maybeFrameAnchor,
   isTextual,
-  isIterable
+  isIterable,
+  labelof,
+  map,
+  valueof
 } from "../options.js";
 import {
   applyChannelStyles,
@@ -59,7 +62,12 @@ export class Text extends Mark {
       rotate
     } = options;
     const [vrotate, crotate] = maybeNumberChannel(rotate, 0);
+    const [vtextAnchor, ctextAnchor] = maybeTextAnchorChannel(textAnchor);
     const [vfontSize, cfontSize] = maybeFontSizeChannel(fontSize);
+    const [vfontFamily, cfontFamily] = maybeFontChannel(fontFamily);
+    const [vfontStyle, cfontStyle] = maybeFontChannel(fontStyle);
+    const [vfontVariant, cfontVariant] = maybeFontChannel(fontVariant);
+    const [vfontWeight, cfontWeight] = maybeFontChannel(fontWeight);
     super(
       data,
       {
@@ -67,23 +75,28 @@ export class Text extends Mark {
         y: {value: y, scale: "y", optional: true},
         fontSize: {value: vfontSize, optional: true},
         rotate: {value: numberChannel(vrotate), optional: true},
-        text: {value: text, filter: nonempty, optional: true}
+        text: {value: text, filter: nonempty, optional: true},
+        textAnchor: {value: keywordChannel(vtextAnchor, ["start", "end"]), optional: true, filter: null},
+        fontFamily: {value: vfontFamily, optional: true, filter: null},
+        fontStyle: {value: vfontStyle, optional: true, filter: null},
+        fontVariant: {value: vfontVariant, optional: true, filter: null},
+        fontWeight: {value: vfontWeight, optional: true, filter: null}
       },
       options,
       defaults
     );
     this.rotate = crotate;
-    this.textAnchor = impliedString(textAnchor, "middle");
+    this.textAnchor = ctextAnchor;
     this.lineAnchor = keyword(lineAnchor, "lineAnchor", ["top", "middle", "bottom"]);
     this.lineHeight = +lineHeight;
     this.lineWidth = +lineWidth;
     this.textOverflow = maybeTextOverflow(textOverflow);
     this.monospace = !!monospace;
-    this.fontFamily = string(fontFamily);
     this.fontSize = cfontSize;
-    this.fontStyle = string(fontStyle);
-    this.fontVariant = string(fontVariant);
-    this.fontWeight = string(fontWeight);
+    this.fontFamily = cfontFamily;
+    this.fontStyle = cfontStyle;
+    this.fontVariant = cfontVariant;
+    this.fontWeight = cfontWeight;
     this.frameAnchor = maybeFrameAnchor(frameAnchor);
     if (!(this.lineWidth >= 0)) throw new Error(`invalid lineWidth: ${lineWidth}`);
     this.splitLines = splitter(this);
@@ -91,7 +104,19 @@ export class Text extends Mark {
   }
   render(index, scales, channels, dimensions, context) {
     const {x, y} = scales;
-    const {x: X, y: Y, rotate: R, text: T, title: TL, fontSize: FS} = channels;
+    const {
+      x: X,
+      y: Y,
+      rotate: R,
+      text: T,
+      title: TL,
+      fontSize: FS,
+      textAnchor: TA,
+      fontFamily: FF,
+      fontStyle: FT,
+      fontVariant: FV,
+      fontWeight: FW
+    } = channels;
     const {rotate} = this;
     const [cx, cy] = applyFrameAnchor(this, dimensions);
     return create("svg:g", context)
@@ -113,6 +138,11 @@ export class Text extends Mark {
             }`
           )
           .call(applyAttr, "font-size", FS && ((i) => FS[i]))
+          .call(applyAttr, "text-anchor", TA && ((i) => TA[i]))
+          .call(applyAttr, "font-family", FF && ((i) => FF[i]))
+          .call(applyAttr, "font-style", FT && ((i) => FT[i]))
+          .call(applyAttr, "font-variant", FV && ((i) => FV[i]))
+          .call(applyAttr, "font-weight", FW && ((i) => FW[i]))
           .call(applyChannelStyles, this, channels)
       )
       .node();
@@ -225,6 +255,33 @@ function maybeFontSizeChannel(fontSize) {
   return fontSizes.has(fontSize) || /^[+-]?\d*\.?\d+(e[+-]?\d+)?(\w*|%)$/.test(fontSize)
     ? [undefined, fontSize]
     : [fontSize, undefined];
+}
+
+// The text-anchor is a constant if it is start, middle, or end
+// (case-insensitive); any other string is interpreted as a field name, and any
+// other value (typically a function) as a channel.
+function maybeTextAnchorChannel(textAnchor) {
+  return textAnchor == null || (typeof textAnchor === "string" && /^(start|middle|end)$/i.test(textAnchor))
+    ? [undefined, impliedString(textAnchor?.toLowerCase(), "middle")]
+    : [textAnchor, undefined];
+}
+
+// The other font properties are constants if specified as a string or a
+// number, and channels otherwise (typically functions). Strings are not
+// interpreted as field names, since any string can be a valid font family.
+function maybeFontChannel(font) {
+  return ["string", "number"].includes(typeof font) ? [undefined, string(font)] : [font, undefined];
+}
+
+// Lowercases channel values, and replaces those that are not one of the given
+// keywords with null (so that the element inherits its parent’s attribute).
+function keywordChannel(value, words) {
+  return value == null
+    ? null
+    : {
+        transform: (data) => map(valueof(data, value), (d) => (words.includes((d = `${d}`.toLowerCase())) ? d : null)),
+        label: labelof(value)
+      };
 }
 
 // This is a greedy algorithm for line wrapping. It would be better to use the
