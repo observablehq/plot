@@ -144,10 +144,18 @@ Plot.differenceY(gistemp, {x: "Date", y: "Anomaly"})
 
 Returns a new vertical difference with the given *data* and *options*. The mark is a composite of a positive area, negative area, and line. The positive area extends from the bottom of the frame to the line, and is clipped by the area extending from the comparison to the top of the frame. The negative area conversely extends from the top of the frame to the line, and is clipped by the area extending from the comparison to the bottom of the frame.
 
+If the **interval** option is specified, the [binX transform](../transforms/bin.md) is implicitly applied to the specified *options*, binning on **x**. The reducer of the output *y*, *y1*, and *y2* channels (whichever are specified) may be specified via the **reduce** option, which defaults to *first*. To default to zero instead of showing gaps in data, as when the observed value represents a quantity, use the *sum* reducer.
+
+```js
+Plot.differenceY(observations, {x: "date", y: "temperature", interval: "day"})
+```
+
+The **interval** option is recommended to “regularize” sampled data; for example, if your data represents timestamped temperature measurements and you expect one sample per day, use "day" as the interval. The **interval** option is ignored if **x1** or **x2** is specified, as with the [shift transform](../transforms/shift.md).
+
 ## differenceX(*data*, *options*) <VersionBadge version="0.6.16" pr="1922" /> {#differenceX}
 
 ```js
 Plot.differenceX(gistemp, {y: "Date", x: "Anomaly"})
 ```
 
-Returns a new horizontal difference with the given *data* and *options*. See [differenceY](#differenceY) for more.
+Returns a new horizontal difference with the given *data* and *options*. If the **interval** option is specified, the [binY transform](../transforms/bin.md) is implicitly applied to the specified *options*, binning on **y**, unless **y1** or **y2** is specified; the **reduce** option applies to the output *x*, *x1*, and *x2* channels (whichever are specified). See [differenceY](#differenceY) for more.

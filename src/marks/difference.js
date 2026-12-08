@@ -3,6 +3,7 @@ import {composeRender, marks, withTip} from "../mark.js";
 import {identity, indexOf, isNoneish, labelof, maybeColorChannel, maybeValue, valueof} from "../options.js";
 import {inferScaleOrder} from "../scales.js";
 import {getClipId} from "../style.js";
+import {maybeDenseIntervalX, maybeDenseIntervalY} from "../transforms/bin.js";
 import {area} from "./area.js";
 import {line} from "./line.js";
 
@@ -39,6 +40,19 @@ function differenceK(
     ...options
   } = {}
 ) {
+  // Like lineY and areaY (or lineX and areaX), an interval implies the binX (or
+  // binY) transform on x (or y), which is then shared by the metric and the
+  // comparison, so the bin extents are ignored. The interval is ignored if x1 or
+  // x2 (or y1 or y2) is specified, as when they differ with the shift transform.
+  if (options.interval != null) {
+    if (k === "y" && x1 === undefined && x2 === undefined) {
+      ({x1, x2, x, y, y1, y2, z, stroke, ...options} = maybeDenseIntervalX({x, y, y1, y2, z, stroke, ...options}));
+      x1 = x2 = undefined;
+    } else if (k === "x" && y1 === undefined && y2 === undefined) {
+      ({y1, y2, x, y, x1, x2, z, stroke, ...options} = maybeDenseIntervalY({x, y, x1, x2, z, stroke, ...options}));
+      y1 = y2 = undefined;
+    }
+  }
   [x1, x2] = memoTuple(x, x1, x2);
   [y1, y2] = memoTuple(y, y1, y2);
   if (x1 === x2 && y1 === y2) {

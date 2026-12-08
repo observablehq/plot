@@ -1,0 +1,84 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,370)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,323.333)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,276.667)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,230)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,183.333)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,136.667)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,90)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,43.333)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,370)">−0.6</text>
+    <text y="0.32em" transform="translate(40,323.333)">−0.4</text>
+    <text y="0.32em" transform="translate(40,276.667)">−0.2</text>
+    <text y="0.32em" transform="translate(40,230)">0.0</text>
+    <text y="0.32em" transform="translate(40,183.333)">0.2</text>
+    <text y="0.32em" transform="translate(40,136.667)">0.4</text>
+    <text y="0.32em" transform="translate(40,90)">0.6</text>
+    <text y="0.32em" transform="translate(40,43.333)">0.8</text>
+  </g>
+  <g aria-label="y-axis label" text-anchor="start" transform="translate(-36.5,-16.5)">
+    <text y="0.71em" transform="translate(40,20)">↑ value</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,0)">
+    <path transform="translate(74.118,370)" d="M0,0L0,6"></path>
+    <path transform="translate(142.353,370)" d="M0,0L0,6"></path>
+    <path transform="translate(210.588,370)" d="M0,0L0,6"></path>
+    <path transform="translate(278.824,370)" d="M0,0L0,6"></path>
+    <path transform="translate(347.059,370)" d="M0,0L0,6"></path>
+    <path transform="translate(415.294,370)" d="M0,0L0,6"></path>
+    <path transform="translate(483.529,370)" d="M0,0L0,6"></path>
+    <path transform="translate(551.765,370)" d="M0,0L0,6"></path>
+    <path transform="translate(620,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,9.5)">
+    <text y="0.71em" transform="translate(74.118,370)">1998</text>
+    <text y="0.71em" transform="translate(142.353,370)">2000</text>
+    <text y="0.71em" transform="translate(210.588,370)">2002</text>
+    <text y="0.71em" transform="translate(278.824,370)">2004</text>
+    <text y="0.71em" transform="translate(347.059,370)">2006</text>
+    <text y="0.71em" transform="translate(415.294,370)">2008</text>
+    <text y="0.71em" transform="translate(483.529,370)">2010</text>
+    <text y="0.71em" transform="translate(551.765,370)">2012</text>
+    <text y="0.71em" transform="translate(620,370)">2014</text>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(17.5,27.5)">
+    <text transform="translate(620,370)">year →</text>
+  </g>
+  <g aria-label="positive difference" fill="#3ca951">
+    <clipPath id="plot-clip-1">
+      <path d="M40,0L74.118,0L108.235,0L142.353,0L176.471,0L210.588,0L244.706,0L278.824,0L312.941,0L347.059,0L381.176,0L415.294,0L449.412,0L483.529,0L517.647,0L551.765,0L585.882,0L620,0L654.118,0L688.235,0L688.235,230L654.118,43.333L620,276.667L585.882,323.333L551.765,160L517.647,300L483.529,370L449.412,66.667L415.294,323.333L381.176,66.667L347.059,253.333L312.941,90L278.824,136.667L244.706,206.667L210.588,370L176.471,230L142.353,20L108.235,370L74.118,346.667L40,183.333Z"></path>
+    </clipPath>
+    <path d="M-28.235,183.333L5.882,346.667L40,370L74.118,20L108.235,230L142.353,370L176.471,206.667L210.588,136.667L244.706,90L278.824,253.333L312.941,66.667L347.059,323.333L381.176,66.667L415.294,370L449.412,300L483.529,160L517.647,323.333L551.765,276.667L585.882,43.333L620,230L620,400L585.882,400L551.765,400L517.647,400L483.529,400L449.412,400L415.294,400L381.176,400L347.059,400L312.941,400L278.824,400L244.706,400L210.588,400L176.471,400L142.353,400L108.235,400L74.118,400L40,400L5.882,400L-28.235,400Z" clip-path="url(#plot-clip-1)"></path>
+  </g>
+  <g aria-label="negative difference" fill="#4269d0">
+    <clipPath id="plot-clip-2">
+      <path d="M40,400L74.118,400L108.235,400L142.353,400L176.471,400L210.588,400L244.706,400L278.824,400L312.941,400L347.059,400L381.176,400L415.294,400L449.412,400L483.529,400L517.647,400L551.765,400L585.882,400L620,400L654.118,400L688.235,400L688.235,230L654.118,43.333L620,276.667L585.882,323.333L551.765,160L517.647,300L483.529,370L449.412,66.667L415.294,323.333L381.176,66.667L347.059,253.333L312.941,90L278.824,136.667L244.706,206.667L210.588,370L176.471,230L142.353,20L108.235,370L74.118,346.667L40,183.333Z"></path>
+    </clipPath>
+    <path d="M-28.235,183.333L5.882,346.667L40,370L74.118,20L108.235,230L142.353,370L176.471,206.667L210.588,136.667L244.706,90L278.824,253.333L312.941,66.667L347.059,323.333L381.176,66.667L415.294,370L449.412,300L483.529,160L517.647,323.333L551.765,276.667L585.882,43.333L620,230L620,0L585.882,0L551.765,0L517.647,0L483.529,0L449.412,0L415.294,0L381.176,0L347.059,0L312.941,0L278.824,0L244.706,0L210.588,0L176.471,0L142.353,0L108.235,0L74.118,0L40,0L5.882,0L-28.235,0Z" clip-path="url(#plot-clip-2)"></path>
+  </g>
+  <clipPath id="plot-clip-3">
+    <rect x="40" y="20" width="580" height="350"></rect>
+  </clipPath>
+  <g aria-label="line" clip-path="url(#plot-clip-3)">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.5,0.5)">
+      <path d="M-28.235,183.333L5.882,346.667L40,370L74.118,20L108.235,230L142.353,370L176.471,206.667L210.588,136.667L244.706,90L278.824,253.333L312.941,66.667L347.059,323.333L381.176,66.667L415.294,370L449.412,300L483.529,160L517.647,323.333L551.765,276.667L585.882,43.333L620,230"></path>
+    </g>
+  </g>
+</svg>
