@@ -144,7 +144,7 @@ Plot.differenceY(gistemp, {x: "Date", y: "Anomaly"})
 
 Returns a new vertical difference with the given *data* and *options*. The mark is a composite of a positive area, negative area, and line. The positive area extends from the bottom of the frame to the line, and is clipped by the area extending from the comparison to the top of the frame. The negative area conversely extends from the top of the frame to the line, and is clipped by the area extending from the comparison to the bottom of the frame.
 
-If the **interval** option is specified, the [binX transform](../transforms/bin.md) is implicitly applied to the specified *options*, binning on **x**. The reducer of the output *y*, *y1*, and *y2* channels (whichever are specified) may be specified via the **reduce** option, which defaults to *first*. To default to zero instead of showing gaps in data, as when the observed value represents a quantity, use the *sum* reducer.
+If the **interval** option <VersionBadge pr="2494" /> is specified, the [binX transform](../transforms/bin.md) is implicitly applied to the specified *options*, binning on **x**. The reducer of the output *y*, *y1*, and *y2* channels (whichever are specified) may be specified via the **reduce** option, which defaults to *first*. To default to zero instead of showing gaps in data, as when the observed value represents a quantity, use the *sum* reducer.
 
 ```js
 Plot.differenceY(observations, {x: "date", y: "temperature", interval: "day"})
