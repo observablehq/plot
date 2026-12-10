@@ -56,6 +56,22 @@ it(`windowX({k, strict: true}) treats null as NaN`, () => {
   assert.deepStrictEqual(m3.x.transform(), [, 1, NaN, NaN, NaN, 1, 1, 1, NaN, NaN, NaN, 1, ,]);
 });
 
+it(`windowY({k, strict: true}) checks for missing values within the current series`, () => {
+  const data = [
+    {i: 0, v: 1, g: "a"},
+    {i: 1, v: 10, g: "b"},
+    {i: 2, v: 2, g: "a"},
+    {i: 3, v: null, g: "b"},
+    {i: 4, v: 3, g: "a"},
+    {i: 5, v: 30, g: "b"},
+    {i: 6, v: 4, g: "a"},
+    {i: 7, v: 40, g: "b"}
+  ];
+  const o = Plot.windowY({k: 2, reduce: "median", strict: true, anchor: "end"}, {x: "i", y: "v", z: "g"});
+  o.transform(data, [Uint32Array.from(data, (_, i) => i)]);
+  assert.deepStrictEqual(Array.from(o.y.transform()), [undefined, undefined, 1.5, NaN, 2.5, NaN, 3.5, 35]);
+});
+
 it(`windowX({k, strict: true, anchor}) respects the given anchor`, () => {
   const data = [0, 1, 2, 3, 4, 5];
   const mc = applyTransform(Plot.windowX({k: 3, strict: true, anchor: "middle", x: (d) => d}), data);
