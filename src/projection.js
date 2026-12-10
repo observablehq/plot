@@ -176,10 +176,11 @@ function maybePostClip(clip, x1, y1, x2, y2) {
 
 function scaleProjection(createProjection, kx, ky) {
   return {
-    type: ({width, height, rotate, precision = 0.15, clip}) => {
+    type: ({width, height, rotate, angle, precision = 0.15, clip}) => {
       const projection = createProjection();
       if (precision != null) projection.precision?.(precision);
       if (rotate != null) projection.rotate?.(rotate);
+      if (angle != null) projection.angle?.(angle);
       if (typeof clip === "number") projection.clipAngle?.(clip);
       if (width != null) {
         projection.scale(Math.min(width / kx, height / ky));
