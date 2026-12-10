@@ -256,6 +256,7 @@ In addition to these named projections, the **projection** option may be specifi
 If the **projection** option is specified as an object, the following additional projection options are supported:
 
 * **type** - one of the projection names above
+* **angle** - the [angle](https://d3js.org/d3-geo/projection#projection_angle) of the projection, in degrees (default 0)
 * **parallels** - the [standard parallels](https://d3js.org/d3-geo/conic#conic_parallels) (for conic projections only)
 * **precision** - the [sampling threshold](https://d3js.org/d3-geo/projection#projection_precision)
 * **rotate** - a two- or three- element array of Euler angles to rotate the sphere
