@@ -41,6 +41,13 @@ it("Plot.normalize deviation doesn’t crash on equal values", () => {
   testNormalize([1, 1], "deviation", [0, 0]);
 });
 
+it("Plot.normalize deviation preserves missing values", () => {
+  testNormalize([2, 2, NaN], "deviation", [0, 0, NaN]);
+  testNormalize([2, 2, undefined], "deviation", [0, 0, NaN]);
+  testNormalize([2, 2, null], "deviation", [0, 0, NaN]);
+  testNormalize([NaN, undefined, null], "deviation", [NaN, NaN, NaN]);
+});
+
 function testNormalize(data, basis, r) {
   const mark = Plot.dot(data, Plot.normalizeY(basis, {y: data}));
   const {
