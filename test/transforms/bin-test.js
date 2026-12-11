@@ -48,3 +48,12 @@ it("Plot.bin does return specified options", () => {
   assert.strictEqual("fill" in C, false);
   assert.strictEqual("stroke" in C, false);
 });
+
+it("Plot.binX puts multiples of a decimal interval in their own bins", () => {
+  const data = [2.2, 3.3, 4.4, 5.5, 6.6];
+  const bin = Plot.binX({y: "count"}, {x: Plot.identity, interval: 1.1});
+  const result = bin.transform(data, [[0, 1, 2, 3, 4]]);
+  assert.deepStrictEqual(Plot.valueof(result.data, bin.y), [1, 1, 1, 1, 1]);
+  assert.deepStrictEqual(Plot.valueof(result.data, bin.x1), [2.2, 3.3, 4.4, 5.5, 6.6]);
+  assert.deepStrictEqual(Plot.valueof(result.data, bin.x2), [3.3, 4.4, 5.5, 6.6, 7.7]);
+});
