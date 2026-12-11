@@ -398,17 +398,40 @@ export function numberInterval(interval) {
   interval = +interval;
   if (0 < interval && interval < 1 && Number.isInteger(1 / interval)) interval = -1 / interval;
   const n = Math.abs(interval);
-  return interval < 0
-    ? {
-        floor: (d) => Math.floor(d * n) / n,
-        offset: (d, s = 1) => (d * n + Math.floor(s)) / n,
-        range: (lo, hi) => rangei(Math.ceil(lo * n), hi * n).map((x) => x / n)
+  // The interval as the ratio m / p, with p a power of ten for decimal
+  // intervals such as 1.1, so that the k-th threshold k * m / p is the number
+  // closest to its exact value (3 * 11 / 10 is 3.3, while 3 * 1.1 is
+  // 3.3000000000000003). As the quotient d * p / m can round across an
+  // integer, floor and range check it against the thresholds themselves.
+  let m = n;
+  let p = 1;
+  if (interval < 0) (m = 1), (p = n);
+  else if (n > 0 && n < Infinity && !Number.isInteger(n)) {
+    for (let q = 10; q <= 1e9; q *= 10) {
+      if (Math.round(n * q) / q === n) {
+        (m = Math.round(n * q)), (p = q);
+        break;
       }
-    : {
-        floor: (d) => Math.floor(d / n) * n,
-        offset: (d, s = 1) => d + n * Math.floor(s),
-        range: (lo, hi) => rangei(Math.ceil(lo / n), hi / n).map((x) => x * n)
-      };
+    }
+  }
+  const at = (k) => (k * m) / p;
+  const index = (d) => {
+    const k = Math.floor((d * p) / m);
+    return at(k + 1) <= d ? k + 1 : at(k) > d ? k - 1 : k;
+  };
+  return {
+    floor: (d) => at(index(d)),
+    offset: (d, s = 1) => {
+      s = Math.floor(s);
+      const k = Math.round((d * p) / m);
+      return at(k) === d ? at(k + s) : (d * p + s * m) / p;
+    },
+    range: (lo, hi) => {
+      const i = index(lo);
+      const j = index(hi);
+      return rangei(at(i) < lo ? i + 1 : i, at(j) < hi ? j + 1 : j).map(at);
+    }
+  };
 }
 
 // Like maybeInterval, but requires a range method too.
