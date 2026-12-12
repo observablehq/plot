@@ -672,6 +672,8 @@ export function inferTickFormat(scale, data, ticks, tickFormat, anchor) {
     ? inferTimeFormat(scale.type, data, anchor) ?? formatDefault
     : tickFormat === undefined && data && isYearIntegers(data)
     ? String
+    : tickFormat === undefined && scale.tickFormat && new Set(scale.domain()).size === 1
+    ? format(",") // A zero tick step cannot determine the precision.
     : scale.tickFormat
     ? scale.tickFormat(typeof ticks === "number" ? ticks : null, tickFormat)
     : typeof tickFormat === "string" && scale.domain().length > 0
