@@ -286,7 +286,15 @@ The **stroke** defaults to *none*. The **fill** defaults to *currentColor* if th
 
 Points along the baseline and topline are connected in input order. Likewise, if there are multiple series via the **z**, **fill**, or **stroke** channel, the series are drawn in input order such that the last series is drawn on top. Typically, the data is already in sorted order, such as chronological for time series; if sorting is needed, consider a [sort transform](../transforms/sort.md).
 
-The area mark supports [curve options](../features/curves.md) to control interpolation between points. If any of the **x1**, **y1**, **x2**, or **y2** values are invalid (undefined, null, or NaN), the baseline and topline will be interrupted, resulting in a break that divides the area shape into multiple segments. (See [d3-shape’s *area*.defined](https://d3js.org/d3-shape/area#area_defined) for more.) If an area segment consists of only a single point, it may appear invisible unless rendered with rounded or square line caps. In addition, some curves such as *cardinal-open* only render a visible segment if it contains multiple points.
+The area mark supports [curve options](../features/curves.md) to control interpolation between points. If any of the **x1**, **y1**, **x2**, or **y2** values are invalid (undefined, null, or NaN), the baseline and topline will be interrupted, resulting in a break that divides the area shape into multiple segments. (See [d3-shape’s *area*.defined](https://d3js.org/d3-shape/area#area_defined) for more.)
+
+With the default linear curve, an isolated point forms a segment with no visible fill. Set **stroke** and use a rounded or square **strokeLinecap** to show it. Some curves, such as *cardinal-open*, omit segments that have too few points.
+
+:::plot
+```js
+Plot.areaY([1, 3, null, 2, null, 3, 1], {stroke: "currentColor", strokeLinecap: "round"}).plot()
+```
+:::
 
 ## areaY(*data*, *options*) {#areaY}
 
