@@ -1,9 +1,10 @@
-import type {ChannelValue, ChannelValueSpec} from "../channel.js";
+import type {ChannelValue, ChannelValueDenseBinSpec, ChannelValueSpec} from "../channel.js";
 import type {CurveOptions} from "../curve.js";
 import type {Data, MarkOptions, RenderableMark} from "../mark.js";
+import type {BinOptions, BinReducer} from "../transforms/bin.js";
 
 /** Options for the difference mark. */
-export interface DifferenceOptions extends MarkOptions, CurveOptions {
+export interface DifferenceOptions extends MarkOptions, CurveOptions, BinOptions {
   /**
    * The comparison horizontal position channel, typically bound to the *x*
    * scale; if not specified, **x** is used. For differenceX, defaults to zero
@@ -17,8 +18,17 @@ export interface DifferenceOptions extends MarkOptions, CurveOptions {
    */
   x2?: ChannelValueSpec;
 
-  /** The horizontal position channel, typically bound to the *x* scale. */
-  x?: ChannelValueSpec;
+  /**
+   * The horizontal position channel, typically bound to the *x* scale.
+   *
+   * For differenceY, if an **interval** is specified, **x** values are binned
+   * accordingly, allowing zeroes for empty bins instead of interpolating across
+   * gaps; the **interval** is ignored if **x1** or **x2** is specified. This is
+   * recommended to “regularize” sampled data; for example, if your data
+   * represents timestamped observations and you expect one observation per day,
+   * use *day* as the **interval**.
+   */
+  x?: ChannelValueDenseBinSpec;
 
   /**
    * The comparison vertical position channel, typically bound to the *y* scale;
@@ -33,8 +43,17 @@ export interface DifferenceOptions extends MarkOptions, CurveOptions {
    */
   y2?: ChannelValueSpec;
 
-  /** The vertical position channel, typically bound to the *y* scale. */
-  y?: ChannelValueSpec;
+  /**
+   * The vertical position channel, typically bound to the *y* scale.
+   *
+   * For differenceX, if an **interval** is specified, **y** values are binned
+   * accordingly, allowing zeroes for empty bins instead of interpolating across
+   * gaps; the **interval** is ignored if **y1** or **y2** is specified. This is
+   * recommended to “regularize” sampled data; for example, if your data
+   * represents timestamped observations and you expect one observation per day,
+   * use *day* as the **interval**.
+   */
+  y?: ChannelValueDenseBinSpec;
 
   /**
    * The fill color when the primary value is greater than the secondary value;
@@ -68,6 +87,22 @@ export interface DifferenceOptions extends MarkOptions, CurveOptions {
    * separate areas; defaults to **stroke**, if a channel.
    */
   z?: ChannelValue;
+
+  /**
+   * How to reduce the metric and comparison (**y**, **y1**, and **y2** for
+   * differenceY, or **x**, **x1**, and **x2** for differenceX) when **x** (for
+   * differenceY, or **y** for differenceX) is binned with an **interval**;
+   * defaults to *first*. For example, to compare weekly totals of travelers in
+   * 2020 and 2019:
+   *
+   * ```js
+   * Plot.differenceY(tsa, {x: "Date", y1: "2019", y2: "2020", interval: "week", reduce: "sum"})
+   * ```
+   *
+   * To default to zero instead of showing gaps in data, as when the observed
+   * value represents a quantity, use the *sum* reducer.
+   */
+  reduce?: BinReducer;
 }
 
 /**

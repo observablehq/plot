@@ -1,0 +1,92 @@
+<svg class="plot" fill="currentColor" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" width="640" height="400" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    :where(.plot) {
+      --plot-background: white;
+      display: block;
+      height: auto;
+      height: intrinsic;
+      max-width: 100%;
+    }
+
+    :where(.plot text),
+    :where(.plot tspan) {
+      white-space: pre;
+    }
+  </style>
+  <g aria-label="y-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0,0.5)">
+    <path transform="translate(40,370)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,323.333)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,276.667)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,230)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,183.333)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,136.667)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,90)" d="M0,0L-6,0"></path>
+    <path transform="translate(40,43.333)" d="M0,0L-6,0"></path>
+  </g>
+  <g aria-label="y-axis tick label" text-anchor="end" font-variant="tabular-nums" transform="translate(-8.5,0.5)">
+    <text y="0.32em" transform="translate(40,370)">−0.6</text>
+    <text y="0.32em" transform="translate(40,323.333)">−0.4</text>
+    <text y="0.32em" transform="translate(40,276.667)">−0.2</text>
+    <text y="0.32em" transform="translate(40,230)">0.0</text>
+    <text y="0.32em" transform="translate(40,183.333)">0.2</text>
+    <text y="0.32em" transform="translate(40,136.667)">0.4</text>
+    <text y="0.32em" transform="translate(40,90)">0.6</text>
+    <text y="0.32em" transform="translate(40,43.333)">0.8</text>
+  </g>
+  <g aria-label="y-axis label" text-anchor="start" transform="translate(-36.5,-16.5)">
+    <text y="0.71em" transform="translate(40,20)">↑ value</text>
+  </g>
+  <g aria-label="x-axis tick" aria-hidden="true" fill="none" stroke="currentColor" transform="translate(0.5,0)">
+    <path transform="translate(55.263,370)" d="M0,0L0,6"></path>
+    <path transform="translate(116.316,370)" d="M0,0L0,6"></path>
+    <path transform="translate(177.368,370)" d="M0,0L0,6"></path>
+    <path transform="translate(238.421,370)" d="M0,0L0,6"></path>
+    <path transform="translate(299.474,370)" d="M0,0L0,6"></path>
+    <path transform="translate(360.526,370)" d="M0,0L0,6"></path>
+    <path transform="translate(421.579,370)" d="M0,0L0,6"></path>
+    <path transform="translate(482.632,370)" d="M0,0L0,6"></path>
+    <path transform="translate(543.684,370)" d="M0,0L0,6"></path>
+    <path transform="translate(604.737,370)" d="M0,0L0,6"></path>
+  </g>
+  <g aria-label="x-axis tick label" font-variant="tabular-nums" transform="translate(0.5,9.5)">
+    <text y="0.71em" transform="translate(55.263,370)">1996</text>
+    <text y="0.71em" transform="translate(116.316,370)">1998</text>
+    <text y="0.71em" transform="translate(177.368,370)">2000</text>
+    <text y="0.71em" transform="translate(238.421,370)">2002</text>
+    <text y="0.71em" transform="translate(299.474,370)">2004</text>
+    <text y="0.71em" transform="translate(360.526,370)">2006</text>
+    <text y="0.71em" transform="translate(421.579,370)">2008</text>
+    <text y="0.71em" transform="translate(482.632,370)">2010</text>
+    <text y="0.71em" transform="translate(543.684,370)">2012</text>
+    <text y="0.71em" transform="translate(604.737,370)">2014</text>
+  </g>
+  <g aria-label="x-axis label" text-anchor="end" transform="translate(17.5,27.5)">
+    <text transform="translate(620,370)">year →</text>
+  </g>
+  <g aria-label="line" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.5,0.5)">
+    <path d="M40,183.333L70.526,346.667L101.053,370L131.579,20L162.105,230L192.632,370L223.158,206.667L253.684,136.667L284.211,90L314.737,253.333L345.263,66.667L375.789,323.333L406.316,66.667L436.842,370L467.368,300L497.895,160L528.421,323.333L558.947,276.667L589.474,43.333L620,230"></path>
+  </g>
+  <g aria-label="positive difference" fill="#3ca951">
+    <clipPath id="plot-clip-1">
+      <path d="M40,0L70.526,0L101.053,0L131.579,0L162.105,0L192.632,0L223.158,0L253.684,0L284.211,0L314.737,0L345.263,0L375.789,0L406.316,0L436.842,0L467.368,0L497.895,0L528.421,0L558.947,0L589.474,0L620,0L620,230L589.474,230L558.947,230L528.421,230L497.895,230L467.368,230L436.842,230L406.316,230L375.789,230L345.263,230L314.737,230L284.211,230L253.684,230L223.158,230L192.632,230L162.105,230L131.579,230L101.053,230L70.526,230L40,230Z"></path>
+    </clipPath>
+    <path d="M40,183.333L70.526,346.667L101.053,370L131.579,20L162.105,230L192.632,370L223.158,206.667L253.684,136.667L284.211,90L314.737,253.333L345.263,66.667L375.789,323.333L406.316,66.667L436.842,370L467.368,300L497.895,160L528.421,323.333L558.947,276.667L589.474,43.333L620,230L620,400L589.474,400L558.947,400L528.421,400L497.895,400L467.368,400L436.842,400L406.316,400L375.789,400L345.263,400L314.737,400L284.211,400L253.684,400L223.158,400L192.632,400L162.105,400L131.579,400L101.053,400L70.526,400L40,400Z" clip-path="url(#plot-clip-1)"></path>
+  </g>
+  <g aria-label="negative difference" fill="#4269d0">
+    <clipPath id="plot-clip-2">
+      <path d="M40,400L70.526,400L101.053,400L131.579,400L162.105,400L192.632,400L223.158,400L253.684,400L284.211,400L314.737,400L345.263,400L375.789,400L406.316,400L436.842,400L467.368,400L497.895,400L528.421,400L558.947,400L589.474,400L620,400L620,230L589.474,230L558.947,230L528.421,230L497.895,230L467.368,230L436.842,230L406.316,230L375.789,230L345.263,230L314.737,230L284.211,230L253.684,230L223.158,230L192.632,230L162.105,230L131.579,230L101.053,230L70.526,230L40,230Z"></path>
+    </clipPath>
+    <path d="M40,183.333L70.526,346.667L101.053,370L131.579,20L162.105,230L192.632,370L223.158,206.667L253.684,136.667L284.211,90L314.737,253.333L345.263,66.667L375.789,323.333L406.316,66.667L436.842,370L467.368,300L497.895,160L528.421,323.333L558.947,276.667L589.474,43.333L620,230L620,0L589.474,0L558.947,0L528.421,0L497.895,0L467.368,0L436.842,0L406.316,0L375.789,0L345.263,0L314.737,0L284.211,0L253.684,0L223.158,0L192.632,0L162.105,0L131.579,0L101.053,0L70.526,0L40,0Z" clip-path="url(#plot-clip-2)"></path>
+  </g>
+  <clipPath id="plot-clip-3">
+    <rect x="40" y="20" width="580" height="350"></rect>
+  </clipPath>
+  <g aria-label="line" clip-path="url(#plot-clip-3)">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0.5,0.5)">
+      <path d="M40,183.333L70.526,346.667L101.053,370L131.579,20L162.105,230L192.632,370L223.158,206.667L253.684,136.667L284.211,90L314.737,253.333L345.263,66.667L375.789,323.333L406.316,66.667L436.842,370L467.368,300L497.895,160L528.421,323.333L558.947,276.667L589.474,43.333L620,230"></path>
+    </g>
+  </g>
+  <g aria-label="area" fill-opacity="0.2">
+    <path d="M40,183.333L70.526,346.667L101.053,370L131.579,20L162.105,230L192.632,370L223.158,206.667L253.684,136.667L284.211,90L314.737,253.333L345.263,66.667L375.789,323.333L406.316,66.667L436.842,370L467.368,300L497.895,160L528.421,323.333L558.947,276.667L589.474,43.333L620,230L620,230L589.474,230L558.947,230L528.421,230L497.895,230L467.368,230L436.842,230L406.316,230L375.789,230L345.263,230L314.737,230L284.211,230L253.684,230L223.158,230L192.632,230L162.105,230L131.579,230L101.053,230L70.526,230L40,230Z"></path>
+  </g>
+</svg>

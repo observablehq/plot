@@ -198,3 +198,49 @@ test(async function differenceX() {
     y: {reverse: true}
   });
 });
+
+// prettier-ignore
+const years = [{year: 1995, value: 0.2}, {year: 1996, value: -0.5}, {year: 1997, value: -0.6}, {year: 1998, value: 0.9}, {year: 1999, value: 0}, {year: 2000, value: -0.6}, {year: 2001, value: 0.1}, {year: 2002, value: 0.4}, {year: 2003, value: 0.6}, {year: 2004, value: -0.1}, {year: 2005, value: 0.7}, {year: 2006, value: -0.4}, {year: 2007, value: 0.7}, {year: 2008, value: -0.6}, {year: 2009, value: -0.3}, {year: 2010, value: 0.3}, {year: 2011, value: -0.4}, {year: 2012, value: -0.2}, {year: 2013, value: 0.8}, {year: 2014, value: 0}];
+
+test(async function differenceYInterval() {
+  return Plot.plot({
+    marks: [
+      Plot.lineY(years, {x: "year", y: "value", interval: 1}),
+      Plot.differenceY(years, {x: "year", y: "value", interval: 1}),
+      Plot.areaY(years, {x: "year", y: "value", interval: 1, fillOpacity: 0.2})
+    ]
+  });
+});
+
+test(async function differenceXInterval() {
+  const data = years.filter((d) => d.year !== 2005);
+  return Plot.plot({
+    marks: [
+      Plot.lineX(data, {y: "year", x: "value", interval: 1}),
+      Plot.differenceX(data, {y: "year", x: "value", interval: 1}),
+      Plot.areaX(data, {y: "year", x: "value", interval: 1, fillOpacity: 0.2})
+    ]
+  });
+});
+
+test(async function differenceYIntervalReduce() {
+  const data = years.filter((d) => d.year !== 2005);
+  return Plot.differenceY(data, {x: "year", y1: (d) => d.value / 2, y2: "value", interval: 1, reduce: "sum"}).plot();
+});
+
+const yearsSeries = [
+  ...years.map((d) => ({...d, series: "a"})),
+  ...years.filter((d) => d.year !== 2005).map((d) => ({...d, value: d.value / 2, series: "b"}))
+];
+
+test(async function differenceYIntervalZ() {
+  return Plot.differenceY(yearsSeries, {x: "year", y: "value", z: "series", interval: 1}).plot();
+});
+
+test(async function differenceYIntervalStroke() {
+  return Plot.differenceY(yearsSeries, {x: "year", y: "value", stroke: "series", interval: 1}).plot();
+});
+
+test(async function differenceYIntervalShift() {
+  return Plot.differenceY(years, Plot.shiftX(2, {x: "year", y: "value", interval: 1})).plot();
+});
