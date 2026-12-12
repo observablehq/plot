@@ -83,3 +83,12 @@ it("formatWeekday() handles undefined input", () => {
   assert.strictEqual(Plot.formatWeekday()(Infinity), undefined);
   assert.strictEqual(Plot.formatWeekday()(1e32), undefined);
 });
+
+it("a collapsed numeric axis formats the value without inferring precision from a zero tick step", () => {
+  function label(value, x) {
+    return Plot.ruleX([value]).plot({x}).querySelector('[aria-label="x-axis tick label"] text').textContent;
+  }
+  assert.strictEqual(label(5.5), "5.5");
+  assert.strictEqual(label(0.0000055), "0.0000055");
+  assert.strictEqual(label(5.5, {tickFormat: ".2f"}), "5.50");
+});
