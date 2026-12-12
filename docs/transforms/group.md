@@ -409,6 +409,16 @@ If any of **z**, **fill**, or **stroke** is a channel, the first of these channe
 
 The default reducer for the **title** channel returns a summary list of the top 5 values with the corresponding number of occurrences.
 
+For example, the November 30, 2026 [Dublin cycle parking CSV](https://spreadsheettoapp.ai/examples/dublin-cycle-parking/source.csv) from Dublin City Council records different parking types at some of the same points. Load the CSV as `rows` with numeric coordinates. To show the number of records at each point, group by position and list all the types in the title. To group by parking type at each point, specify the type as a **fill** input.
+
+```js
+const xy = {x: "Longitude", y: "Latitude"};
+const grouped = Plot.dot(rows, Plot.group({r: "count", title: (rows) => rows.map((row) => row.type_stands).join("\n")}, xy));
+const byType = Plot.dot(rows, Plot.group({r: "count"}, {...xy, fill: "type_stands"}));
+```
+
+The first mark produces 1,005 dots from 1,014 source rows. The second produces 1,010 dots because five coordinate pairs have records of two different types. At Drury Street Car Park the first mark combines the cargo-stand and indoor-parking records in one dot. The second mark shows two overlapping dots at that point.
+
 ## group(*outputs*, *options*) {#group}
 
 ```js
