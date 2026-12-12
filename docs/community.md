@@ -25,7 +25,7 @@ When asking for help, don’t just post your code and ask people to fix it. Prov
 - What behavior are you currently seeing?
 - Is the current behavior not what you expect?
 
-If you think you’ve found a bug in Plot, please file a [GitHub issue](https://github.com/observablehq/plot/issues). But don’t use an issue to ask for help — you’ll have better luck on the forum or Slack.
+If you think you’ve found a bug in Plot, please file a [GitHub issue](https://github.com/observablehq/plot/issues). But don’t use an issue to ask for help — you’ll have better luck on the forum.
 
 ## Getting involved
 
@@ -36,8 +36,6 @@ We’d love for you to join the community! Here are some ways to participate:
 * Upvote 👍 or comment on [GitHub issues](https://github.com/observablehq/plot/issues). We’d love your input on what to build next. If your desired feature isn’t already there, or if you’ve found a bug, file an issue and tell us about it.
 
 * Answer questions or participate in discussions on [GitHub](https://github.com/observablehq/plot/discussions). You’ll help others, and might learn something yourself, too.
-
-* Join the [Observable community Slack](https://observablehq.com/slack/join) to meet others using Plot.
 
 * Open a pull request! Read our [guide to contributing](https://github.com/observablehq/plot/blob/main/CONTRIBUTING.md).
 
