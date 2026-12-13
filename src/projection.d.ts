@@ -83,6 +83,13 @@ export interface ProjectionOptions extends InsetOptions {
   rotate?: [x: number, y: number, z?: number];
 
   /**
+   * The [angle][1] of the projection, in degrees; defaults to 0.
+   *
+   * [1]: https://d3js.org/d3-geo/projection#projection_angle
+   */
+  angle?: number;
+
+  /**
    * The [standard parallels][1]. For conic projections only.
    *
    * [1]: https://d3js.org/d3-geo/conic#conic_parallels

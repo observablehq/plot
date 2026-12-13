@@ -237,6 +237,7 @@ import "./pointer.js";
 import "./polylinear.js";
 import "./population-by-latitude.js";
 import "./population-by-longitude.js";
+import "./projection-angle.js";
 import "./projection-bleed-edges.js";
 import "./projection-bleed-edges2.js";
 import "./projection-domain-ratio.js";
