@@ -126,6 +126,22 @@ describe("pointer pool", () => {
     assert.strictEqual(visibleTips(svg), 1);
   });
 
+  it("pointerY outside the frame still selects the closest y", () => {
+    const svg = Plot.plot({
+      marks: [
+        Plot.frame(),
+        Plot.dot([{x: 1, y: 8}, {x: 2, y: 1}], {x: "x", y: "y", tip: {pointer: "y"}}) // prettier-ignore
+      ]
+    });
+    // Just left of the frame (marginLeft is 40), at the y of the second point:
+    // the x distance must stay squashed so that y still decides.
+    pointer(svg, "pointerenter", 39, 370);
+    pointer(svg, "pointermove", 39, 370);
+    flushAnimationFrame();
+    const [tip] = svg.querySelectorAll("[aria-label=tip]");
+    assert.ok(tip.textContent.includes("x 2"), `expected the tip for x 2, got ${JSON.stringify(tip.textContent)}`);
+  });
+
   it("pointerleave hides all tips", () => {
     const svg = Plot.plot({
       marks: [

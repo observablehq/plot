@@ -140,8 +140,8 @@ function pointerK(kx, ky, {x, y, px, py, maxRadius = 40, channels, render, ...op
         if (state.sticky || (event.pointerType === "mouse" && event.buttons === 1)) return; // dragging
         let [xp, yp] = pointof(event);
         (xp -= tx), (yp -= ty); // correct for facets and band scales
-        const kpx = xp < dimensions.marginLeft || xp > dimensions.width - dimensions.marginRight ? 1 : kx;
-        const kpy = yp < dimensions.marginTop || yp > dimensions.height - dimensions.marginBottom ? 1 : ky;
+        const kpx = faceted && (xp < dimensions.marginLeft || xp > dimensions.width - dimensions.marginRight) ? 1 : kx;
+        const kpy = faceted && (yp < dimensions.marginTop || yp > dimensions.height - dimensions.marginBottom) ? 1 : ky;
         let ii = null;
         let ri = maxRadius * maxRadius;
         for (const j of index) {
