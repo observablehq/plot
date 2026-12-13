@@ -1,10 +1,10 @@
 import type {GeoPermissibleObjects} from "d3";
-import type {Channel, ChannelDomainSort, ChannelValue, ChannelValues, ChannelValueSpec} from "./channel.js";
+import type {Channel, Channels, ChannelDomainSort, ChannelValue, ChannelValues, ChannelValueSpec} from "./channel.js";
 import type {Context} from "./context.js";
 import type {Dimensions} from "./dimensions.js";
 import type {PointerOptions} from "./interactions/pointer.js";
 import type {TipOptions} from "./marks/tip.js";
-import type {plot} from "./plot.js";
+import type {PlotOptions, plot} from "./plot.js";
 import type {ScaleFunctions} from "./scales.js";
 import type {InitializerFunction, SortOrder, TransformFunction} from "./transforms/basic.js";
 
@@ -483,6 +483,20 @@ export interface MarkOptions {
 /** The abstract base class for Mark implementations. */
 export class Mark {
   constructor(data?: Data, channels?: Record<string, Channel>, options?: MarkOptions, defaults?: MarkOptions);
+
+  /**
+   * Initializes this mark with the given *facets*, *facetChannels*, and plot
+   * *options*, applying this mark’s transform (if any), and returns an object
+   * specifying the initialized *data*, *facets*, and materialized *channels*.
+   * If *facets* is not specified, a single facet containing all of the data is
+   * used.
+   */
+  initialize(
+    facets?: number[][],
+    facetChannels?: Channels,
+    options?: PlotOptions
+  ): {data: any[]; facets: number[][]; channels: Channels};
+
   /**
    * Renders a new plot, prepending this mark as the first element of **marks**
    * of the specified *options*, and returns the corresponding SVG element, or
