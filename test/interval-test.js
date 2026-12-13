@@ -61,4 +61,26 @@ describe("numberInterval(interval)", () => {
     assert.strictEqual(numberInterval(2).offset(8, -2), 4);
     assert.strictEqual(numberInterval(-2).offset(8, -2), 7);
   });
+  it("floors decimal intervals to the interval containing the value", () => {
+    assert.strictEqual(numberInterval(1.1).floor(3.3), 3.3);
+    assert.strictEqual(numberInterval(1.1).floor(6.6), 6.6);
+    assert.strictEqual(numberInterval(1.1).floor(6.5), 5.5);
+    assert.strictEqual(numberInterval(0.4).floor(1.2), 1.2);
+    assert.strictEqual(numberInterval(0.3).floor(0.9), 0.9);
+    for (const n of [0.4, 0.07, 0.9, 1.1, 1.3, 2.7, 0.33]) {
+      const interval = numberInterval(n);
+      for (let k = -100; k <= 1000; ++k) {
+        const d = +(k * n).toFixed(10);
+        assert.strictEqual(interval.floor(d), d, `${n}: ${d}`);
+      }
+    }
+  });
+  it("implements range and offset for decimal intervals", () => {
+    assert.deepStrictEqual(numberInterval(1.1).range(2.2, 6.6), [2.2, 3.3, 4.4, 5.5]);
+    assert.deepStrictEqual(numberInterval(1.1).range(2.1, 6.7), [2.2, 3.3, 4.4, 5.5, 6.6]);
+    assert.deepStrictEqual(numberInterval(0.3).range(0, 1.2), [0, 0.3, 0.6, 0.9]);
+    assert.strictEqual(numberInterval(1.1).offset(2.2), 3.3);
+    assert.strictEqual(numberInterval(1.1).offset(3.3, -3), 0);
+    assert.strictEqual(numberInterval(0.3).offset(0.6), 0.9);
+  });
 });
