@@ -70,9 +70,9 @@ export interface TipOptions extends MarkOptions, TextStyles {
   preferredAnchor?: FrameAnchor | null;
 
   /**
-   * How channel values are formatted for display. If a format is a string, it
-   * is interpreted as a (UTC) time format for temporal channels, and otherwise
-   * a number format.
+   * How channel values are formatted for display. Dates bound to a *time*
+   * scale default to local time. A string is interpreted as a UTC time format
+   * for temporal channels, and otherwise a number format.
    */
   format?: {[name in ChannelName]?: null | boolean | TipFormat} | TipFormat;
 
