@@ -1,4 +1,4 @@
-import {select, format as numberFormat, utcFormat} from "d3";
+import {select, format as numberFormat, timeFormat, utcFormat} from "d3";
 import {getSource} from "../channel.js";
 import {create} from "../context.js";
 import {defined} from "../defined.js";
@@ -382,9 +382,29 @@ function getSourceChannels(channels, scales) {
         ? String
         : formatDefault;
     }
+    // The same tip may be rendered with different scales. Look up the source
+    // channel’s scale (e.g., x for x1 and x2) on each render.
+    if (this.format[key] === formatDefault || this.format[key] === formatLocalDate) {
+      this.format[key] = scales[sources[key].scale]?.type === "time" ? formatLocalDate : formatDefault;
+    }
   }
 
   return sources;
+}
+
+const formatMonthDay = timeFormat("-%m-%d");
+const formatClock = timeFormat("T%H:%M:%S.%L");
+const formatZone = timeFormat("%Z");
+
+// Like formatIsoDate, omit the time at midnight and trim trailing zero seconds
+// and milliseconds. Include the local offset whenever a time is shown.
+function formatLocalDate(date) {
+  if (!(date instanceof Date) || isNaN(date)) return formatDefault(date);
+  const y = date.getFullYear(); // %Y truncates extended years
+  const year =
+    y >= 0 && y <= 9999 ? String(y).padStart(4, "0") : (y < 0 ? "-" : "+") + String(Math.abs(y)).padStart(6, "0");
+  const time = formatClock(date).replace(/(:00)?\.000$/, "");
+  return year + formatMonthDay(date) + (time === "T00:00" ? "" : time + formatZone(date));
 }
 
 // Promote x and y shorthand for paired channels, while preserving order.

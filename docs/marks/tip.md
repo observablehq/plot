@@ -117,6 +117,8 @@ The tallest athlete in this dataset, swimmer [Kevin Cordes](https://en.wikipedia
 
 If a channel is bound to the *color* or *opacity* scale, the tip mark displays a swatch to reinforce the encoding, such as female <span :style="{color: scheme[0]}">■</span> or male <span :style="{color: scheme[1]}">■</span>.
 
+If a channel is bound to a [*time* scale](../features/scales.md#continuous-scales), the tip mark shows dates in local time by default. An explicit time **format** string uses UTC. To show local time with the offset even at midnight, pass a function such as `d3.timeFormat("%Y-%m-%dT%H:%M%Z")`.
+
 The tip mark recognizes that **x1** & **x2** and **y1** & **y2** are paired channels. Below, observe that the *weight* shown in the tip is a range such as 64–66 kg; however, the *frequency* is shown as the difference between the **y1** and **y2** channels. The latter is achieved by the stack transform setting a channel hint to indicate that **y1** and **y2** represent a length.
 
 :::plot defer https://observablehq.com/@observablehq/plot-tips-paired-channels
