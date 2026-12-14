@@ -68,8 +68,9 @@ function mapMap(map) {
 }
 
 function rankQuantile(I, f) {
-  const n = count(I, f) - 1;
-  return rank(I, f).map((r) => r / n);
+  const R = rank(I, f);
+  const n = count(R) - 1;
+  return R.map((r) => r / n);
 }
 
 function mapFunction(f) {
