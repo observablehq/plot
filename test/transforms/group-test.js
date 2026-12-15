@@ -14,6 +14,18 @@ it("Plot.groupX can select the first row in each group as its output data", () =
   assert.deepStrictEqual(Plot.valueof(result.data, group.y), [2, 1]);
 });
 
+it("Plot.groupX sums the values of a labeled input channel", () => {
+  const data = [
+    {type: "a", n: 2},
+    {type: "b", n: 7},
+    {type: "a", n: 3}
+  ];
+  const group = Plot.groupX({y: "sum"}, {x: "type", y: {value: (d) => d.n, label: "Units"}});
+  const result = group.transform(data, [[0, 1, 2]]);
+  assert.deepStrictEqual(Plot.valueof(result.data, group.y), [5, 7]);
+  assert.strictEqual(group.y.label, "Units");
+});
+
 it("Plot.group does not return unspecified options", () => {
   const A = Plot.group({});
   assert.strictEqual("z" in A, false);
