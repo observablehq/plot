@@ -104,6 +104,14 @@ it("Plot.group’s mean reducer preserves dates", () => {
   assert.deepStrictEqual(Plot.valueof(groupData, group.y), [new Date("2022-05-02T16:00:00Z")]);
 });
 
+it("Plot.group’s percentile reducers preserve dates", () => {
+  const group = Plot.groupZ({y: "p25"}, {y: "y"});
+  const data = [{y: new Date("2021-01-01")}, {y: new Date("2024-01-01")}, {y: new Date("2022-01-01")}];
+  const facets = [d3.range(data.length)];
+  const {data: groupData} = group.transform(data, facets);
+  assert.deepStrictEqual(Plot.valueof(groupData, group.y), [new Date("2021-07-02T12:00:00Z")]);
+});
+
 it("Plot.group’s min reducer preserves dates", () => {
   const group = Plot.groupZ({y: "min"}, {y: "y"});
   const data = [{y: new Date("2021-01-01")}, {y: new Date("2024-01-01")}, {y: new Date("2022-01-01")}];

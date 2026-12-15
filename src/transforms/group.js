@@ -210,7 +210,7 @@ export function maybeReduce(reduce, value, fallback = invalidReduce) {
   if (typeof reduce.reduceIndex === "function") return reduce;
   if (typeof reduce.reduce === "function" && isObject(reduce)) return reduceReduce(reduce); // N.B. array.reduce
   if (typeof reduce === "function") return reduceFunction(reduce);
-  if (/^p\d{2}$/i.test(reduce)) return reduceAccessor(percentile(reduce));
+  if (/^p\d{2}$/i.test(reduce)) return reduceMaybeTemporalAccessor(percentile(reduce));
   switch (`${reduce}`.toLowerCase()) {
     case "first":
       return reduceFirst;
