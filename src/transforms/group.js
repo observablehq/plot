@@ -2,7 +2,7 @@ import {InternSet, group as grouper, rollup, sort} from "d3";
 import {deviation, max, maxIndex, mean, median, min, minIndex, mode, sum, variance} from "d3";
 import {ascendingDefined} from "../defined.js";
 import {maybeApplyInterval, maybeColorChannel, maybeColumn, maybeInput, maybeTuple} from "../options.js";
-import {isArray, isObject, isTemporal} from "../options.js";
+import {isArray, isObject, isOptions, isTemporal} from "../options.js";
 import {column, identity, labelof, percentile, range, second, take, valueof} from "../options.js";
 import {basic} from "./basic.js";
 
@@ -179,11 +179,12 @@ function nullOutput(name) {
 }
 
 export function maybeEvaluator(name, reduce, inputs, asReduce = maybeReduce) {
-  const input = maybeInput(name, inputs);
+  const spec = maybeInput(name, inputs);
+  const input = isOptions(spec) && "value" in spec ? spec.value : spec;
   const reducer = asReduce(reduce, input);
   let V, context;
   return {
-    label: labelof(reducer === reduceCount ? null : input, reducer.label),
+    label: reducer === reduceCount ? reducer.label : labelof(spec, labelof(input, reducer.label)),
     initialize(data) {
       V = input === undefined ? data : valueof(data, input);
       if (reducer.scope === "data") {

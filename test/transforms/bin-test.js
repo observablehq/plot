@@ -15,6 +15,18 @@ it("Plot.binX calls the data reducer on the rows in each facet’s bins", () => 
   assert.deepStrictEqual(Plot.valueof(result.data, bin.y), [2, 1, 1]);
 });
 
+it("Plot.binX reduces a channel specification and infers its field label", () => {
+  const data = [
+    {x: 1, n: 2},
+    {x: 8, n: 7},
+    {x: 3, n: 4}
+  ];
+  const bin = Plot.binX({y: "mean"}, {x: "x", y: {value: "n"}, thresholds: [0, 5, 10]});
+  const result = bin.transform(data, [[0, 1, 2]]);
+  assert.deepStrictEqual(Plot.valueof(result.data, bin.y), [3, 7]);
+  assert.strictEqual(bin.y.label, "n");
+});
+
 it("Plot.bin does not return unspecified options", () => {
   const A = Plot.bin({});
   assert.strictEqual("z" in A, false);
