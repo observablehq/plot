@@ -63,13 +63,17 @@ it("plot.legend supports the document option for categorical color scales", () =
 
 it("context.dispatchValue respects the document option", () => {
   const document = new JSDOM("").window.document;
+  const {Event} = document.defaultView;
   const events = [];
-  document.defaultView.Event = class TestEvent extends document.defaultView.Event {
+  document.defaultView.Event = class TestEvent extends Event {
     constructor(type, options) {
       super(type, options);
       events.push(this);
     }
   };
-  Plot.lineY([1, 2, 3], {tip: true}).plot({document});
+  const svg = Plot.dotX([1, 2, 3], Plot.pointerX()).plot({document});
+  assert.strictEqual(events.length, 0);
+  svg.dispatchEvent(Object.assign(new Event("pointermove"), {clientX: 20, clientY: 0}));
   assert.strictEqual(events.length, 1);
+  assert.strictEqual(svg.value, 1);
 });
