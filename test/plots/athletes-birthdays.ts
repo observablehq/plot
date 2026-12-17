@@ -13,7 +13,7 @@ test(async function athletesBirthdays() {
       Plot.barX(athletes, Plot.groupY({x: "count"}, {y: (d) => d.date_of_birth.getUTCMonth()})),
       Plot.textX(
         athletes,
-        Plot.groupY({x: "count", text: "count"}, {y: (d) => d.date_of_birth.getUTCMonth(), dx: 4, frameAnchor: "left"})
+        Plot.groupY({x: "count", text: "count"}, {y: (d) => d.date_of_birth.getUTCMonth(), dx: 4, textAnchor: "start"})
       ),
       Plot.ruleX([0])
     ]

@@ -53,6 +53,10 @@ export interface GridOptions extends GridScaleOptions {
 
 /** Options for the axis marks. */
 export interface AxisOptions extends GridOptions, MarkOptions, TextOptions, AxisScaleOptions {
+  /** The horizontal offset in pixels; a constant option. */
+  dx?: number;
+  /** The vertical offset in pixels; a constant option. */
+  dy?: number;
   /** The tick text **stroke**, say for a *white* outline to improve legibility; defaults to null. */
   textStroke?: MarkOptions["stroke"];
   /** The tick text **strokeOpacity**; defaults to 1; has no effect unless **textStroke** is set. */
@@ -62,10 +66,10 @@ export interface AxisOptions extends GridOptions, MarkOptions, TextOptions, Axis
 }
 
 /** Options for the axisX and axisFx marks. */
-export interface AxisXOptions extends AxisOptions, TickXOptions {}
+export interface AxisXOptions extends AxisOptions, Omit<TickXOptions, "dx" | "dy"> {}
 
 /** Options for the axisY and axisFy marks. */
-export interface AxisYOptions extends AxisOptions, TickYOptions {}
+export interface AxisYOptions extends AxisOptions, Omit<TickYOptions, "dx" | "dy"> {}
 
 /** Options for the gridX and gridFx marks. */
 export interface GridXOptions extends GridOptions, Omit<RuleXOptions, "interval"> {}

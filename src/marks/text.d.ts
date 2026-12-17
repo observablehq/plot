@@ -108,7 +108,63 @@ export interface TextStyles {
 }
 
 /** Options for the text mark. */
-export interface TextOptions extends MarkOptions, TextStyles {
+export interface TextOptions
+  extends MarkOptions,
+    Omit<TextStyles, "textAnchor" | "fontFamily" | "fontStyle" | "fontVariant" | "fontWeight"> {
+  /**
+   * The [text anchor][1] controls how text is aligned (typically horizontally)
+   * relative to its anchor point; a constant or a channel. When *start*,
+   * *end*, or *middle*, it is interpreted as a constant; otherwise it is
+   * interpreted as a channel, whose values other than *start* and *end* fall
+   * back to *middle*. If the frame anchor is *left*, *top-left*, or
+   * *bottom-left*, the default text anchor is *start*; if the frame anchor is
+   * *right*, *top-right*, or *bottom-right*, the default is *end*; otherwise it
+   * is *middle*.
+   *
+   * [1]: https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-anchor
+   */
+  textAnchor?: "start" | "middle" | "end" | ChannelValue;
+
+  /**
+   * The [font-family][1]; a constant string or a channel; defaults to the
+   * plot’s font family, which is typically [*system-ui*][2]. When a string, it
+   * is interpreted as a constant; otherwise it is interpreted as a channel.
+   *
+   * [1]: https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
+   * [2]: https://drafts.csswg.org/css-fonts-4/#valdef-font-family-system-ui
+   */
+  fontFamily?: ChannelValue;
+
+  /**
+   * The [font style][1]; a constant string or a channel; defaults to the plot’s
+   * font style, which is typically *normal*. When a string, it is interpreted
+   * as a constant; otherwise it is interpreted as a channel.
+   *
+   * [1]: https://developer.mozilla.org/en-US/docs/Web/CSS/font-style
+   */
+  fontStyle?: ChannelValue;
+
+  /**
+   * The [font variant][1]; a constant string or a channel; if the **text**
+   * channel contains numbers or dates, defaults to *tabular-nums* to facilitate
+   * comparing numbers; otherwise defaults to the plot’s font style, which is
+   * typically *normal*. When a string, it is interpreted as a constant;
+   * otherwise it is interpreted as a channel.
+   *
+   * [1]: https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant
+   */
+  fontVariant?: ChannelValue;
+
+  /**
+   * The [font weight][1]; a constant string or number, or a channel; defaults
+   * to the plot’s font weight, which is typically *normal*. When a string or a
+   * number, it is interpreted as a constant; otherwise it is interpreted as a
+   * channel.
+   *
+   * [1]: https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight
+   */
+  fontWeight?: ChannelValue;
+
   /**
    * The horizontal position channel specifying the text’s anchor point,
    * typically bound to the *x* scale.

@@ -234,7 +234,7 @@ The **textOverflow** option can be used to truncate lines of text longer than th
 * *ellipsis-start* - replace characters from the start with an ellipsis (…)
 * *ellipsis-middle* - replace characters from the middle with an ellipsis (…)
 
-The **fontSize** and **rotate** options can be specified as either channels or constants. When fontSize or rotate is specified as a number, it is interpreted as a constant; otherwise it is interpreted as a channel.
+The **fontSize**, **fontFamily**, **fontStyle**, **fontVariant**, **fontWeight**, **textAnchor**, and **rotate** options can be specified as either channels or constants. When fontSize or rotate is specified as a number, it is interpreted as a constant; otherwise it is interpreted as a channel. When fontFamily, fontStyle, fontVariant, or fontWeight is specified as a string or a number, it is interpreted as a constant; otherwise it is interpreted as a channel. When textAnchor is specified as *start*, *end*, or *middle*, it is interpreted as a constant; otherwise it is interpreted as a channel.
 
 The **frameAnchor** option can be *middle* (default), *top-left*, *top*, *top-right*, *right*, *bottom-right*, *bottom*, *bottom-left*, or *left*. If the **frameAnchor** option is not specified, then **textAnchor** and **lineAnchor** default to *middle*. Otherwise, **textAnchor** defaults to *start* if **frameAnchor** is on the left, end if **frameAnchor** is on the right, and otherwise *middle*. Similarly, **lineAnchor** defaults to *top* if **frameAnchor** is on the top, *bottom* if **frameAnchor** is on the bottom, and otherwise *middle*.
 
