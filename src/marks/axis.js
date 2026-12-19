@@ -606,6 +606,19 @@ function axisMark(mark, k, data, properties, options, initialize) {
         }
       } else if (scale.ticks) {
         data = scale.ticks(ticks);
+        // D3 may suppress every log tick label on a narrow domain. In that
+        // case, sample the labels at the requested density, leaving ticks alone.
+        if (
+          initialize &&
+          options.text == null &&
+          scale.type === "log" &&
+          tickFormat === undefined &&
+          !data.some(inferTickFormat(scale, data, ticks))
+        ) {
+          const n = Math.round(data.length / ticks);
+          if (n > 1) data = data.filter((d, i) => i % n === 0);
+          ticks = Infinity;
+        }
       } else {
         // For ordinal scales, the domain will already be generated using the
         // scale’s interval, if any.
