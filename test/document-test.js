@@ -73,3 +73,31 @@ it("context.dispatchValue respects the document option", () => {
   Plot.lineY([1, 2, 3], {tip: true}).plot({document});
   assert.strictEqual(events.length, 1);
 });
+
+it("Plot.tip lays out static annotations without getBBox", () => {
+  const document = new JSDOM("").window.document;
+  const svg = Plot.tip(["AB\nC"], {
+    anchor: "middle",
+    frameAnchor: "middle",
+    monospace: true,
+    fontSize: 20,
+    lineHeight: 1.5
+  }).plot({document});
+  const tip = svg.querySelector("[aria-label=tip]");
+  assert.isFalse(tip.hasAttribute("visibility"));
+  assert.isTrue(tip.querySelector("path").hasAttribute("d"));
+  assert.strictEqual(tip.querySelector("text").getAttribute("transform"), "translate(-12.5,25)");
+});
+
+it("Plot.tip sizes the box to the visible text after truncation", () => {
+  const document = new JSDOM("").window.document;
+  const svg = Plot.tip([{x: "A long sentence"}, {x: "A long sentence with more words"}], {
+    x: "x",
+    anchor: "top",
+    lineWidth: 5
+  }).plot({document});
+  const [a, b] = svg.querySelectorAll("[aria-label=tip] path");
+  assert.isTrue(a.hasAttribute("d"));
+  assert.strictEqual(a.getAttribute("d"), b.getAttribute("d"));
+  assert.lengthOf(svg.querySelectorAll("[aria-label=tip] title"), 2);
+});
