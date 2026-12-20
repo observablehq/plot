@@ -71,6 +71,8 @@ Plot.plot({
 
 When using the **title** channel, the tip mark wraps text to 20 ems by default, and preserves newlines in the provided text. Use the **lineWidth** option to adjust the width, along with other text options such as **lineHeight**, **textOverflow**, **fontFamily**, and **fontSize**; see the [text mark](../marks/text.md) for more details.
 
+When [rendering in Node.js](../getting-started.md#plot-in-node-js) with JSDOM, Plot estimates the size of static tips using the same character widths it uses to wrap text. The box can differ slightly from the one measured in a browser.
+
 The **title** channel can be used with interactive tips, too. If you have a few moments, hover the chart below to read about various athletes who competed at Rio 2016.
 
 :::plot defer https://observablehq.com/@observablehq/plot-tips-longer-text

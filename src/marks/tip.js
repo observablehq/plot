@@ -116,6 +116,7 @@ export class Tip extends Mark {
     // truncation, so we optimistically compute the ellipsis width.
     const widthof = monospace ? monospaceWidth : defaultWidth;
     const ee = widthof(ellipsis);
+    const widths = typeof svg.getBBox === "function" ? null : new Map();
 
     // If there’s a title channel, display that as-is; otherwise, show multiple
     // channels as name-value pairs.
@@ -204,14 +205,28 @@ export class Tip extends Mark {
       if (value) line.append(() => document.createTextNode(value));
       if (swatch) line.append("tspan").text(" ■").attr("fill", color).attr("fill-opacity", opacity).style("user-select", "none"); // prettier-ignore
       if (title) line.append("title").text(title);
+      if (widths) {
+        const text = selection.node();
+        const width = widthof(label + value + (swatch ? " ■" : ""));
+        widths.set(text, Math.max(widths.get(text) ?? 0, width));
+      }
     }
 
-    // Only after the plot is attached to the page can we compute the exact text
-    // metrics needed to determine the tip size and orientation (anchor).
+    // In non-rendering DOMs, estimate the visible lines using the same text
+    // metrics as line wrapping. The first line occupies one em.
+    function estimateBBox(text) {
+      const em = mark.fontSize ?? 10;
+      const n = text.childNodes.length;
+      const width = ((widths.get(text) ?? 0) * em) / 100;
+      const height = n ? (1 + (n - 1) * lineHeight) * em : 0;
+      const x = mark.textAnchor === "start" ? 0 : mark.textAnchor === "end" ? -width : -width / 2;
+      return {x, width, height};
+    }
+
     function postrender() {
       const {width, height} = dimensions.facet ?? dimensions;
       g.selectChildren().each(function (i) {
-        let {x: tx, width: w, height: h} = this.getBBox();
+        let {x: tx, width: w, height: h} = widths ? estimateBBox(this.lastChild) : this.getBBox();
         (w = Math.round(w)), (h = Math.round(h)); // crisp edges
         let a = anchor; // use the specified anchor, if any
         if (a === undefined) {
@@ -246,17 +261,13 @@ export class Tip extends Mark {
       g.attr("visibility", null);
     }
 
-    // Wait until the plot is inserted into the page so that we can use getBBox
-    // to compute the exact text dimensions. If the SVG is already connected, as
-    // when the pointer interaction triggers the re-render, use a faster
-    // microtask instead of an animation frame; if this SSR (e.g., JSDOM), skip
-    // this step. Perhaps this could be done synchronously; getting the
-    // dimensions of the SVG is easy, and although accurate text metrics are
-    // hard, we could use approximate heuristics.
+    // Lay out static tips synchronously in JSDOM so they can be serialized.
+    // In browsers, wait for attachment before measuring the exact text bounds.
     if (index.length) {
       g.attr("visibility", "hidden"); // hide until postrender
-      if (svg.isConnected) Promise.resolve().then(postrender);
-      else if (typeof requestAnimationFrame !== "undefined") requestAnimationFrame(postrender);
+      if (!widths && svg.isConnected) Promise.resolve().then(postrender);
+      else if (!widths && typeof requestAnimationFrame !== "undefined") requestAnimationFrame(postrender);
+      else postrender();
     }
 
     return g.node();
