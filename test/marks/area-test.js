@@ -138,3 +138,80 @@ it("areaY(data, {x, y}) defaults x1 to x, y1 to zero, and y2 to y", () => {
   assert.strictEqual(y2.value.label, "1");
   assert.strictEqual(y2.scale, "y");
 });
+
+it("areaY(data, {x, y2, fill}) implies a default z channel from fill", () => {
+  const area = Plot.areaY(undefined, {x: "x", y2: "y", fill: "g"});
+  assert.strictEqual(area.z, undefined);
+  assert.strictEqual(area.channels.z.value, "g");
+});
+
+it("areaY(data, {x, y1, y2, stroke}) implies a default z channel from stroke", () => {
+  const area = Plot.areaY(undefined, {x: "x", y1: "y1", y2: "y2", stroke: "g"});
+  assert.strictEqual(area.z, undefined);
+  assert.strictEqual(area.channels.z.value, "g");
+});
+
+it("areaY(data, {x, y, fill}) defaults z to null when fill or stroke equals y", () => {
+  assert.strictEqual(Plot.areaY(undefined, {x: "x", y: "y", fill: "y"}).z, null);
+  assert.strictEqual(Plot.areaY(undefined, {x: "x", y: "y", fill: "y"}).channels.z, undefined);
+  assert.strictEqual(Plot.areaY(undefined, {x: "x", y: "y", stroke: "y"}).z, null);
+  assert.strictEqual(Plot.areaY(undefined, {x: "x", y: "y", stroke: "y"}).channels.z, undefined);
+  assert.strictEqual(Plot.areaY(undefined, {x: "x", y: "y", color: "y", line: true}).z, null);
+});
+
+it("areaX(data, {y, x2, fill}) implies a default z channel from fill", () => {
+  const area = Plot.areaX(undefined, {y: "y", x2: "x", fill: "g"});
+  assert.strictEqual(area.z, undefined);
+  assert.strictEqual(area.channels.z.value, "g");
+});
+
+it("areaX(data, {y, x1, x2, stroke}) implies a default z channel from stroke", () => {
+  const area = Plot.areaX(undefined, {y: "y", x1: "x1", x2: "x2", stroke: "g"});
+  assert.strictEqual(area.z, undefined);
+  assert.strictEqual(area.channels.z.value, "g");
+});
+
+it("areaX(data, {y, x, fill}) defaults z to null when fill or stroke equals x", () => {
+  assert.strictEqual(Plot.areaX(undefined, {y: "y", x: "x", fill: "x"}).z, null);
+  assert.strictEqual(Plot.areaX(undefined, {y: "y", x: "x", fill: "x"}).channels.z, undefined);
+  assert.strictEqual(Plot.areaX(undefined, {y: "y", x: "x", stroke: "x"}).z, null);
+  assert.strictEqual(Plot.areaX(undefined, {y: "y", x: "x", stroke: "x"}).channels.z, undefined);
+  assert.strictEqual(Plot.areaX(undefined, {y: "y", x: "x", color: "x", line: true}).z, null);
+});
+
+it("areaY and areaX group by fill when using y1/y2 or x1/x2 without stroke", () => {
+  const data = [
+    {x: 0, y: 1, g: "a"},
+    {x: 0, y: 2, g: "b"},
+    {x: 1, y: 2, g: "a"},
+    {x: 1, y: 3, g: "b"},
+    {x: 2, y: 1, g: "a"},
+    {x: 2, y: 2, g: "b"}
+  ];
+  const implicitY = Plot.plot({marks: [Plot.areaY(data, {x: "x", y2: "y", fill: "g"})]});
+  const explicitY = Plot.plot({marks: [Plot.areaY(data, {x: "x", y2: "y", fill: "g", z: "g"})]});
+  assert.strictEqual(implicitY.querySelectorAll("g[aria-label='area'] path").length, 2);
+  assert.deepStrictEqual(
+    Array.from(implicitY.querySelectorAll("g[aria-label='area'] path"), (p) => [
+      p.getAttribute("fill"),
+      p.getAttribute("d")
+    ]),
+    Array.from(explicitY.querySelectorAll("g[aria-label='area'] path"), (p) => [
+      p.getAttribute("fill"),
+      p.getAttribute("d")
+    ])
+  );
+  const implicitX = Plot.plot({marks: [Plot.areaX(data, {y: "x", x2: "y", fill: "g"})]});
+  const explicitX = Plot.plot({marks: [Plot.areaX(data, {y: "x", x2: "y", fill: "g", z: "g"})]});
+  assert.strictEqual(implicitX.querySelectorAll("g[aria-label='area'] path").length, 2);
+  assert.deepStrictEqual(
+    Array.from(implicitX.querySelectorAll("g[aria-label='area'] path"), (p) => [
+      p.getAttribute("fill"),
+      p.getAttribute("d")
+    ]),
+    Array.from(explicitX.querySelectorAll("g[aria-label='area'] path"), (p) => [
+      p.getAttribute("fill"),
+      p.getAttribute("d")
+    ])
+  );
+});
