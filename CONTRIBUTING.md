@@ -28,13 +28,13 @@ brew install pkg-config cairo pango libpng jpeg giflib librsvg
 
 ## Testing
 
-After making changes to Plot’s source code, run Plot’s test suite to verify that your code is doing what you expect and that you haven’t introduced any other unexpected changes in behavior. Plot has two types of tests: **unit tests** and **snapshot tests**. Tests are run automatically on pull requests (via GitHub Actions), but you’ll want to run them locally to verify your changes before opening a pull request. To run the tests:
+After making changes to Plot’s source code, run Plot’s test suite to verify that your code is doing what you expect and that you haven’t introduced any other unexpected changes in behavior. Plot has two types of tests: **unit tests** and **snapshot tests**. Tests are run automatically on pull requests (via GitHub Actions), but you’ll want to run them locally to verify your changes before opening a pull request. To run the tests once:
 
 ```bash
-pnpm run test
+pnpm run test --run
 ```
 
-This will also run ESLint on Plot’s source to help catch simple mistakes, such as unused imports.
+Linting is a separate check: run `pnpm run lint` to catch mistakes such as unused imports.
 
 Please run Prettier before submitting any pull request. Check “format on save” in your code editor, or run:
 
@@ -42,10 +42,10 @@ Please run Prettier before submitting any pull request. Check “format on save�
 pnpm exec prettier --write .
 ```
 
-A test coverage report can be generated with [c8](https://github.com/bcoe/c8), in text and lcov formats, to help you identify which lines of code are not (yet!) covered by tests. Just run:
+To see which lines of Plot’s source are covered by the tests, run:
 
 ```bash
-pnpm run test:coverage
+pnpm run coverage
 ```
 
 ### Unit tests
@@ -60,39 +60,35 @@ it("formatMonth(locale, format) does the right thing", () => {
 });
 ```
 
-Plot’s unit tests are written with [Mocha](https://mochajs.org).
-
-If you like, you can also run Mocha in watch mode for a specific file, so that unit tests re-run automatically when you make changes. For example:
+Plot’s unit tests use [Vitest](https://vitest.dev/). To watch just the bar mark tests and rerun them as you edit:
 
 ```bash
-pnpm run test:vitest test/marks/bar-test.js
+pnpm run test --watch test/marks/bar-test.js
 ```
 
 ### Snapshot tests
 
-Snapshot tests live in `test/plots` and are registered in [`test/plots/index.ts`](./test/plots/index.ts); see [`test/plots/aapl-bollinger.ts`](./test/plots/aapl-bollinger.ts) for example. Unlike unit tests which only test individual methods, snapshot tests actually visualize data—they’re more representative of how we expect people will use Plot. Snapshot tests can also serve as examples of how to use the Plot API, though note that some of the examples intentionally test edge case of the API and may not embody best practices. Each snapshot test defines a plot by exporting a default async function. For example, here’s a line chart using BLS unemployment data:
+Snapshot tests live in `test/plots` and are discovered by Vitest; see [`test/plots/aapl-bollinger.ts`](./test/plots/aapl-bollinger.ts) for example. Unlike unit tests which only test individual methods, snapshot tests actually visualize data—they’re more representative of how we expect people will use Plot. Snapshot tests can also serve as examples of how to use the Plot API, though note that some of the examples intentionally test edge case of the API and may not embody best practices. Each snapshot test registers a named function with the `test` helper from `test/plot`. The function name becomes the snapshot filename. For example, here’s a line chart using BLS unemployment data:
 
 ```ts
 import * as Plot from "@observablehq/plot";
 import * as d3 from "d3";
+import {test} from "test/plot";
 
-export async function lineUnemployment() {
-  const bls = await d3.csv<any>("data/bls-metro-unemployment.csv", d3.autoType);
+test(async function metroUnemployment() {
+  const data = await d3.csv<any>("data/bls-metro-unemployment.csv", d3.autoType);
   return Plot.plot({
-    marks: [
-      Plot.ruleY([0]),
-      Plot.lineY(bls, {x: "date", y: "unemployment", z: "division"})
-    ]
+    marks: [Plot.line(data, {x: "date", y: "unemployment", z: "division"}), Plot.ruleY([0])]
   });
-}
+});
 ```
 
 When a snapshot test is run, its output is compared against the SVG or HTML snapshot saved in the `test/output` folder. This makes it easier to review the effect of code changes and to catch unintended changes. Snapshot tests must have deterministic, reproducible behavior; they should not depend on live data, external servers, the current time, the weather, etc. To use randomness in a test, use a seeded random number generator such as [d3.randomLcg](https://d3js.org/d3-random#randomLcg).
 
-To add a new snapshot test, create a new JavaScript file in the `test/plots` folder using the pattern shown above. Then export your snapshot test function from [`test/plots/index.ts`](./test/plots/index.ts). For example:
+Vitest finds the JavaScript and TypeScript test files in `test/plots` automatically. To also make a plot available in the browser preview, import its module in [`test/plots/index.ts`](./test/plots/index.ts), using a `.js` extension even for TypeScript files. For example, to include `metro-unemployment.ts`:
 
 ```js
-export * from "./moby-dick.ts";
+import "./metro-unemployment.js";
 ```
 
 The best thing about snapshot tests is that you can see the live result in your browser as you make changes to Plot’s source code! This lets you immediately assess visually what Plot is doing. To preview snapshot tests during development, Plot uses [Vite](https://vitejs.dev). To start Vite:
@@ -107,11 +103,11 @@ This will open http://localhost:8008/ in your browser where you can choose a sna
 
 When previewing snapshot tests, consider using your browser’s debugger or element inspector to assist development.
 
-Running Plot’s snapshot tests will automatically generate any missing snapshots in `test/output`. You should `git add` these before committing your changes. (If you forget, your PR will fail in CI, and you’ll get a reminder.) Changed snapshots are saved alongside the originals with a `-changed` suffix for visual inspection. If your code intentionally changes some of the existing snapshots, simply blow away the existing snapshots and run the tests again. You can then review what’s changed using `git diff`.
+Running Plot’s snapshot tests will automatically generate any missing snapshots in `test/output`. You should `git add` these before committing your changes. (If you forget, your PR will fail in CI, and you’ll get a reminder.) Changed snapshots are saved alongside the originals with a `-changed` suffix for visual inspection. If a change is intentional, update just the affected test’s snapshot and review the diff. For example:
 
 ```
-rm -rf test/output
-pnpm run test:vitest
+pnpm run test --run test/plots/metro-unemployment.ts --update
+git diff -- test/output/metroUnemployment.svg
 ```
 
 ## Documentation
