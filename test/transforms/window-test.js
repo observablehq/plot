@@ -102,6 +102,19 @@ it(`windowX({k, reduce: "sum"}) ignores nulls and NaN`, () => {
   assert.deepStrictEqual(m3.x.transform(), [2, 3, 2, 2, 2, 3, 2, 2, 1, 2, 2, 3, 2]);
 });
 
+for (const strict of [false, true]) {
+  for (const spike of [Infinity, 1e20]) {
+    it(`windowX recovers after ${spike} leaves the window (strict: ${strict})`, () => {
+      const data = [spike, 280, 281, 282, 283, 284];
+      const options = {k: 3, anchor: "end", strict, x: (d) => d};
+      const mean = applyTransform(Plot.windowX(options), data);
+      const sum = applyTransform(Plot.windowX({...options, reduce: "sum"}), data);
+      assert.deepStrictEqual(mean.x.transform().slice(3), [281, 282, 283]);
+      assert.deepStrictEqual(sum.x.transform().slice(3), [843, 846, 849]);
+    });
+  }
+}
+
 it(`windowX({k, anchor: "end"}) truncates the window at the start`, () => {
   const data = range(6);
   const m1 = applyTransform(Plot.windowX({k: 1, anchor: "end"}, {x: (d) => d}), data);

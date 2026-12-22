@@ -141,75 +141,44 @@ function reduceArray(f) {
         };
 }
 
-function reduceSum(k, s, strict) {
-  return strict
-    ? {
-        mapIndex(I, S, T) {
-          let nans = 0;
-          let sum = 0;
-          for (let i = 0; i < k - 1; ++i) {
-            const v = S[I[i]];
-            if (v === null || isNaN(v)) ++nans;
-            else sum += +v;
-          }
-          for (let i = 0, n = I.length - k + 1; i < n; ++i) {
-            const a = S[I[i]];
-            const b = S[I[i + k - 1]];
-            if (b === null || isNaN(b)) ++nans;
-            else sum += +b;
-            T[I[i + s]] = nans === 0 ? sum : NaN;
-            if (a === null || isNaN(a)) --nans;
-            else sum -= +a;
-          }
-        }
-      }
-    : {
-        mapIndex(I, S, T) {
-          let sum = 0;
-          const n = I.length;
-          for (let i = 0, j = Math.min(n, k - s - 1); i < j; ++i) {
-            sum += +S[I[i]] || 0;
-          }
-          for (let i = -s, j = n - s; i < j; ++i) {
-            sum += +S[I[i + k - 1]] || 0;
-            T[I[i + s]] = sum;
-            sum -= +S[I[i]] || 0;
-          }
-        }
-      };
+function reduceMean(k, s, strict) {
+  return reduceSum(k, s, strict, true);
 }
 
-function reduceMean(k, s, strict) {
-  if (strict) {
-    const sum = reduceSum(k, s, strict);
-    return {
-      mapIndex(I, S, T) {
-        sum.mapIndex(I, S, T);
-        for (let i = 0, n = I.length - k + 1; i < n; ++i) {
-          T[I[i + s]] /= k;
-        }
-      }
-    };
-  } else {
-    return {
-      mapIndex(I, S, T) {
-        let sum = 0;
+function reduceSum(k, s, strict, mean = false) {
+  return {
+    mapIndex(I, S, T) {
+      const n = I.length;
+      const end = strict ? n - k + 1 : n - s;
+      const value = (i) => (S[I[i]] == null ? NaN : +S[I[i]]);
+
+      // Split each window at a block boundary. Adding a suffix to a prefix
+      // avoids subtracting expired values (such as Infinity) from a running sum.
+      for (let i = strict ? 0 : -s; i < end; i += k) {
+        const stop = Math.min(i + k, end);
+        let left = 0;
+        let right = 0;
         let count = 0;
-        const n = I.length;
-        for (let i = 0, j = Math.min(n, k - s - 1); i < j; ++i) {
-          let v = S[I[i]];
-          if (v !== null && !isNaN((v = +v))) (sum += v), ++count;
+
+        // Store the suffix sums of this block in the output until needed.
+        for (let j = Math.min(i + k, n) - 1; j >= Math.max(i, 0); --j) {
+          const v = value(j);
+          if (!isNaN(v)) (left += v), ++count;
+          if (j < stop) T[I[j + s]] = left;
         }
-        for (let i = -s, j = n - s; i < j; ++i) {
-          let a = S[I[i + k - 1]];
-          let b = S[I[i]];
-          if (a !== null && !isNaN((a = +a))) (sum += a), ++count;
-          T[I[i + s]] = sum / count;
-          if (b !== null && !isNaN((b = +b))) (sum -= b), --count;
+
+        // Grow the prefix of the next block as the window slides forward.
+        for (let j = i; j < stop; ++j) {
+          const t = I[j + s];
+          const sum = (j < 0 ? left : T[t]) + right;
+          T[t] = strict && count < k ? NaN : mean ? sum / count : sum;
+          if (j >= 0 && !isNaN(value(j))) --count;
+          const v = value(j + k);
+          if (!isNaN(v)) (right += v), ++count;
         }
       }
-    };
-  }
+    }
+  };
 }
 
 function firstDefined(S, I, i, k) {
