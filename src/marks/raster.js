@@ -1,4 +1,4 @@
-import {blurImage, Delaunay, randomLcg} from "d3";
+import {bisect, blurImage, Delaunay, randomLcg} from "d3";
 import {valueObject} from "../channel.js";
 import {create} from "../context.js";
 import {map, first, second, third, isTuples, isNumeric, isTemporal, identity} from "../options.js";
@@ -278,16 +278,22 @@ export function interpolateNone(index, width, height, X, Y, V) {
 
 export function interpolatorBarycentric({random = randomLcg(42)} = {}) {
   return (index, width, height, X, Y, V) => {
-    // Interpolate the interior of all triangles with barycentric coordinates
-    const {points, triangles, hull} = Delaunay.from(
+    const {points, triangles, hull, collinear} = Delaunay.from(
       index,
       (i) => X[i],
       (i) => Y[i]
     );
     const W = new V.constructor(width * height).fill(NaN);
-    const S = new Uint8Array(width * height); // 1 if pixel has been seen.
     const mix = mixer(V, random);
 
+    // Delaunay jitters collinear points to triangulate them. Instead, use the
+    // original coordinates in line order, including points omitted from the hull.
+    if (collinear || hull.length < 3) {
+      return interpolateCollinear(W, X, Y, V, width, height, collinear ?? hull, index, mix);
+    }
+
+    // Interpolate the interior of all triangles with barycentric coordinates.
+    const S = new Uint8Array(width * height); // 1 if pixel has been seen.
     for (let i = 0; i < triangles.length; i += 3) {
       const ta = triangles[i];
       const tb = triangles[i + 1];
@@ -328,6 +334,36 @@ export function interpolatorBarycentric({random = randomLcg(42)} = {}) {
     extrapolateBarycentric(W, S, X, Y, V, width, height, hull, index, mix);
     return W;
   };
+}
+
+function interpolateCollinear(W, X, Y, V, width, height, line, index, mix) {
+  if (!line.length) return W;
+  const a = index[line[0]];
+  if (line.length === 1) return W.fill(V[a]);
+  const b = index[line.at(-1)];
+  const dx = X[b] - X[a];
+  const dy = Y[b] - Y[a];
+  const project = (x, y) => (x - X[a]) * dx + (y - Y[a]) * dy;
+  const I = [];
+  const T = [];
+  for (const j of line) {
+    const i = index[j];
+    const t = project(X[i], Y[i]);
+    if (t === T.at(-1)) continue; // coincident points
+    I.push(i);
+    T.push(t);
+  }
+  if (I.length === 1) return W.fill(V[I[0]]);
+  for (let y = 0; y < height; ++y) {
+    for (let x = 0; x < width; ++x) {
+      const j = bisect(T, project(x + 0.5, y + 0.5), 1, T.length - 1);
+      const l = I[j - 1];
+      const r = I[j];
+      const t = segmentProject(X[l], Y[l], X[r], Y[r], x + 0.5, y + 0.5);
+      W[x + width * y] = mix(V[l], t, V[r], 1 - t, V[r], 0, x, y);
+    }
+  }
+  return W;
 }
 
 // Extrapolate by finding the closest point on the hull.
