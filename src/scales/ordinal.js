@@ -77,12 +77,18 @@ export function createScaleBand(
     ...options
   }
 ) {
-  return maybeRound(
+  const scale = maybeRound(
     scaleBand().align(align).paddingInner(paddingInner).paddingOuter(paddingOuter),
     channels,
     options,
     key
   );
+  if ((key === "fx" || key === "fy") && options.gap !== undefined) {
+    const gap = +options.gap;
+    if (!Number.isFinite(gap) || gap < 0) throw new Error(`invalid gap: ${options.gap}`);
+    scale.gap = gap;
+  }
+  return scale;
 }
 
 function maybeRound(scale, channels, options, key) {

@@ -541,6 +541,12 @@ export interface ScaleOptions extends ScaleDefaults {
   paddingInner?: number;
 
   /**
+   * For **fx** and **fy**, the gap between adjacent facets in pixels.
+   * Overrides **paddingInner** and disables automatic rounding.
+   */
+  gap?: number;
+
+  /**
    * For a *band* scale, how much of the range to reserve to inset first and
    * last bands.
    */
