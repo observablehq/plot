@@ -306,3 +306,5 @@ When faceting, two additional [band scales](./scales.md#discrete-scales) may be 
 * *fy* - the vertical↕︎ position, a *band* scale
 
 You can adjust the space between facets using the **padding**, **round**, and **align** scale options.
+
+For a fixed space in pixels, set **gap** on **fx** or **fy**. For example, `fy: {gap: 20}` leaves 20 pixels between rows as the plot height changes. This overrides **paddingInner** and disables automatic rounding.

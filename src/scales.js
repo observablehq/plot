@@ -219,7 +219,12 @@ function autoScaleRangeY(scale, dimensions) {
 }
 
 function autoScaleRound(scale) {
-  if (scale.round === undefined && isBandScale(scale) && roundError(scale) <= 30) {
+  if (scale.gap !== undefined) {
+    const {gap, scale: band} = scale;
+    const [start, stop] = band.range();
+    const n = band.domain().length;
+    band.paddingInner(gap && n > 1 ? (gap * (n + 2 * band.paddingOuter())) / (Math.abs(stop - start) + gap) : 0);
+  } else if (scale.round === undefined && isBandScale(scale) && roundError(scale) <= 30) {
     scale.scale.round(true);
   }
 }

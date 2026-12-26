@@ -17,6 +17,28 @@ const schemeObservable10 = [
   "#9498a0"
 ];
 
+it("keeps the facet gap fixed when the plot is resized", () => {
+  for (const size of [210, 364]) {
+    for (const key of ["fx", "fy"]) {
+      const plot = Plot.dot([0, 1, 2], {[key]: (d) => d}).plot({
+        width: size,
+        height: size,
+        margin: 0,
+        [key]: {gap: 20}
+      });
+      const {step, bandwidth} = plot.scale(key);
+      assert.ok(Math.abs(step - bandwidth - 20) < 1e-6);
+    }
+  }
+});
+
+it("keeps facet padding relative by default", () => {
+  const {step, bandwidth} = Plot.dot([0, 1, 2], {fy: (d) => d})
+    .plot({fy: {round: false}})
+    .scale("fy");
+  assert.ok(Math.abs(bandwidth / step - 0.9) < 1e-6);
+});
+
 it("Plot throws an error if an ordinal position scale has a huge inferred domain", () => {
   assert.ok(Plot.cellX({length: 10000}, {x: d3.randomLcg(42)}).plot());
   assert.throws(() => Plot.cellX({length: 10001}, {x: d3.randomLcg(42)}).plot(), /implicit ordinal domain of x scale/);
