@@ -48,3 +48,18 @@ it("Plot.bin does return specified options", () => {
   assert.strictEqual("fill" in C, false);
   assert.strictEqual("stroke" in C, false);
 });
+
+it("Plot.binX sorts each facet by descending x1", () => {
+  const bin = Plot.binX({sort: "-x1"}, {thresholds: [0, 2, 4, 6]});
+  const result = bin.transform(
+    [1, 3, 5, 1, 5],
+    [
+      [0, 1, 2],
+      [3, 4]
+    ]
+  );
+  assert.deepStrictEqual(result.facets, [
+    [2, 1, 0],
+    [4, 3]
+  ]);
+});

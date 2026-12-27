@@ -28,8 +28,11 @@ export interface GroupOutputOptions<T = Reducer> {
    * ```js
    * Plot.groupX({y: "count", sort: "count"}, {fill: "sex", x: "sport"})
    * ```
+   *
+   * To sort in descending order, prefix a reducer name with a minus sign,
+   * as in *-count*. Missing values sort last in either direction.
    */
-  sort?: T | null;
+  sort?: T | `-${Extract<T, string>}` | null;
 
   /** If true, reverse the order of generated groups; defaults to false. */
   reverse?: boolean;
