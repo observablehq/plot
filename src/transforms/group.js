@@ -1,6 +1,6 @@
 import {InternSet, group as grouper, rollup, sort} from "d3";
 import {deviation, max, maxIndex, mean, median, min, minIndex, mode, sum, variance} from "d3";
-import {ascendingDefined} from "../defined.js";
+import {ascendingDefined, descendingDefined} from "../defined.js";
 import {maybeApplyInterval, maybeColorChannel, maybeColumn, maybeInput, maybeTuple} from "../options.js";
 import {isArray, isObject, isTemporal} from "../options.js";
 import {column, identity, labelof, percentile, range, second, take, valueof} from "../options.js";
@@ -49,7 +49,7 @@ function groupn(
   // Compute the outputs.
   outputs = maybeGroupOutputs(outputs, inputs);
   reduceData = maybeGroupReduce(reduceData, identity);
-  sort = sort == null ? undefined : maybeGroupOutput("sort", sort, inputs);
+  sort = maybeSortOutput(sort, inputs, maybeGroupOutput);
   filter = filter == null ? undefined : maybeGroupEvaluator("filter", filter, inputs);
 
   // Produce x and y output channels as appropriate.
@@ -291,10 +291,18 @@ export function maybeSubgroup(outputs, inputs) {
   }
 }
 
+export function maybeSortOutput(sort, inputs, asOutput) {
+  if (sort == null) return;
+  const negate = typeof sort === "string" && sort.startsWith("-");
+  const output = asOutput("sort", negate ? sort.slice(1) : sort, inputs);
+  output.order = negate ? descendingDefined : ascendingDefined;
+  return output;
+}
+
 export function maybeSort(facets, sort, reverse) {
   if (sort) {
     const S = sort.output.transform();
-    const compare = (i, j) => ascendingDefined(S[i], S[j]);
+    const compare = (i, j) => sort.order(S[i], S[j]);
     facets.forEach((f) => f.sort(compare));
   }
   if (reverse) {

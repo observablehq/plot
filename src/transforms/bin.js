@@ -39,6 +39,7 @@ import {
   maybeOutputs,
   maybeReduce,
   maybeSort,
+  maybeSortOutput,
   maybeSubgroup,
   reduceCount,
   reduceFirst,
@@ -107,7 +108,7 @@ function binn(
   // Compute the outputs.
   outputs = maybeBinOutputs(outputs, inputs);
   reduceData = maybeBinReduce(reduceData, identity);
-  sort = sort == null ? undefined : maybeBinOutput("sort", sort, inputs);
+  sort = maybeSortOutput(sort, inputs, maybeBinOutput);
   filter = filter == null ? undefined : maybeBinEvaluator("filter", filter, inputs);
 
   // Don’t group on a channel if an output requires it as an input!

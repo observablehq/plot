@@ -228,6 +228,8 @@ Given input *data* = [*d₀*, *d₁*, *d₂*, …], by default the resulting bin
 
 By specifying a reducer for the **data** output, as described below, you can change how the binned data is computed. The outputs may also include **filter** and **sort** options specified as reducers, and a **reverse** option to reverse the order of generated bins. By default, empty bins are omitted, and non-empty bins are generated in ascending threshold order.
 
+To sort bins in descending order, prefix the **sort** reducer name with a minus sign. For example, `Plot.binX({sort: "-x1"})` orders bins by their lower bound, highest first. Missing values sort last in either direction. The **reverse** option reverses the bins after sorting.
+
 In addition to data, the following channels are automatically output:
 
 * **x1** - the starting horizontal position of the bin

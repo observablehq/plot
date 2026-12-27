@@ -333,6 +333,8 @@ Given input *data* = [*d₀*, *d₁*, *d₂*, …], by default the resulting gro
 
 By specifying a different reducer for the **data** output, as described below, you can change how the grouped data is computed. The outputs may also include **filter** and **sort** options specified as reducers, and a **reverse** option to reverse the order of generated groups. By default, empty groups are omitted, and non-empty groups are generated in ascending (natural) order.
 
+To sort groups in descending order, prefix the **sort** reducer name with a minus sign. For example, `Plot.groupX({sort: "-count"})` puts the largest groups first. Missing values sort last in either direction. The **reverse** option reverses the groups after sorting, moving missing values to the front.
+
 In addition to data, the following channels are automatically output:
 
 * **x** - the horizontal position of the group

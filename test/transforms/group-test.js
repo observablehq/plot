@@ -111,3 +111,18 @@ it("Plot.group’s min reducer preserves dates", () => {
   const {data: groupData} = group.transform(data, facets);
   assert.deepStrictEqual(Plot.valueof(groupData, group.y), [new Date("2021-01-01")]);
 });
+
+it("Plot.groupX sorts by descending x with missing values last before reversing", () => {
+  const data = [1, undefined, 2];
+  const facets = [[0, 1, 2]];
+  const group = Plot.groupX({sort: "-x"});
+  assert.deepStrictEqual(group.transform(data, facets).facets, [[2, 0, 1]]);
+  const reversed = Plot.groupX({sort: "-x", reverse: true});
+  assert.deepStrictEqual(reversed.transform(data, facets).facets, [[1, 0, 2]]);
+});
+
+it("Plot.groupX preserves the order of groups with equal counts when sorting by descending count", () => {
+  const group = Plot.groupX({sort: "-count"});
+  const result = group.transform(["a", "b", "c", "c"], [[0, 1, 2, 3]]);
+  assert.deepStrictEqual(result.facets, [[2, 0, 1]]);
+});
