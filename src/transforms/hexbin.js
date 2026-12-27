@@ -121,7 +121,8 @@ function hbin(data, I, X, Y, dx) {
         pj2 = pj + (py < pj ? -1 : 1),
         px2 = px - pi2,
         py2 = py - pj2;
-      if (px1 * px1 + py1 * py1 > px2 * px2 + py2 * py2) (pi = pi2 + (pj & 1 ? 1 : -1) / 2), (pj = pj2);
+      // columns are dx apart and rows dx * sqrt(3) / 2: squared, 4 to 3
+      if (4 * px1 * px1 + 3 * py1 * py1 > 4 * px2 * px2 + 3 * py2 * py2) (pi = pi2 + (pj & 1 ? 1 : -1) / 2), (pj = pj2);
     }
     const key = `${pi},${pj}`;
     let bin = bins.get(key);
