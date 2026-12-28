@@ -164,13 +164,14 @@
       <path transform="translate(150.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(120.5,69.282)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(290.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(230.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
+      <path transform="translate(140.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(250.5,17.321)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(250.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(120.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(110.5,86.603)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(230.5,17.321)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(100.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
+      <path transform="translate(230.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
+      <path transform="translate(120.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(70.5,51.962)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(320.5,69.282)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(260.5,69.282)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
@@ -187,8 +188,7 @@
       <path transform="translate(200.5,34.641)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(140.5,34.641)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(280.5,69.282)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(140.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(30.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
+      <path transform="translate(40.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
     </g>
     <g fill="none" stroke="currentColor" stroke-width="1.5" transform="translate(0,148)">
       <path transform="translate(330.5,86.603)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
@@ -247,12 +247,12 @@
       <path transform="translate(290.5,86.603)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(280.5,138.564)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(420.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(310.5,155.885)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(300.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(340.5,138.564)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(490.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(450.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(430.5,86.603)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
+      <path transform="translate(270.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(440.5,138.564)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(450.5,86.603)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(290.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
@@ -260,7 +260,6 @@
       <path transform="translate(340.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(230.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(480.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
-      <path transform="translate(270.5,121.244)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(440.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
       <path transform="translate(500.5,103.923)" d="M0,11.547L10,5.774L10,-5.774L0,-11.547L-10,-5.774L-10,5.774Z"></path>
     </g>
