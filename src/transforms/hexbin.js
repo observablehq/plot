@@ -113,15 +113,10 @@ function hbin(data, I, X, Y, dx) {
       py = Y[i];
     if (isNaN(px) || isNaN(py)) continue;
     let pj = Math.round((py = (py - oy) / dy)),
-      pi = Math.round((px = (px - ox) / dx - (pj & 1) / 2)),
-      py1 = py - pj;
-    if (Math.abs(py1) * 3 > 1) {
-      let px1 = px - pi,
-        pi2 = pi + (px < pi ? -1 : 1) / 2,
-        pj2 = pj + (py < pj ? -1 : 1),
-        px2 = px - pi2,
-        py2 = py - pj2;
-      if (px1 * px1 + py1 * py1 > px2 * px2 + py2 * py2) (pi = pi2 + (pj & 1 ? 1 : -1) / 2), (pj = pj2);
+      pi = Math.round((px = (px - ox) / dx - (pj & 1) / 2));
+    if (Math.abs(px - pi) * 2 + Math.abs(py - pj) * 3 > 2) {
+      pi += ((px < pi ? -1 : 1) + (pj & 1 ? 1 : -1)) / 2;
+      pj += py < pj ? -1 : 1;
     }
     const key = `${pi},${pj}`;
     let bin = bins.get(key);
