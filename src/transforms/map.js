@@ -85,6 +85,9 @@ function mapFunction(f) {
 const mapCumsum = {
   mapIndex(I, S, T) {
     let sum = 0;
-    for (const i of I) T[i] = sum += S[i];
+    for (const i of I) {
+      sum += +S[i] || 0;
+      T[i] = sum;
+    }
   }
 };
