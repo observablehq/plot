@@ -194,7 +194,7 @@ Plot.lineY(aapl, {x: "Date", y: "Close"}).plot()
 ```
 :::
 
-And a line mark isn’t even guaranteed to produce a single polyline — there can be multiple polylines, as in a line chart with multiple series (using **z**).
+And a line mark isn’t even guaranteed to produce a single polyline — there can be multiple polylines, as in a line chart with [multiple series](./series.md) (using **z**).
 
 :::plot defer https://observablehq.com/@observablehq/plot-multiple-series-line-chart
 ```js
