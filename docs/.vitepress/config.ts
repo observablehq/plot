@@ -70,6 +70,7 @@ export default defineConfig({
         items: [
           {text: "Plots", link: "/features/plots"},
           {text: "Marks", link: "/features/marks"},
+          {text: "Series", link: "/features/series"},
           {text: "Scales", link: "/features/scales"},
           {text: "Projections", link: "/features/projections"},
           {text: "Transforms", link: "/features/transforms"},
