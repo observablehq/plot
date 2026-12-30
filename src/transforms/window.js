@@ -56,13 +56,13 @@ function maybeReduce(reduce = "mean") {
       case "deviation":
         return reduceAccessor(deviation);
       case "max":
-        return reduceArray((I, V) => max(I, (i) => V[i]));
+        return reduceExtreme(max, (a, b) => a > b);
       case "mean":
         return reduceMean;
       case "median":
         return reduceAccessor(median);
       case "min":
-        return reduceArray((I, V) => min(I, (i) => V[i]));
+        return reduceExtreme(min, (a, b) => a < b);
       case "mode":
         return reduceArray((I, V) => mode(I, (i) => V[i]));
       case "sum":
@@ -115,6 +115,42 @@ function reduceAccessor(f) {
         };
 }
 
+function reduceExtreme(f, better) {
+  const scan = reduceArray((I, V) => f(I, (i) => V[i]));
+  return (k, s, strict) => ({
+    mapIndex(I, S, T) {
+      const n = I.length;
+      if (!n || (strict && n < k)) return;
+
+      // Comparisons need not be transitive for mixed types. Preserve D3's scan order.
+      for (let i = 0; i < n; ++i) {
+        const v = S[I[i]];
+        if (v != null && typeof v !== "number") return scan(k, s, strict).mapIndex(I, S, T);
+      }
+
+      // A monotone deque of positions in this series. Keep earlier ties.
+      const m = Math.min(k, n);
+      const Q = new Uint32Array(m);
+      let head = 0;
+      let tail = 0;
+      let missing = -1;
+      for (let i = strict ? 0 : -s, j = 0, end = strict ? n - k + 1 : n - s; i < end; ++i) {
+        if (head < tail && Q[head % m] < i) ++head;
+        for (; j < n && j < i + k; ++j) {
+          const v = S[I[j]];
+          if (!defined(v)) {
+            missing = j;
+            continue;
+          }
+          while (head < tail && better(v, S[I[Q[(tail - 1) % m]]])) --tail;
+          Q[tail++ % m] = j;
+        }
+        if (!strict || missing < i) T[I[i + s]] = head < tail ? S[I[Q[head % m]]] : undefined;
+      }
+    }
+  });
+}
+
 function reduceArray(f) {
   return (k, s, strict) =>
     strict
@@ -131,11 +167,8 @@ function reduceArray(f) {
         }
       : {
           mapIndex(I, S, T) {
-            for (let i = -s; i < 0; ++i) {
-              T[I[i + s]] = f(subarray(I, 0, i + k), S);
-            }
-            for (let i = 0, n = I.length - s; i < n; ++i) {
-              T[I[i + s]] = f(subarray(I, i, i + k), S);
+            for (let i = -s, n = I.length - s; i < n; ++i) {
+              T[I[i + s]] = f(subarray(I, Math.max(0, i), i + k), S);
             }
           }
         };
