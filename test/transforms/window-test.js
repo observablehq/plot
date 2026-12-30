@@ -146,6 +146,36 @@ it(`windowX({reduce: "max", k, strict: true}) computes a moving maximum of windo
   assert.deepStrictEqual(m4.x.transform(), [, 3, 4, 5, , ,]);
 });
 
+it("window extrema only write to rows in each series, even when the window is larger", () => {
+  const data = [3, 8, 1, 6];
+  const options = {k: 5, anchor: "end", x: (d) => d, z: (d, i) => i % 2};
+  const min = applyTransform(Plot.windowX({...options, reduce: "min"}), data);
+  const max = applyTransform(Plot.windowX({...options, reduce: "max"}), data);
+  assert.deepStrictEqual(min.x.transform(), [3, 8, 1, 6]);
+  assert.deepStrictEqual(max.x.transform(), [3, 8, 3, 8]);
+  assert.deepStrictEqual(Object.keys(min.x.transform()), Object.keys(data));
+  assert.deepStrictEqual(Object.keys(max.x.transform()), Object.keys(data));
+});
+
+it("window extrema ignore missing values and keep the first equal value until it expires", () => {
+  const data = [0, -0, null, 3, NaN, 2, 2, 1, 4, 1];
+  const options = {k: 3, anchor: "end", x: (d) => d};
+  const min = applyTransform(Plot.windowX({...options, reduce: "min"}), data);
+  const max = applyTransform(Plot.windowX({...options, reduce: "max"}), data);
+  assert.deepStrictEqual(min.x.transform(), [0, 0, 0, -0, 3, 2, 2, 1, 1, 1]);
+  assert.deepStrictEqual(max.x.transform(), [0, 0, 0, 3, 3, 3, 2, 2, 4, 4]);
+});
+
+it("window extrema preserve comparison order for mixed types", () => {
+  const options = {k: 5, anchor: "end", x: (d) => d};
+  const min = applyTransform(Plot.windowX({...options, reduce: "min"}), [9, "10", "2"]);
+  const max = applyTransform(Plot.windowX({...options, reduce: "max"}), [2, "2", "10"]);
+  assert.deepStrictEqual(min.x.transform(), [9, 9, "2"]);
+  assert.deepStrictEqual(max.x.transform(), [2, 2, "10"]);
+  assert.notProperty(min.x.transform(), "undefined");
+  assert.notProperty(max.x.transform(), "undefined");
+});
+
 it(`windowX({reduce: "max", k, strict: true}) produces undefined if the current window contains NaN`, () => {
   const data = [1, 1, 1, NaN, 1, 1, 1, 1, 1, NaN, NaN, NaN, NaN, 1];
   const m3 = applyTransform(Plot.windowX({reduce: "max", k: 3, strict: true, x: (d) => d}), data);
