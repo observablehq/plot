@@ -126,6 +126,28 @@ describe("pointer pool", () => {
     assert.strictEqual(visibleTips(svg), 1);
   });
 
+  it.each(["a", "b"])("a tip can be pinned and unpinned in facet %s", (facet) => {
+    const svg = Plot.plot({
+      width: 200,
+      height: 100,
+      margin: 0,
+      axis: null,
+      fx: {padding: 0},
+      marks: [Plot.barY(["a", "b"], {fx: Plot.identity, y1: 0, y2: 1, tip: true})]
+    });
+    const x = facet === "a" ? 50 : 150;
+    pointer(svg, "pointermove", x, 50);
+    flushAnimationFrame();
+    assert.strictEqual(svg.value, facet);
+    pointer(svg, "pointerdown", x, 50);
+    pointer(svg, "pointerleave", 0, 0);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+    pointer(svg, "pointerdown", 0, 0);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 0);
+  });
+
   it("pointerleave hides all tips", () => {
     const svg = Plot.plot({
       marks: [
