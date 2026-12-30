@@ -142,3 +142,33 @@ describe("pointer pool", () => {
     assert.strictEqual(visibleTips(svg), 0);
   });
 });
+
+describe("sticky tips", () => {
+  let pointer, flushAnimationFrame;
+
+  beforeEach(() => ({pointer, flushAnimationFrame} = setup()));
+  afterEach(teardown);
+
+  it.each(["a", "b", "c", "d"])("clicking a tip in facet %s makes it sticky", (facet) => {
+    const svg = Plot.plot({
+      y: {domain: [0, 1]},
+      marks: [Plot.barY(["a", "b", "c", "d"], {fx: Plot.identity, y1: 0, y2: 1, fill: "#ccc", tip: true})]
+    });
+    const fx = svg.scale("fx");
+    const x = fx.apply(facet) + fx.bandwidth / 2;
+    const y = svg.scale("y").apply(0.5);
+    pointer(svg, "pointerenter", x, y);
+    pointer(svg, "pointermove", x, y);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+    const value = svg.value;
+    pointer(svg, "pointerdown", x, y);
+    pointer(svg, "pointerleave", 0, 0);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 1);
+    assert.strictEqual(svg.value, value);
+    pointer(svg, "pointerdown", x, y);
+    flushAnimationFrame();
+    assert.strictEqual(visibleTips(svg), 0);
+  });
+});

@@ -160,9 +160,9 @@ function pointerK(kx, ky, {x, y, px, py, maxRadius = 40, channels, render, ...op
 
       function pointerdown(event) {
         if (handledEvents.has(event)) return; // ignore same event on a shared pointer
-        handledEvents.add(event);
         if (event.pointerType !== "mouse") return;
         if (i == null) return; // not pointing
+        handledEvents.add(event);
         if (state.sticky && state.roots.some((r) => r?.contains(event.target))) return; // stay sticky
         if (state.sticky) (state.sticky = false), state.renders.forEach((r) => r(null)); // clear all pointers
         else (state.sticky = true), render(i);
