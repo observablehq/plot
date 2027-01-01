@@ -77,8 +77,9 @@ function dodge(y, x, anchor, padding, r, options) {
     const Y = new Float64Array(X.length);
     const radius = R ? (i) => R[i] : () => cr;
     for (let I of facets) {
-      const tree = IntervalTree();
       I = I.filter(R ? (i) => finite(X[i]) && positive(R[i]) : cr > 0 ? (i) => finite(X[i]) : () => false);
+      if (ky && !R && dodgeStacks(I, X, Y, cr, padding)) continue;
+      const tree = IntervalTree();
       const intervals = new Float64Array(2 * I.length + 2);
       for (const i of I) {
         const ri = radius(i);
@@ -134,6 +135,36 @@ function dodge(y, x, anchor, padding, r, options) {
       }
     };
   });
+}
+
+// Equal circles at isolated positions stack in input order. For integer pixel
+// sizes the tangent offsets are exact and the overlap tolerance has no effect.
+function dodgeStacks(I, X, Y, r, padding) {
+  if (!Number.isInteger(r) || !Number.isInteger(padding) || padding < 0) return false;
+  const step = 2 * r + padding;
+  if (!Number.isSafeInteger(step * I.length)) return false;
+
+  const stacks = new Map();
+  for (const i of I) stacks.set(X[i], 0);
+  if (stacks.size === I.length) return false;
+
+  // Check neighboring positions in both query directions to account for rounding.
+  const positions = Array.from(stacks.keys()).sort(compareAscending);
+  for (let j = 1; j < positions.length; ++j) {
+    const h = positions[j - 1] + r;
+    const l = positions[j] - r;
+    if (h + padding >= l || h >= l - padding) return false;
+  }
+
+  // A repeated index can move a circle that is already in the tree.
+  if (new Set(I).size !== I.length) return false;
+  for (const i of I) {
+    const x = X[i];
+    const n = stacks.get(x);
+    Y[i] = r + padding + n * step;
+    stacks.set(x, n + 1);
+  }
+  return true;
 }
 
 function compareSymmetric(a, b) {
